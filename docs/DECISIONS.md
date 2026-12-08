@@ -31,3 +31,6 @@ Confirmada indica requisito expresso pelo proprietário no escopo de uma etapa o
 | D25 | Implementada, em revisão | Respostas em memória da sessão. Inclusão voluntária na lista v1 com origem e versão do algoritmo. | [Arquitetura](ARCHITECTURE.md#quiz-determinístico) |
 | D26 | Implementada, em revisão | PDF A4 local com pdf-lib sob demanda, instantâneo de campos permitidos e tipografia WinAnsi validada. | [Relatório da exportação](reports/stage-06-export-and-sharing.md) |
 | D27 | Implementada, em revisão | Cartões Canvas fixos, opção de compartilhar arquivo ou texto pelo navegador e download ou cópia como alternativas. | [Fluxo](UX-FLOWS.md#exportação-e-compartilhamento) |
+| D28 | Implementada, em revisão | Combinação aleatória produz seis dezenas sem reposição e pode ser guardada no envelope v1 com origem `random`. | [Arquitetura](ARCHITECTURE.md#ferramentas-complementares) |
+| D29 | Implementada, em revisão | Organização local usa cópias versionadas por registro. A divisão informativa distribui centavos residuais em parcelas que diferem em no máximo um centavo. | [Relatório](reports/stage-07-complementary-tools.md) |
+| D30 | Implementada, em revisão | Conferência usa entrada manual efêmera e interseção de dezenas. A fonte externa permanece indisponível até verificação. | [Relatório](reports/stage-07-complementary-tools.md) |

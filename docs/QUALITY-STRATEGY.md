@@ -22,6 +22,10 @@ Vitest verifica o sorteio, o contrato do catálogo e das respostas, o estado da 
 
 Vitest cobre os modelos de exportação, seleção, validação, custos, privacidade e escolha de payload do Web Share. Playwright baixa e abre PDFs de um, dois, dez e cinquenta registros, inspeciona cabeçalhos, páginas A4 e metadados, verifica PNGs e simula Web Share para arquivo, texto, cancelamento e erro. Também verifica Clipboard API, recuperação de erro, reflow nos dois temas de 320 a 3440 px, texto a 200% e axe. Os PDFs reais passam por Poppler para extração e conferência do texto e das dimensões. As imagens passam por validação de formato, inspeção de metadados e revisão visual. [Evidências](evidence/stage-06/README.md) · [Resultados](reports/stage-06-export-and-sharing.md)
 
+## Ferramentas complementares
+
+A suíte unitária testa as posições da primeira amostra, rejeição de valores de cauda, falha de aleatoriedade, retrocompatibilidade dos registros, divisão em centavos, conflitos de persistência e comparação de até vinte dezenas. A suíte de navegador exercita home, sorteio, inclusão, duplicidade, organização, cópias de registros editados e removidos, recuperação de estado, entrada inválida, coincidências, teclado, reflow e axe. A fonte externa permanece fora do fluxo de conferência. [Relatório](reports/stage-07-complementary-tools.md) · [Evidências](evidence/stage-07/README.md)
+
 ## Cobertura planejada
 
 | Nível | O que exercitar |

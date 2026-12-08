@@ -1,6 +1,6 @@
 # EiSena
 
-Ferramenta web gratuita para entretenimento e organização de combinações, independente da Caixa Econômica Federal. Você já pode montar de 6 a 20 dezenas, organizar combinações neste navegador e simular despesas em reais. O quiz cria uma combinação simbólica a partir de seis respostas. Em Meus jogos, baixe PDFs A4. No resultado do quiz, crie cartões PNG e use as opções de compartilhamento do navegador. Gerador, bolão e conferência seguem em preparação.
+Ferramenta web gratuita para entretenimento e organização de combinações, independente da Caixa Econômica Federal. Você já pode montar de 6 a 20 dezenas, organizar combinações neste navegador e simular despesas em reais. O quiz cria uma combinação simbólica a partir de seis respostas. Em Meus jogos, baixe PDFs A4. No resultado do quiz, crie cartões PNG e use as opções de compartilhamento do navegador. O gerador sorteia seis dezenas. O organizador em grupo divide estimativas locais, e a conferência compara registros com dezenas informadas por você.
 
 ## Executar no Windows
 
@@ -9,13 +9,13 @@ Instale **Node.js 24.22.3 ou superior da série 24** e **npm 11**. A partir do P
 ```powershell
 git clone https://github.com/ValterVS/EiSena.git
 Set-Location EiSena
-git switch --track origin/feat/export-and-sharing
+git switch --track origin/feat/complementary-tools
 $env:ASTRO_TELEMETRY_DISABLED = '1'
 npm ci
 npm run dev
 ```
 
-Abra `http://localhost:4321/quiz/` para experimentar o quiz ou `http://localhost:4321/` para ver as ferramentas. Para retomar um checkout existente, use `git fetch origin` e `git switch feat/export-and-sharing`.
+Abra `http://localhost:4321/quiz/` para experimentar o quiz ou `http://localhost:4321/` para ver as ferramentas. Para retomar um checkout existente, use `git fetch origin` e `git switch feat/complementary-tools`.
 
 ## Validar e visualizar o build
 
@@ -45,6 +45,10 @@ As respostas ficam em memória até finalizar, sair ou reiniciar. A combinação
 ## Exportar e compartilhar
 
 Em **Meus jogos**, baixe a lista toda, um registro individual ou marque uma seleção para exportar em PDF. No resultado do quiz, escolha **Criar cartão**, o formato e a aparência. A prévia oferece download em PNG, cópia de resumo e compartilhamento nativo quando o navegador permitir. Os arquivos servem à organização pessoal e ao uso recreativo. [Relatório da exportação](docs/reports/stage-06-export-and-sharing.md) · [PDFs, cartões e capturas](docs/evidence/stage-06/README.md)
+
+## Ferramentas complementares
+
+Acesse **Combinação aleatória** para sortear e opcionalmente guardar seis dezenas. Em **Organizador em grupo**, reúna cópias de combinações e confira a divisão estimada. Na **Conferência de resultados**, informe manualmente seis dezenas para comparar os registros em Meus jogos. [Relatório das ferramentas](docs/reports/stage-07-complementary-tools.md) · [Capturas](docs/evidence/stage-07/README.md)
 
 ## Revisar o catálogo do quiz
 

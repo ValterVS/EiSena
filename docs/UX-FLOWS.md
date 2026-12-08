@@ -5,7 +5,7 @@
 | Navegação | Rotas |
 | --- | --- |
 | Principal | `/`, `/montar-jogos/`, `/quiz/`, `/meus-jogos/` |
-| Ferramentas complementares, a partir da página inicial | `/calculadora/`, `/gerador/`, `/boloes/`, `/resultados/` |
+| Ferramentas complementares, a partir da página inicial | `/calculadora/`, `/gerador/`, `/bolao/`, `/resultados/` |
 | Rodapé institucional | `/sobre/`, `/privacidade/`, `/termos/`, `/transparencia/`, `/contato/` |
 
 O endereço padrão abre a proposta revisada. A navegação por fragmento mantém o estado demonstrativo em memória entre telas. Em mobile os acessos principais viram uma pilha compacta, preservando três ações no primeiro quadro. Em desktop, essas mesmas ações ficam em três colunas. O cabeçalho leva à página inicial pela marca e a Meus jogos pelo contador.
@@ -50,6 +50,14 @@ Na sexta pergunta, **Ver resultado** calcula e exibe a combinação. O título r
 Em **Meus jogos**, a seção **Exportar em PDF** informa o papel A4 e o conteúdo, mostra o número de jogos da lista e, quando há seleção, exibe a quantidade escolhida e sua estimativa. Cada combinação tem download individual. Marque as caixas para baixar a seleção ou use **Baixar PDF de todas**. A lista permanece disponível para edição mesmo durante a geração. Um erro conserva os registros e permite tentar novamente.
 
 Em **Quiz personalizado**, use **Criar cartão** após ver o resultado. A prévia começa no formato quadrado e segue a aparência atual da tela. **Formato** e **Aparência do cartão** controlam só o arquivo. O texto acima da prévia também informa as dezenas. **Baixar PNG** salva no dispositivo. O botão de compartilhamento oferece o arquivo ou o resumo, conforme o suporte do navegador. **Copiar resumo** disponibiliza texto selecionável quando a permissão de copiar falha. **Fechar cartão** devolve o foco à ação de abertura. [Evidências de interface e arquivos](evidence/stage-06/README.md)
+
+## Ferramentas complementares
+
+- **Combinação aleatória.** Abra a ferramenta na home e acione **Gerar combinação**. O foco vai ao resultado, que pode ser salvo em Meus jogos. Duplicidade, falha de gravação ou ausência de entropia aparecem na própria tela.
+- **Organizador em grupo.** Use um nome opcional e informe quantas pessoas participam. Marque combinações e confira o total e as parcelas estimadas. Salvar guarda uma cópia. Em caso de mudança em Meus jogos, a tela indica a diferença e permite atualizar a cópia. A remoção confirmada afeta somente a organização.
+- **Conferência de resultados.** Digite seis dezenas e acione **Conferir registros**. Campos inválidos recebem foco. A comparação mostra a origem manual, a contagem e as dezenas coincidentes. Alterar ou limpar uma entrada descarta a comparação anterior.
+
+[Capturas](evidence/stage-07/README.md)
 
 ## Revisão editorial do quiz
 
