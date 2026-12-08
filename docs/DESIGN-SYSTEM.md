@@ -6,6 +6,10 @@ A identidade Minimalismo funcional contemporâneo, com DM Sans, trevo e temas cl
 
 Os [tokens da aplicação](../src/styles/tokens.css) organizam as cores, o foco, o espaçamento, a tipografia, os raios, a sombra, a largura e o tempo de transição. A preferência por movimento reduzido elimina a transição dos cards. Os tokens do protótipo seguem disponíveis como referência histórica abaixo. A composição aprovada substitui, na aplicação, o cabeçalho e o rodapé cromaticamente separados da Etapa 01.2.
 
+## Ferramentas da Etapa 03
+
+A grade usa botões de pelo menos 44 px, com número, marca de confirmação e `aria-pressed` para as dezenas selecionadas. Listas de dezenas quebram em várias linhas. Superfícies, campos e avisos usam os tokens dos dois temas. Totais têm destaque tipográfico e rótulo de estimativa. Formulários de limite informam a sintaxe em reais e erros seguem o mesmo padrão visual. Somente a limpeza total usa diálogo de confirmação.
+
 ## Sistema principal
 
 A Etapa 01.1 propõe Minimalismo funcional contemporâneo. Os [tokens revisados](../design/previews/functional.css) complementam os componentes compartilhados do protótipo.

@@ -56,7 +56,7 @@ test("renderiza a página inicial e navega por todas as rotas do menu", async ({
       "content",
       /EiSena/,
     );
-    await page.getByRole("link", { name: "Voltar ao início" }).click();
+    await page.getByRole("link", { name: "EiSena", exact: true }).click();
     await expect(
       page.getByRole("heading", { name: "Ei, faça seu jogo!" }),
     ).toBeVisible();
@@ -74,9 +74,16 @@ test("a navegação estrutural funciona sem JavaScript", async ({ browser }) => 
     const page = await context.newPage();
     await page.goto("/");
     await page.getByRole("link", { name: /Escolher minhas dezenas/ }).click();
-    await expect(page.getByText("Ferramenta em preparação.")).toBeVisible();
+    expect(await page.locator("noscript").textContent()).toContain(
+      "Ative JavaScript para usar a ferramenta local.",
+    );
     await page.getByRole("link", { name: "Meus jogos" }).click();
-    await expect(page.getByText("Sua lista está vazia")).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: "Meus jogos" }),
+    ).toBeVisible();
+    expect(await page.locator("noscript").textContent()).toContain(
+      "Ative JavaScript para usar a ferramenta local.",
+    );
   } finally {
     await context.close();
   }
@@ -93,7 +100,7 @@ test("preserva a aparência na navegação e na recarga e volta ao claro", async
   await toggle.click();
   await expect(root).toHaveAttribute("data-appearance", "green");
   await expect(toggle).toHaveAttribute("aria-pressed", "true");
-  await page.getByRole("link", { name: "Meus jogos" }).click();
+  await page.getByRole("link", { name: /^Meus jogos/ }).click();
   await expect(root).toHaveAttribute("data-appearance", "green");
 
   // The preference is applied even when the hydrated island cannot load.
@@ -217,9 +224,7 @@ for (const appearance of ["light", "green"] as const) {
     }
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto("/meus-jogos/");
-    await expect(
-      page.getByRole("heading", { name: "Sua lista está vazia" }),
-    ).toBeVisible();
+    await expect(page.getByText("Sua lista está vazia.")).toBeVisible();
     await capture(page, `games-${appearance}-390`);
     await page.goto("/quiz/");
     await expect(page.getByText("Ferramenta em preparação.")).toBeVisible();

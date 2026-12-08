@@ -1,6 +1,7 @@
 ---
 import Brand from "./Brand.astro";
 import Icon from "./Icon.astro";
+import GameLink from "../features/games/GameLink";
 import ThemeToggle from "../features/theme/ThemeToggle";
 ---
 
@@ -10,16 +11,9 @@ import ThemeToggle from "../features/theme/ThemeToggle";
     <div class="header-actions">
       <ThemeToggle client:load />
       <nav aria-label="Jogos">
-        <a
-          class="games-link"
-          href="/meus-jogos/"
-          aria-current={
-            Astro.url.pathname === "/meus-jogos/" ? "page" : undefined
-          }
-        >
+        <GameLink current={Astro.url.pathname === "/meus-jogos/"} client:load>
           <Icon name="list" size={20} />
-          Meus jogos
-        </a>
+        </GameLink>
       </nav>
     </div>
   </div>

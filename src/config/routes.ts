@@ -1,3 +1,5 @@
+import { megaSenaRules } from "./lottery-rules";
+
 export type IconName =
   | "quiz"
   | "grid"
@@ -17,7 +19,7 @@ type Route = {
 type Tool = Route & {
   icon: IconName;
   primary?: true;
-  empty?: true;
+  workspace?: "builder" | "games" | "calculator";
 };
 
 export const tools: readonly Tool[] = [
@@ -31,7 +33,8 @@ export const tools: readonly Tool[] = [
   {
     slug: "montar-jogos",
     title: "Escolher minhas dezenas",
-    description: "Monte e organize suas combinações.",
+    description: `Selecione de ${megaSenaRules.selection.min} a ${megaSenaRules.selection.max} dezenas e veja a estimativa antes de salvar.`,
+    workspace: "builder",
     icon: "grid",
     primary: true,
   },
@@ -45,7 +48,8 @@ export const tools: readonly Tool[] = [
   {
     slug: "calculadora",
     title: "Calculadora de gastos",
-    description: "Estime o custo das suas combinações.",
+    description: "Simule uma seleção e acompanhe o total da sua lista.",
+    workspace: "calculator",
     icon: "calculator",
   },
   {
@@ -66,10 +70,9 @@ export const tools: readonly Tool[] = [
 export const savedGames: Tool = {
   slug: "meus-jogos",
   title: "Meus jogos",
-  description:
-    "A lista pessoal de combinações fica disponível quando o armazenamento de jogos for implementado.",
+  description: "Organize as combinações salvas neste navegador.",
   icon: "list",
-  empty: true,
+  workspace: "games",
 };
 
 export const institutionalPages: readonly Route[] = [
@@ -83,7 +86,7 @@ export const institutionalPages: readonly Route[] = [
     slug: "privacidade",
     title: "Privacidade",
     description:
-      "Nesta versão, o navegador armazena somente a preferência de tema. O EiSena não solicita cadastro, dados pessoais ou permissão de rastreamento.",
+      "O navegador guarda o tema, as combinações, o limite opcional de despesas e o rascunho da aba. O EiSena não solicita cadastro nem envia esses dados a serviços externos.",
   },
   {
     slug: "termos",
