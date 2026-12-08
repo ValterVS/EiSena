@@ -24,7 +24,7 @@ O endereço padrão abre a proposta revisada. A navegação por fragmento manté
 | Apresentação | “Ei, faça seu jogo!” e “Escolha como montar suas combinações.” |
 | Ações iniciais | “Meus números da sorte”, “Escolher minhas dezenas”, “Combinação aleatória”. |
 | Quiz | “Seis perguntas rápidas e uma combinação simbólica.” |
-| Resposta livre | “Outra resposta”. “Até 80 caracteres. Evite informações pessoais.” |
+| Resposta livre | “Outra resposta”. “Escreva sua resposta...”. “Até 80 caracteres. Evite informações pessoais ou sensíveis.” |
 | Navegação | “Voltar”, “Continuar”, “Ver resultado”. |
 | Resultado | “Que haja espaço para recomeçar.” |
 | Vazio | “Sua lista está vazia. Adicione uma combinação para ver as dezenas e o total aqui.” |
@@ -38,6 +38,10 @@ Slogans explorados na Etapa 01, para referência histórica: “Um novo ano, nov
 ## Tema claro e verde
 
 Abra qualquer tela revisada ou a galeria e acione **Tema verde**, ao lado de **Meus jogos**, por toque, clique, Enter ou Espaço. Quando o botão estiver pressionado, o verde está ativo. A nova seleção é aplicada sem recriar a tela, preservando o estado em memória. O script de inicialização lê `eisena.appearance` no LocalStorage antes das folhas de estilo. Só o valor `green` ativa o verde. Primeira visita, valor inválido ou armazenamento indisponível usam o claro. A prévia do PDF e os cartões têm cores próprias, independentes da preferência da interface.
+
+## Revisão editorial do quiz
+
+A aplicação exibe o aviso de preparação em `/quiz/`. A galeria interna é de leitura e apresenta as categorias com links diretos, os IDs, a contagem de alternativas e a disponibilidade da resposta livre. Use a galeria para revisar os enunciados e a leitura em mobile. [Como abrir a galeria](../README.md#revisar-o-catálogo-do-quiz) · [Catálogo em Markdown](content/quiz-catalog.md)
 
 ## Visualização local no Windows
 
