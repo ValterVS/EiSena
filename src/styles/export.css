@@ -1,0 +1,69 @@
+.pdf-selection {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-block-size: var(--touch);
+  cursor: pointer;
+}
+
+.pdf-selection input {
+  flex: none;
+  inline-size: 1.1em;
+  block-size: 1.1em;
+  margin: 0;
+  accent-color: var(--selected);
+}
+
+.pdf-tools {
+  padding-block-start: var(--space-sm);
+  border-block-start: 1px solid var(--border);
+}
+
+.pdf-tools h3,
+.card-tools h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.card-tools {
+  padding-block-start: var(--space-md);
+  border-block-start: 1px solid var(--border);
+}
+
+.card-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: var(--space-sm);
+}
+
+.card-options select {
+  text-overflow: ellipsis;
+}
+
+.card-preview {
+  display: block;
+  inline-size: min(100%, 19rem);
+  block-size: auto;
+  max-block-size: 31rem;
+  object-fit: contain;
+  margin-inline: auto;
+}
+
+.card-tools textarea {
+  inline-size: 100%;
+  min-inline-size: 0;
+  padding: 0.5rem;
+  border: 1px solid var(--control);
+  border-radius: var(--radius-sm);
+  resize: vertical;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+.card-tools .game-actions > *,
+.pdf-tools .game-actions > * {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+}
