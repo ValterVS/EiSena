@@ -1,0 +1,43 @@
+---
+import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
+import EmptyState from "../components/EmptyState.astro";
+import InlineNotice from "../components/InlineNotice.astro";
+import { institutionalPages, savedGames, tools } from "../config/routes";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+export const getStaticPaths = (() => [
+  ...[...tools, savedGames].map((tool) => ({
+    params: { section: tool.slug },
+    props: { kind: "tool" as const, ...tool },
+  })),
+  ...institutionalPages.map((page) => ({
+    params: { section: page.slug },
+    props: { kind: "institutional" as const, ...page },
+  })),
+]) satisfies GetStaticPaths;
+
+const page: InferGetStaticPropsType<typeof getStaticPaths> = Astro.props;
+---
+
+<BaseLayout title={page.title} description={page.description}>
+  <div class="intro intro-compact">
+    <h1>{page.title}</h1>
+    <p>{page.description}</p>
+  </div>
+  <div class="reading">
+    {page.kind === "tool" &&
+      (page.empty ? (
+        <EmptyState />
+      ) : (
+        <InlineNotice>Ferramenta em preparação.</InlineNotice>
+      ))}
+    {page.kind === "institutional" && page.slug === "termos" && (
+      <InlineNotice>
+        Texto preliminar, sujeito a revisão antes da publicação.
+      </InlineNotice>
+    )}
+    <a class="button-link" href="/">
+      Voltar ao início
+    </a>
+  </div>
+</BaseLayout>

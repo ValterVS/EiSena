@@ -1,0 +1,26 @@
+---
+import Brand from "./Brand.astro";
+import Icon from "./Icon.astro";
+import ThemeToggle from "../features/theme/ThemeToggle";
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <Brand />
+    <div class="header-actions">
+      <ThemeToggle client:load />
+      <nav aria-label="Jogos">
+        <a
+          class="games-link"
+          href="/meus-jogos/"
+          aria-current={
+            Astro.url.pathname === "/meus-jogos/" ? "page" : undefined
+          }
+        >
+          <Icon name="list" size={20} />
+          Meus jogos
+        </a>
+      </nav>
+    </div>
+  </div>
+</header>

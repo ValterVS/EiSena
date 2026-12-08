@@ -1,11 +1,11 @@
 # Estado do projeto
 
-**Etapa atual:** 01.2 · Alternância entre tema claro e verde para avaliação do proprietário. A recomendação editorial da Etapa 01 não foi aprovada. As propostas e evidências dessa etapa permanecem disponíveis para comparação.
+**Etapa atual:** 02 · Fundação da aplicação. As Etapas 00, 01, 01.1 e 01.2 foram concluídas, e a identidade Minimalismo funcional contemporâneo, com claro e verde, foi aprovada pelo proprietário. O PR #1 foi integrado à `main`.
 
-**Direção principal proposta:** Minimalismo funcional contemporâneo. Trevo original, DM Sans, verde vibrante, fundo claro e ferramentas logo na página inicial. A aprovação da assinatura, das cores e dos fluxos continua pendente.
+**Aplicação:** homepage, rotas estruturais, identidade aprovada, canvas contínuo, composição centralizada e preferência local de tema. Astro estático, React no alternador e TypeScript estrito. As ferramentas de negócio e a persistência de jogos ficam para as etapas previstas no roadmap.
 
-**Decisões confirmadas:** a Etapa 00 foi aprovada com ressalvas. Astro estático, React nas ferramentas e TypeScript estrito seguem aprovados, com persistência versionada e exportação local previstas na arquitetura aprovada. Preservam-se os requisitos funcionais, inclusive os do quiz de 120 perguntas, seis por sessão e resultado determinístico local. A verificação de regras e preços oficiais da Caixa continua pendente.
+**Ressalvas:** auditoria integral de acessibilidade pendente. A avaliação externa registrou faixa, limites e dois preços oficiais de Mega-Sena em 08/12/2026. A consulta pelo Cloud foi bloqueada e ainda há dados da modalidade e de concursos a verificar.
 
-**Próximo passo permitido:** revisão visual pelo proprietário. A Etapa 02 depende de autorização expressa.
+**Próximo passo permitido:** revisão da Etapa 02. A Etapa 03 depende de autorização expressa.
 
-[Relatório da Etapa 01.2](reports/stage-01-2-appearance.md) · [Decisões](DECISIONS.md) · [Roadmap](ROADMAP.md) · [Relatório da Etapa 01.1](reports/stage-01-1-visual-revision.md) · [Relatório da Etapa 01](reports/stage-01-visual-identity.md)
+[Fundação da aplicação](reports/stage-02-app-foundation.md) · [Decisões](DECISIONS.md) · [Roadmap](ROADMAP.md) · [Relatório da Etapa 01.2](reports/stage-01-2-appearance.md)

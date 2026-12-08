@@ -1,5 +1,11 @@
 # Design system proposto
 
+## Aplicação da Etapa 02
+
+A identidade Minimalismo funcional contemporâneo, com DM Sans, trevo e temas claro e verde, está aprovada. Na aplicação, o canvas é contínuo do cabeçalho ao rodapé, em `#F6F8F6` no claro e `#22C55E` no verde. O verde mantém superfícies brancas nos cards e texto escuro no canvas. Introdução e rodapé são centralizados. Os elementos dentro dos cards e estados provisórios mantêm alinhamento adequado à leitura. O conteúdo tem largura máxima de 65 rem, inclusive em ultrawide, e a grade principal passa a três colunas a partir de 48 rem. O controle de tema e o acesso a Meus jogos têm alvos de 44 px.
+
+Os [tokens da aplicação](../src/styles/tokens.css) organizam as cores, o foco, o espaçamento, a tipografia, os raios, a sombra, a largura e o tempo de transição. A preferência por movimento reduzido elimina a transição dos cards. Os tokens do protótipo seguem disponíveis como referência histórica abaixo. A composição aprovada substitui, na aplicação, o cabeçalho e o rodapé cromaticamente separados da Etapa 01.2.
+
 ## Sistema principal
 
 A Etapa 01.1 propõe Minimalismo funcional contemporâneo. Os [tokens revisados](../design/previews/functional.css) complementam os componentes compartilhados do protótipo.

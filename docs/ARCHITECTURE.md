@@ -2,7 +2,7 @@
 
 ## Escolha técnica
 
-O proprietário aprovou **Astro com prioridade para páginas estáticas, TypeScript estrito e React nas ferramentas interativas**, com persistência local versionada e geração local de PDF e imagens. Use HTML pré-renderizado nas páginas editoriais e institucionais e hidrate apenas as ferramentas presentes em cada rota. Mantenha cada fluxo que compartilha estado, como montagem e calculadora, em uma única árvore interativa. Comece com CSS organizado e propriedades customizadas para tokens da Etapa 01. Vitest para domínio e integrações locais, Playwright para navegador e ESLint para análise estática são propostas para a Etapa 02. Avalie Prettier quando definir a convenção de formatação.
+O proprietário aprovou **Astro com prioridade para páginas estáticas, TypeScript estrito e React nas ferramentas interativas**, com persistência local versionada e geração local de PDF e imagens. Use HTML pré-renderizado nas páginas editoriais e institucionais e hidrate apenas as ferramentas presentes em cada rota. Mantenha cada fluxo que compartilha estado, como montagem e calculadora, em uma única árvore interativa. A base usa CSS com tokens semânticos, Vitest para testes unitários, Playwright para integração no navegador e E2E, ESLint para análise estática e Prettier para formatação.
 
 | Opção | Avaliação para o EiSena |
 | --- | --- |
@@ -11,6 +11,14 @@ O proprietário aprovou **Astro com prioridade para páginas estáticas, TypeScr
 | Vite + React | Build simples e boa integração com testes. Uma SPA pura entrega pouca informação editorial no HTML inicial. Pré-renderizar rotas, produzir metadados por página e configurar fallback exigiriam escolhas e manutenção adicionais. |
 
 HTML por página reduz dependência de JavaScript para indexação e leitura inicial. Todas as opções permitem testes e publicidade futura, sujeitos à medição e às políticas aplicáveis. A decisão de biblioteca de PDF, geração de imagem e eventual ferramenta de CSS será guiada por provas de tamanho, compatibilidade e acessibilidade. A saída estática atende a hospedagem comercial sem vincular o produto a um provedor. Backend dedicado, autenticação obrigatória, bancos de dados, microsserviços, filas, workers permanentes e IA paga ficam fora da primeira versão.
+
+## Fundação implementada
+
+Astro gera HTML para 12 rotas a partir de `src/pages/` e do catálogo em `src/config/routes.ts`. `src/layouts/` concentra idioma, metadados, fallback de tema, cabeçalho e rodapé. `src/components/` contém os elementos estáticos reutilizados. `src/features/theme/` é a única ilha React hidratada e `src/lib/` contém o adaptador versionado. Estilos e tokens ficam em `src/styles/`. `public/` distribui o trevo, a fonte DM Sans e sua licença. `tests/` reúne as verificações de unidade e navegador. `design/previews/` preserva o protótipo histórico.
+
+O único dado persistido é a preferência visual em `eisena:preferences:appearance`, no formato `{ version: 1, value: "light" | "green" }`. O layout aplica a preferência antes da pintura e da hidratação, seguindo a mesma chave, versão e lista de valores da ilha. O adaptador valida formato e valores, tolera JSON inválido, armazenamento bloqueado e falhas de escrita. O tema claro é o fallback. O tema do protótipo usava chave e formato distintos.
+
+As ferramentas futuras têm estados de preparação. A tela Meus jogos apresenta vazio inicial. O cabeçalho oferece acesso a essa tela, com o contador reservado até existir persistência de jogos. As quatro páginas institucionais têm conteúdo preliminar. A rota `/jogo-responsavel/` materializa a navegação de transparência e `/bolao/` representa o organizador.
 
 ## Fronteiras e dados locais
 
@@ -48,14 +56,16 @@ Planejar catálogo de modalidade com ID de versão, vigência, fontes oficiais, 
 
 | Fonte primária candidata | Evidência em 08/12/2026 |
 | --- | --- |
-| [Portal Loterias Caixa — Mega-Sena](https://loterias.caixa.gov.br/Paginas/Mega-Sena.aspx) | Tentar confirmar faixa, quantidades, preços, probabilidades, bolões e informações do concurso. O túnel do proxy respondeu 403 antes de consultar a página. |
+| [Portal Loterias Caixa — Mega-Sena](https://loterias.caixa.gov.br/Paginas/Mega-Sena.aspx) | O responsável externo pela avaliação registrou 01–60, seleção de 6–20, R$ 6,00 na simples e R$ 232.560,00 na seleção máxima. A consulta separada pelo Codex Cloud foi bloqueada com 403 no túnel do proxy. |
 | [Endpoint Mega-Sena no domínio Caixa](https://servicebus2.caixa.gov.br/portaldeloterias/api/megasena) | Candidato para resultado e identificação do concurso, pendente de verificação de resposta, suporte e termos. O túnel devolveu 403. |
 | [Portal institucional da Caixa](https://www.caixa.gov.br/) | Ponto de partida complementar para regulamento e comunicados. O túnel devolveu 403. |
 
-O ambiente tem saída restrita e os três hosts estão fora da lista efetiva. Valores, prazos e resultados da Mega da Virada 2026 seguem sem confirmação. Antes de implementar as funcionalidades dependentes ou publicar conteúdo oficial, consultar as páginas ou documentos vigentes, registrar evidência e data em horário de Brasília e reconciliar fontes divergentes. Manter o bloqueio restrito às funcionalidades que exigem os dados.
+A evidência externa de 08/12/2026 está centralizada e versionada em [lottery-evidence.ts](../src/config/lottery-evidence.ts), sem consumo pela interface. Sua vigência e aplicação serão revistas na implementação da montagem. Probabilidades, prazos, horários, bolões e dados de concursos seguem pendentes de confirmação. Antes de implementar as funcionalidades dependentes ou publicar conteúdo oficial, consultar as páginas ou documentos vigentes, registrar evidência e data em horário de Brasília e reconciliar fontes divergentes. Manter o bloqueio restrito às funcionalidades que exigem os dados.
 
 Um backend pode se justificar para atualização centralizada verificável, cache com histórico de concursos, sincronização voluntária ou suporte que exija dados pessoais. Avaliar cada necessidade com custo, ameaças, retenção e conformidade antes de adotar. CDN estática e módulos no cliente atendem ao escopo inicial.
 
 ## SEO e distribuição
 
 Pré-renderizar HTML semântico com URLs estáveis e descritivas. Propostas: `/montar-jogos/`, `/quiz/`, `/mega-da-virada/` e páginas próprias para informações institucionais. Gerar título e descrição únicos, canonical absoluto, Open Graph e imagens sociais editoriais. Gerar sitemap só com páginas públicas canônicas e revisar robots.txt conforme o ambiente. Na preparação, impedir indexação de ambiente privado por controle de acesso e diretivas apropriadas. Atualizar conteúdo sazonal com indicação de edição e fontes. Manter navegação original e direta. Conteúdo em massa, repetição, densidade artificial de termos, promessas de previsão e dados inventados ficam fora da estratégia. Domínio, distribuição oficial e pedidos de indexação dependem da Etapa 12.
+
+A fundação tem títulos e descrições por página, favicon, Open Graph básico e diretiva `noindex, nofollow`. A URL canônica será emitida quando houver um domínio configurado em Astro.

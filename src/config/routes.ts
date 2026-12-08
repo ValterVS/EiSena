@@ -1,0 +1,100 @@
+export type IconName =
+  | "quiz"
+  | "grid"
+  | "dice"
+  | "calculator"
+  | "group"
+  | "check"
+  | "list"
+  | "arrow";
+
+type Route = {
+  slug: string;
+  title: string;
+  description: string;
+};
+
+type Tool = Route & {
+  icon: IconName;
+  primary?: true;
+  empty?: true;
+};
+
+export const tools: readonly Tool[] = [
+  {
+    slug: "quiz",
+    title: "Meus números da sorte",
+    description: "Quiz recreativo com uma combinação simbólica.",
+    icon: "quiz",
+    primary: true,
+  },
+  {
+    slug: "montar-jogos",
+    title: "Escolher minhas dezenas",
+    description: "Monte e organize suas combinações.",
+    icon: "grid",
+    primary: true,
+  },
+  {
+    slug: "gerador",
+    title: "Combinação aleatória",
+    description: "Gerador de combinações para uso recreativo.",
+    icon: "dice",
+    primary: true,
+  },
+  {
+    slug: "calculadora",
+    title: "Calculadora de gastos",
+    description: "Estime o custo das suas combinações.",
+    icon: "calculator",
+  },
+  {
+    slug: "bolao",
+    title: "Organizador de bolão",
+    description: "Organize participantes e despesas em grupo.",
+    icon: "group",
+  },
+  {
+    slug: "resultados",
+    title: "Conferência de resultados",
+    description:
+      "Consulte resultados quando houver uma fonte oficial verificada.",
+    icon: "check",
+  },
+];
+
+export const savedGames: Tool = {
+  slug: "meus-jogos",
+  title: "Meus jogos",
+  description:
+    "A lista pessoal de combinações fica disponível quando o armazenamento de jogos for implementado.",
+  icon: "list",
+  empty: true,
+};
+
+export const institutionalPages: readonly Route[] = [
+  {
+    slug: "sobre",
+    title: "Sobre",
+    description:
+      "EiSena é uma ferramenta gratuita e independente para entretenimento e organização de combinações. O projeto é voltado a adultos e não tem vínculo com a Caixa Econômica Federal.",
+  },
+  {
+    slug: "privacidade",
+    title: "Privacidade",
+    description:
+      "Nesta versão, o navegador armazena somente a preferência de tema. O EiSena não solicita cadastro, dados pessoais ou permissão de rastreamento.",
+  },
+  {
+    slug: "termos",
+    title: "Termos",
+    description:
+      "O conteúdo desta versão é preliminar e tem finalidade recreativa. As ferramentas não registram apostas, recebem pagamentos ou emitem comprovantes.",
+  },
+  {
+    slug: "jogo-responsavel",
+    title: "Transparência e jogo responsável",
+    description:
+      "Combinações não são previsões e não oferecem garantia de ganho. Defina seus próprios limites de tempo e gastos e consulte as fontes oficiais quando precisar de informações sobre concursos.",
+  },
+];
