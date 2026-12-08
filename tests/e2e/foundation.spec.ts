@@ -227,7 +227,9 @@ for (const appearance of ["light", "green"] as const) {
     await expect(page.getByText("Sua lista está vazia.")).toBeVisible();
     await capture(page, `games-${appearance}-390`);
     await page.goto("/quiz/");
-    await expect(page.getByText("Ferramenta em preparação.")).toBeVisible();
+    await expect(
+      page.getByRole("progressbar", { name: "Pergunta 1 de 6" }),
+    ).toBeVisible();
     await capture(page, `quiz-${appearance}-390`);
   });
 
