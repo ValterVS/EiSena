@@ -22,14 +22,16 @@ type Tool = Route & {
   workspace?: "builder" | "games" | "calculator";
 };
 
+export const quizRoute = {
+  slug: "quiz",
+  title: "Quiz personalizado",
+  description: "Seis perguntas para criar uma combinação simbólica.",
+  icon: "quiz",
+  primary: true,
+} satisfies Tool;
+
 export const tools: readonly Tool[] = [
-  {
-    slug: "quiz",
-    title: "Meus números da sorte",
-    description: "Quiz recreativo com uma combinação simbólica.",
-    icon: "quiz",
-    primary: true,
-  },
+  quizRoute,
   {
     slug: "montar-jogos",
     title: "Escolher minhas dezenas",
@@ -86,7 +88,7 @@ export const institutionalPages: readonly Route[] = [
     slug: "privacidade",
     title: "Privacidade",
     description:
-      "O navegador guarda o tema, as combinações, o limite opcional de despesas e o rascunho da aba. O EiSena não solicita cadastro nem envia esses dados a serviços externos.",
+      "O navegador guarda o tema, as combinações, o limite opcional de despesas e o rascunho da montagem na aba. As respostas do quiz ficam em memória durante a sessão. O EiSena não solicita cadastro nem envia esses dados a serviços externos.",
   },
   {
     slug: "termos",

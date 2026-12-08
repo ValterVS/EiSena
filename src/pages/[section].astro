@@ -1,7 +1,12 @@
 ---
 import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
 import InlineNotice from "../components/InlineNotice.astro";
-import { institutionalPages, savedGames, tools } from "../config/routes";
+import {
+  institutionalPages,
+  quizRoute,
+  savedGames,
+  tools,
+} from "../config/routes";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import GameBuilder from "../features/games/GameBuilder";
 import GameList from "../features/games/GameList";
@@ -9,10 +14,12 @@ import CostCalculator from "../features/games/CostCalculator";
 import "../styles/games.css";
 
 export const getStaticPaths = (() => [
-  ...[...tools, savedGames].map((tool) => ({
-    params: { section: tool.slug },
-    props: { kind: "tool" as const, ...tool },
-  })),
+  ...[...tools.filter((tool) => tool.slug !== quizRoute.slug), savedGames].map(
+    (tool) => ({
+      params: { section: tool.slug },
+      props: { kind: "tool" as const, ...tool },
+    }),
+  ),
   ...institutionalPages.map((page) => ({
     params: { section: page.slug },
     props: { kind: "institutional" as const, ...page },

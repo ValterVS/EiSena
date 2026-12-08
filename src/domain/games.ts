@@ -5,11 +5,15 @@ import {
   validateNumbers,
 } from "./lottery";
 import { isCents } from "./money";
+import { quizAlgorithm, quizQuestionCount } from "./quiz/contract";
 
-export type Game = {
+type GameOrigin =
+  | { origin: "manual"; quizAlgorithmVersion?: never }
+  | { origin: "quiz"; quizAlgorithmVersion: typeof quizAlgorithm };
+
+export type Game = GameOrigin & {
   id: string;
   numbers: number[];
-  origin: "manual";
   ruleVersion: typeof megaSenaRules.ruleVersion;
   createdAt: string;
   updatedAt?: string;
@@ -43,7 +47,9 @@ export function isGame(value: unknown): value is Game {
   if (
     !isRecord(value) ||
     !isGameId(value.id) ||
-    value.origin !== "manual" ||
+    (value.origin !== "manual" &&
+      (value.origin !== "quiz" ||
+        value.quizAlgorithmVersion !== quizAlgorithm)) ||
     value.ruleVersion !== megaSenaRules.ruleVersion ||
     !isIsoDate(value.createdAt) ||
     (value.updatedAt !== undefined &&
@@ -54,6 +60,9 @@ export function isGame(value: unknown): value is Game {
   const sorted = validateNumbers(numbers);
   return (
     sorted !== null &&
+    (value.origin !== "quiz" ||
+      value.updatedAt !== undefined ||
+      sorted.length === quizQuestionCount) &&
     Array.isArray(numbers) &&
     sorted.every((number, index) => number === numbers[index])
   );
@@ -95,6 +104,8 @@ export function sameGame(game: Game, expected: Game): boolean {
     game.id === expected.id &&
     game.createdAt === expected.createdAt &&
     game.updatedAt === expected.updatedAt &&
+    game.origin === expected.origin &&
+    game.quizAlgorithmVersion === expected.quizAlgorithmVersion &&
     combinationKey(game.numbers) === combinationKey(expected.numbers)
   );
 }
@@ -109,9 +120,18 @@ export function saveGame(
   id: string,
   now: string,
   previous?: Game,
+  source: GameOrigin = { origin: "manual" },
 ): BookChange {
   const canonical = validateNumbers(numbers);
-  if (!canonical || !isGameId(id) || !isIsoDate(now))
+  if (
+    !canonical ||
+    !isGameId(id) ||
+    !isIsoDate(now) ||
+    (!previous &&
+      source.origin === "quiz" &&
+      (canonical.length !== quizQuestionCount ||
+        source.quizAlgorithmVersion !== quizAlgorithm))
+  )
     return { ok: false, reason: "invalid" };
   if (previous) {
     if (
@@ -139,7 +159,9 @@ export function saveGame(
     : {
         id,
         numbers: canonical,
-        origin: "manual",
+        ...(source.origin === "quiz"
+          ? { origin: "quiz", quizAlgorithmVersion: quizAlgorithm }
+          : { origin: "manual" }),
         ruleVersion: megaSenaRules.ruleVersion,
         createdAt: now,
       };

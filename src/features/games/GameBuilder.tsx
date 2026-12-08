@@ -19,7 +19,12 @@ import {
 import { formatCents } from "../../domain/money";
 import { draftStorage } from "./draft";
 import { ActionFeedback, BookProblem, SpendingContext } from "./GameFeedback";
-import { changeGameBook, useGameBook, type GameError } from "./game-store";
+import {
+  changeGameBook,
+  newGameId,
+  useGameBook,
+  type GameError,
+} from "./game-store";
 
 const { range, selection } = megaSenaRules;
 const availableNumbers = Array.from(
@@ -61,12 +66,6 @@ export default function GameBuilder() {
     return <SelectionEditor key={existing.id} existing={existing} />;
   }
   return <SelectionEditor />;
-}
-
-function newId() {
-  return Array.from(crypto.getRandomValues(new Uint8Array(16)), (byte) =>
-    byte.toString(16).padStart(2, "0"),
-  ).join("");
 }
 
 function SelectionEditor({ existing }: { existing?: Game }) {
@@ -132,7 +131,7 @@ function SelectionEditor({ existing }: { existing?: Game }) {
       return;
     }
     setBusy(true);
-    const id = previous?.id ?? newId();
+    const id = previous?.id ?? newGameId();
     const result = await changeGameBook((current) =>
       saveGame(current, numbers, id, new Date().toISOString(), previous),
     );

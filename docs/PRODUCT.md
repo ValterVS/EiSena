@@ -10,6 +10,7 @@ Geração, organização, exportação e compartilhamento são gratuitos, sem co
 
 | Módulo | Requisitos |
 | --- | --- |
+| Quiz personalizado | Responder a seis perguntas e receber uma combinação simbólica. Organizar o resultado localmente por escolha. |
 | Montagem manual | Exibir as dezenas disponíveis, permitir selecionar e limpar, validar faixa e quantidades oficiais vigentes e impedir repetição dentro do jogo. Mostrar custo estimado. Adicionar, editar e excluir jogos, exibir combinações em ordem legível e sinalizar jogos idênticos pela combinação ordenada. A sinalização distingue duplicidade entre jogos da dezena inválida dentro de um jogo. |
 | Calculadora | Exibir custo por jogo e total em reais, simular quantidades de dezenas e explicar a composição sem incentivar gastos. Limite pessoal opcional com aviso neutro. Valores em centavos inteiros e preços rastreáveis à regra verificada. |
 | Gerenciamento | Identificar, ordenar, editar e excluir jogos. Restaurar após recarga, oferecer limpeza voluntária e informar quando o armazenamento estiver indisponível. Prever migração de versões. |
@@ -30,15 +31,15 @@ A calculadora simula o custo por quantidade de dezenas e mostra a composição d
 
 ### Contrato editorial
 
-O catálogo `1.0.0` reúne **120 perguntas em 12 categorias de 10**. Cada pergunta tem ID estável, enunciado curto, cinco ou seis alternativas predefinidas e suporte à opção adicional **Outra resposta**, que ficará ao final no quiz. Cada alternativa tem ID estável e texto distinto dentro da pergunta. As categorias organizam a diversidade temática. [Catálogo completo](content/quiz-catalog.md)
+O catálogo `1.0.0` reúne **120 perguntas em 12 categorias de 10**. Cada pergunta tem ID estável, enunciado curto, cinco ou seis alternativas predefinidas e suporte à opção adicional **Outra resposta**, que aparece ao final no quiz. Cada alternativa tem ID estável e texto distinto dentro da pergunta. As categorias organizam a diversidade temática. [Catálogo completo](content/quiz-catalog.md)
 
 As perguntas são voltadas ao público adulto brasileiro. Em cada revisão, verificar linguagem, equivalências de sentido, coerência das opções e legibilidade em telas pequenas. Evitar perguntas invasivas, pressupostos socioeconômicos e temas sensíveis. A opção livre orienta a evitar informações pessoais ou sensíveis. Preferências, categorias e respostas têm finalidade recreativa. As probabilidades do sorteio independem das escolhas no quiz.
 
 ### Sessão e resultado
 
-Uma introdução breve explica que o resultado é simbólico. A sessão apresenta seis perguntas diferentes, uma por tela, com progresso anunciado em texto. A seleção aleatória sem reposição busca seis categorias distintas. Voltar e avançar preserva respostas em memória durante a sessão, permite corrigir a escolha e conserva o conjunto selecionado. Iniciar outra sessão permite obter perguntas diferentes. A ordem de alternativas pode permanecer editorial para dar previsibilidade.
+A home leva à primeira pergunta. A sessão apresenta seis perguntas diferentes, uma por tela, selecionadas sem reposição entre as 120. É possível voltar, editar uma resposta e avançar com o mesmo conjunto de perguntas. A opção livre aceita até 80 pontos de código e orienta a evitar dados pessoais ou sensíveis.
 
-A opção de texto livre tem rótulo, limite, mensagem de erro e o mesmo tratamento de equivalência de uma alternativa predefinida. O teclado e o leitor de tela precisam acompanhar mudanças de pergunta, erros e resultado. A revelação é imediata, com movimento opcional reduzível. A mensagem de Ano-Novo tem sentido recreativo e simbólico. O [contrato do algoritmo](ARCHITECTURE.md#quiz-determinístico) define equivalência e repetibilidade. O número finito de combinações admite resultados iguais para respostas distintas.
+A tela final mostra seis dezenas ordenadas e explica o caráter simbólico da combinação. **Adicionar à lista** é uma escolha do usuário e respeita duplicidade e limite informativo de despesas. As respostas ficam em memória enquanto são usadas. [Contrato do algoritmo](QUIZ-ALGORITHM.md)
 
 ## Compartilhamento voluntário
 

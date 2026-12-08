@@ -1,0 +1,74 @@
+[
+  {
+    "name": "predefinidas",
+    "catalogVersion": "1.0.0",
+    "algorithm": "eisena-quiz-v1",
+    "entries": [
+      ["personality-001", "option", "a01"],
+      ["everyday-001", "option", "a02"],
+      ["feelings-001", "option", "a03"],
+      ["imagination-001", "option", "a04"],
+      ["new-year-001", "option", "a05"],
+      ["travel-and-places-001", "option", "a02"]
+    ],
+    "pairs": [
+      ["everyday-001", "option", "a02"],
+      ["feelings-001", "option", "a03"],
+      ["imagination-001", "option", "a04"],
+      ["new-year-001", "option", "a05"],
+      ["personality-001", "option", "a01"],
+      ["travel-and-places-001", "option", "a02"]
+    ],
+    "canonical": "[\"eisena.quiz\",\"eisena-quiz-v1\",\"1.0.0\",[[\"everyday-001\",\"option\",\"a02\"],[\"feelings-001\",\"option\",\"a03\"],[\"imagination-001\",\"option\",\"a04\"],[\"new-year-001\",\"option\",\"a05\"],[\"personality-001\",\"option\",\"a01\"],[\"travel-and-places-001\",\"option\",\"a02\"]]]",
+    "digest": "cc8605dd1b47a457335828ce275164ad5de0fe568f0a3434fd7004dbbad1db4f",
+    "numbers": [2, 3, 20, 45, 47, 49]
+  },
+  {
+    "name": "livres",
+    "catalogVersion": "1.0.0",
+    "algorithm": "eisena-quiz-v1",
+    "entries": [
+      ["personality-001", "custom", "  CAFÉ  com Leite  "],
+      ["everyday-001", "custom", "AÇAÍ"],
+      ["feelings-001", "custom", "Na praça 🎨"],
+      ["imagination-001", "custom", "Luz \"Azul\""],
+      ["new-year-001", "custom", "Dezembro ✨"],
+      ["travel-and-places-001", "custom", "Água, por favor!"]
+    ],
+    "pairs": [
+      ["everyday-001", "custom", "açaí"],
+      ["feelings-001", "custom", "na praça 🎨"],
+      ["imagination-001", "custom", "luz \"azul\""],
+      ["new-year-001", "custom", "dezembro ✨"],
+      ["personality-001", "custom", "café com leite"],
+      ["travel-and-places-001", "custom", "água, por favor!"]
+    ],
+    "canonical": "[\"eisena.quiz\",\"eisena-quiz-v1\",\"1.0.0\",[[\"everyday-001\",\"custom\",\"açaí\"],[\"feelings-001\",\"custom\",\"na praça 🎨\"],[\"imagination-001\",\"custom\",\"luz \\\"azul\\\"\"],[\"new-year-001\",\"custom\",\"dezembro ✨\"],[\"personality-001\",\"custom\",\"café com leite\"],[\"travel-and-places-001\",\"custom\",\"água, por favor!\"]]]",
+    "digest": "ec4e26365fd72864c773d66dd06889a4745de0265ac16ef46f3645b99f4c996d",
+    "numbers": [4, 26, 29, 31, 47, 60]
+  },
+  {
+    "name": "mistas",
+    "catalogVersion": "1.0.0",
+    "algorithm": "eisena-quiz-v1",
+    "entries": [
+      ["personality-001", "option", "a01"],
+      ["everyday-001", "custom", "  CAFé "],
+      ["feelings-001", "option", "a02"],
+      ["imagination-001", "custom", "👩‍🎨"],
+      ["new-year-001", "custom", "Ｆｅｌｉｚ　Ano-Novo!"],
+      ["travel-and-places-001", "option", "a03"]
+    ],
+    "pairs": [
+      ["everyday-001", "custom", "café"],
+      ["feelings-001", "option", "a02"],
+      ["imagination-001", "custom", "👩‍🎨"],
+      ["new-year-001", "custom", "feliz ano-novo!"],
+      ["personality-001", "option", "a01"],
+      ["travel-and-places-001", "option", "a03"]
+    ],
+    "canonical": "[\"eisena.quiz\",\"eisena-quiz-v1\",\"1.0.0\",[[\"everyday-001\",\"custom\",\"café\"],[\"feelings-001\",\"option\",\"a02\"],[\"imagination-001\",\"custom\",\"👩‍🎨\"],[\"new-year-001\",\"custom\",\"feliz ano-novo!\"],[\"personality-001\",\"option\",\"a01\"],[\"travel-and-places-001\",\"option\",\"a03\"]]]",
+    "digest": "2f98eda507b21352d1601bbcdf8bd337cc03f9f2cbc975c5e0ba2097360a7a86",
+    "numbers": [4, 25, 26, 31, 32, 36]
+  }
+]

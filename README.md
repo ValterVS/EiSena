@@ -1,6 +1,6 @@
 # EiSena
 
-Ferramenta web gratuita para entretenimento e organização de combinações, independente da Caixa Econômica Federal. Você já pode montar de 6 a 20 dezenas, organizar combinações neste navegador e simular despesas em reais. Quiz, gerador, bolão, conferência e PDF seguem em preparação.
+Ferramenta web gratuita para entretenimento e organização de combinações, independente da Caixa Econômica Federal. Você já pode montar de 6 a 20 dezenas, organizar combinações neste navegador e simular despesas em reais. O quiz cria uma combinação simbólica a partir de seis respostas. Gerador, bolão, conferência e PDF seguem em preparação.
 
 ## Executar no Windows
 
@@ -9,13 +9,13 @@ Instale **Node.js 24.22.3 ou superior da série 24** e **npm 11**. A partir do P
 ```powershell
 git clone https://github.com/ValterVS/EiSena.git
 Set-Location EiSena
-git switch --track origin/feat/question-catalog
+git switch --track origin/feat/personalized-quiz
 $env:ASTRO_TELEMETRY_DISABLED = '1'
 npm ci
 npm run dev
 ```
 
-Abra `http://localhost:4321/`. Para retomar um checkout existente, use `git fetch origin` e `git switch feat/question-catalog`.
+Abra `http://localhost:4321/quiz/` para experimentar o quiz ou `http://localhost:4321/` para ver as ferramentas. Para retomar um checkout existente, use `git fetch origin` e `git switch feat/personalized-quiz`.
 
 ## Validar e visualizar o build
 
@@ -25,6 +25,7 @@ npm run check
 npm run lint
 npm run format:check
 npm run test
+npm run quiz:review:check
 npx playwright install chromium
 npm run test:e2e
 npm run build
@@ -37,6 +38,10 @@ A visualização da compilação abre em `http://localhost:4321/` com o servidor
 
 [Montagem, lista e calculadora](docs/reports/stage-03-game-management.md) · [Capturas das ferramentas](docs/evidence/stage-03/README.md)
 
+## Quiz personalizado
+
+As respostas ficam em memória até finalizar, sair ou reiniciar. A combinação só entra em **Meus jogos** ao acionar **Adicionar à lista**. Use HTTPS ou localhost para ter acesso à Web Crypto. [Especificação do algoritmo](docs/QUIZ-ALGORITHM.md) · [Relatório do quiz](docs/reports/stage-05-personalized-quiz.md) · [Capturas](docs/evidence/stage-05/README.md)
+
 ## Revisar o catálogo do quiz
 
 No PowerShell, a partir da raiz do repositório:
@@ -47,6 +52,6 @@ Start-Process '.quiz-review\quiz-catalog.html'
 npm run quiz:review:check
 ```
 
-`quiz:review` valida a fonte TypeScript e gera a galeria offline e o Markdown. `quiz:review:check` detecta divergências no Markdown. A galeria permite navegar entre as categorias e fica em uma pasta local fora do build Astro. A rota `/quiz/` da aplicação permanece em preparação.
+`quiz:review` valida a fonte TypeScript e gera a galeria offline e o Markdown. `quiz:review:check` detecta divergências no Markdown. A galeria permite navegar entre as categorias e fica em uma pasta local fora do build Astro.
 
 [Catálogo completo](docs/content/quiz-catalog.md) · [Relatório do catálogo](docs/reports/stage-04-question-catalog.md) · [Capturas da galeria](docs/evidence/stage-04/README.md)

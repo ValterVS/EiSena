@@ -1,0 +1,22 @@
+---
+import { quizRoute } from "../config/routes";
+import Quiz from "../features/quiz/Quiz";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import "../styles/games.css";
+import "../styles/quiz.css";
+---
+
+<BaseLayout title={quizRoute.title} description={quizRoute.description}>
+  <h1 class="visually-hidden">{quizRoute.title}</h1>
+  <noscript>
+    <style is:inline>
+      .quiz-loading {
+        display: none;
+      }
+    </style>
+    <p class="inline-notice reading">
+      Ative JavaScript para responder ao quiz neste navegador.
+    </p>
+  </noscript>
+  <Quiz client:load />
+</BaseLayout>
