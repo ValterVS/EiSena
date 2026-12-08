@@ -1,0 +1,128 @@
+[
+  {
+    "bytes": 929584,
+    "files": 41,
+    "html": 12,
+    "routes": {
+      "/": {
+        "gzip": 73421,
+        "scripts": [
+          "/_astro/ThemeToggle.DroQC5jo.js",
+          "/_astro/client.C8qkQAXW.js",
+          "/_astro/GameLink.CsHulTSB.js",
+          "/_astro/react.BRuyTisD.js",
+          "/_astro/jsx-runtime.DaRUJBPW.js",
+          "/_astro/game-store.td0zr0Lw.js",
+          "/_astro/rolldown-runtime.Dl_DZoUm.js"
+        ],
+        "islands": 2,
+        "external": []
+      },
+      "/quiz/": {
+        "gzip": 92869,
+        "scripts": [
+          "/_astro/ThemeToggle.DroQC5jo.js",
+          "/_astro/client.C8qkQAXW.js",
+          "/_astro/GameLink.CsHulTSB.js",
+          "/_astro/Quiz.DPfmJ4RP.js",
+          "/_astro/game-store.td0zr0Lw.js",
+          "/_astro/jsx-runtime.DaRUJBPW.js",
+          "/_astro/react.BRuyTisD.js",
+          "/_astro/categories.DuwJIUK3.js",
+          "/_astro/GameFeedback.OZq-tR7L.js",
+          "/_astro/NumberList.BkhTRoGK.js",
+          "/_astro/export.BZE2QuYF.js",
+          "/_astro/rolldown-runtime.Dl_DZoUm.js",
+          "/_astro/catalog.D58ue87G.js"
+        ],
+        "islands": 3,
+        "external": []
+      },
+      "/meus-jogos/": {
+        "gzip": 79133,
+        "scripts": [
+          "/_astro/ThemeToggle.DroQC5jo.js",
+          "/_astro/client.C8qkQAXW.js",
+          "/_astro/GameLink.CsHulTSB.js",
+          "/_astro/GameList.CqBXfpTJ.js",
+          "/_astro/react.BRuyTisD.js",
+          "/_astro/jsx-runtime.DaRUJBPW.js",
+          "/_astro/game-store.td0zr0Lw.js",
+          "/_astro/game-document.eHYO-Wn1.js",
+          "/_astro/export.BZE2QuYF.js",
+          "/_astro/GameFeedback.OZq-tR7L.js",
+          "/_astro/NumberList.BkhTRoGK.js",
+          "/_astro/SpendingLimitForm.BC5-pte7.js",
+          "/_astro/rolldown-runtime.Dl_DZoUm.js"
+        ],
+        "islands": 3,
+        "external": []
+      }
+    }
+  },
+  {
+    "bytes": 930654,
+    "files": 41,
+    "html": 12,
+    "routes": {
+      "/": {
+        "gzip": 73421,
+        "scripts": [
+          "/_astro/ThemeToggle.DroQC5jo.js",
+          "/_astro/client.C8qkQAXW.js",
+          "/_astro/GameLink.CsHulTSB.js",
+          "/_astro/react.BRuyTisD.js",
+          "/_astro/jsx-runtime.DaRUJBPW.js",
+          "/_astro/game-store.td0zr0Lw.js",
+          "/_astro/rolldown-runtime.Dl_DZoUm.js"
+        ],
+        "islands": 2,
+        "external": []
+      },
+      "/quiz/": {
+        "gzip": 92897,
+        "scripts": [
+          "/_astro/ThemeToggle.DroQC5jo.js",
+          "/_astro/client.C8qkQAXW.js",
+          "/_astro/GameLink.CsHulTSB.js",
+          "/_astro/Quiz.Bq7NUOhd.js",
+          "/_astro/react.BRuyTisD.js",
+          "/_astro/jsx-runtime.DaRUJBPW.js",
+          "/_astro/game-store.td0zr0Lw.js",
+          "/_astro/categories.DuwJIUK3.js",
+          "/_astro/GameFeedback.OZq-tR7L.js",
+          "/_astro/NumberList.BkhTRoGK.js",
+          "/_astro/export.BZE2QuYF.js",
+          "/_astro/rolldown-runtime.Dl_DZoUm.js",
+          "/_astro/catalog.D58ue87G.js"
+        ],
+        "islands": 3,
+        "external": []
+      },
+      "/meus-jogos/": {
+        "gzip": 79342,
+        "scripts": [
+          "/_astro/ThemeToggle.DroQC5jo.js",
+          "/_astro/client.C8qkQAXW.js",
+          "/_astro/GameLink.CsHulTSB.js",
+          "/_astro/GameList.Bdt4qD3B.js",
+          "/_astro/react.BRuyTisD.js",
+          "/_astro/jsx-runtime.DaRUJBPW.js",
+          "/_astro/game-store.td0zr0Lw.js",
+          "/_astro/game-document.eHYO-Wn1.js",
+          "/_astro/export.BZE2QuYF.js",
+          "/_astro/GameFeedback.OZq-tR7L.js",
+          "/_astro/NumberList.BkhTRoGK.js",
+          "/_astro/SpendingLimitForm.DdKCD9Fj.js",
+          "/_astro/rolldown-runtime.Dl_DZoUm.js"
+        ],
+        "islands": 3,
+        "onDemand": [
+          "/_astro/render-pdf.CTNNmHRw.js",
+          "/brand/trevo.svg"
+        ],
+        "external": []
+      }
+    }
+  }
+]

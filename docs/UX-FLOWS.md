@@ -87,3 +87,7 @@ Start-Process 'http://127.0.0.1:4173/index.html?galeria=arquivo'
 Na galeria da revisão, abra o mostruário, os formatos de compartilhamento ou o conceito de PDF. Em um navegador que permita arquivos locais, também é possível abrir `design\previews\index.html`. Os recursos são locais. Os preços, as dezenas de exemplo e os cartões têm finalidade demonstrativa. Consulte [evidências](evidence/stage-01/README.md).
 
 [Capturas da revisão](evidence/stage-01-1/README.md)
+
+## Foco durante ações e erros
+
+Ao baixar PDF, guardar um registro ou uma organização e copiar o cartão pelo teclado, o foco permanece no acionador durante a espera. Ao recusar um limite inválido, o campo recebe foco e descreve o erro. Ao remover o limite, o foco volta ao campo se estava no botão de remoção. A exclusão individual mostra as dezenas no diálogo de confirmação. Ao cancelar uma exclusão com Escape ou fechar a prévia do cartão, o acionador volta a receber foco. [Cobertura e limitações](reports/stage-08-accessibility-and-responsiveness.md)

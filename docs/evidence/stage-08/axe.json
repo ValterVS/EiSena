@@ -1,0 +1,1034 @@
+{
+  "cartao-verde": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "link-name",
+      "list",
+      "listitem",
+      "meta-viewport",
+      "nested-interactive",
+      "select-name",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "coincidencias-luz": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "autocomplete-valid",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label",
+      "link-name",
+      "list",
+      "listitem",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": [
+          {
+            "target": [
+              ".matched-number:nth-child(2) > span[aria-hidden=\"true\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              ".matched-number:nth-child(3) > span[aria-hidden=\"true\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              ".matched-number:nth-child(1) > span[aria-hidden=\"true\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              ".matched-number:nth-child(5) > span[aria-hidden=\"true\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              ".matched-number:nth-child(7) > span[aria-hidden=\"true\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              ".matched-number:nth-child(12) > span[aria-hidden=\"true\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              ".matched-number:nth-child(13) > span[aria-hidden=\"true\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              ".matched-number:nth-child(20) > span[aria-hidden=\"true\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+          },
+          {
+            "target": [
+              ".game-entry.game-stack:nth-child(3) > ul[aria-label=\"Dezenas da combinação\"] > .matched-number > span[aria-hidden=\"true\"]"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters"
+          }
+        ]
+      }
+    ],
+    "violations": []
+  },
+  "conferencia-invalida": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "autocomplete-valid",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "dialogo-individual-verde": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "list",
+      "listitem",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "dialogo-verde": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "green-bolao": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "autocomplete-valid",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label",
+      "link-name",
+      "list",
+      "listitem",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "green-calculadora": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label",
+      "link-name",
+      "list",
+      "listitem",
+      "meta-viewport",
+      "nested-interactive",
+      "select-name",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "green-gerador": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "green-home": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "green-jogo-responsavel": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "green-meus-jogos": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "list",
+      "listitem",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "green-montar-jogos": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "duplicate-id-aria",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label-content-name-mismatch",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "green-privacidade": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "green-quiz": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "green-resultados": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "autocomplete-valid",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "green-sobre": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "green-termos": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "light-bolao": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "autocomplete-valid",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label",
+      "link-name",
+      "list",
+      "listitem",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "light-calculadora": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label",
+      "link-name",
+      "list",
+      "listitem",
+      "meta-viewport",
+      "nested-interactive",
+      "select-name",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "light-gerador": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "light-home": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "light-jogo-responsavel": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "light-meus-jogos": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "list",
+      "listitem",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "light-montar-jogos": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "duplicate-id-aria",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label-content-name-mismatch",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "light-privacidade": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "light-quiz": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "light-resultados": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "autocomplete-valid",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "light-sobre": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "light-termos": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "limite-invalido": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label",
+      "link-name",
+      "list",
+      "listitem",
+      "meta-viewport",
+      "nested-interactive",
+      "select-name",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  },
+  "quiz-erro-verde": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "rulesPassed": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-body",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "autocomplete-valid",
+      "button-name",
+      "bypass",
+      "color-contrast",
+      "document-title",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "html-has-lang",
+      "html-lang-valid",
+      "image-alt",
+      "label",
+      "link-name",
+      "meta-viewport",
+      "nested-interactive",
+      "target-size"
+    ],
+    "incomplete": [],
+    "violations": []
+  }
+}

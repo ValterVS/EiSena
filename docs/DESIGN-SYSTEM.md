@@ -100,3 +100,7 @@ O foco em superfícies escuras usa #FBE190. O destaque gráfico entra onde há c
 | Publicidade | Exemplo opcional no mostruário, separado das ações e rotulado. Em produção, reservar espaço apenas quando a área estiver habilitada. Evitar posicionamento entre perguntas ou junto a controles críticos. |
 
 Os estados de foco e hover podem ser acionados no [mostruário navegável](../design/previews/index.html?tema=editorial#sistema). Consulte [evidências](evidence/stage-01/README.md) para estados estáticos.
+
+## Controles com texto ampliado e foco
+
+O aviso de falha do tema ocupa uma linha no próprio cabeçalho e pode quebrar internamente. O seletor do cartão usa nomes curtos de formato e mostra o formato completo e as dimensões em texto associado. Ações que aguardam gravação, PDF ou compartilhamento mantêm o foco visível e indicam indisponibilidade temporária. Os alvos medidos da grade, do tema e das ações principais têm altura mínima de 44 CSS px. [Evidências](evidence/stage-08/README.md)
