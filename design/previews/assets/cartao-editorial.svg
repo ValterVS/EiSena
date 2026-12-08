@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img" aria-labelledby="title">
+  <title id="title">EiSena. Que haja espaço para recomeçar. Combinação ilustrativa: 04, 12, 21, 35, 46 e 58.</title>
+  <path fill="#153D30" d="M0 0h720v720H0z"/>
+  <circle cx="520" cy="274" r="94" fill="#DFBB76"/>
+  <path d="M0 560C165 560 179 235 333 235s146 325 387 325v160H0z" fill="#2C5846"/>
+  <g fill="none" stroke="#E2D4A8" stroke-width="2">
+    <path d="M0 560C165 560 179 235 333 235s146 325 387 325"/>
+    <path d="M0 588C165 588 202 267 342 267s143 321 378 321"/>
+    <path d="M0 616C170 616 223 299 351 299s140 317 369 317"/>
+    <path d="M0 644C188 644 240 331 360 331s136 313 360 313"/>
+  </g>
+  <path fill="#153D30" d="M40 33h630v172H40zM40 619h640v70H40z"/>
+  <g fill="#FFFDF0" font-family="Georgia, serif">
+    <text x="57" y="95" font-size="64">EiSena</text>
+    <text x="57" y="157" font-size="36">Que haja espaço para recomeçar.</text>
+  </g>
+  <text x="58" y="667" fill="#FFFDF0" font-family="sans-serif" font-size="35" letter-spacing="4">04 · 12 · 21 · 35 · 46 · 58</text>
+</svg>

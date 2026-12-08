@@ -1,0 +1,101 @@
+@font-face {
+  font-family: Newsreader;
+  src: url("assets/newsreader.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Work Sans";
+  src: url("assets/worksans.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("assets/bricolagegrotesque.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+:root {
+  --bg: #F7F6F0;
+  --subtle: #E4EBE1;
+  --surface: #FFFDF8;
+  --ink: #192D24;
+  --muted: #475A50;
+  --border: #C7D1C5;
+  --control: #718378;
+  --primary: #123D30;
+  --on-primary: #FFFFFF;
+  --accent: #DFBB76;
+  --success: #21583E;
+  --error: #9B2835;
+  --warning: #735014;
+  --disabled: #E3E5DF;
+  --on-disabled: #475A50;
+  --focus: #7B5014;
+  --selected: #123D30;
+  --on-selected: #FFFFFF;
+  --number: #E4EBE1;
+  --sans: "Work Sans", system-ui, sans-serif;
+  --display: Newsreader, Georgia, serif;
+  --s1: .25rem;
+  --s2: .5rem;
+  --s3: .75rem;
+  --s4: 1rem;
+  --s5: 1.5rem;
+  --s6: 2rem;
+  --s7: 3rem;
+  --s8: 4rem;
+  --radius-small: .3rem;
+  --radius: .6rem;
+  --radius-round: 999px;
+  --shadow: 0 12px 36px #192d2410;
+  --content: 76rem;
+  --reading: 43rem;
+  --target: 2.75rem;
+  --fast: 120ms;
+  --reveal: 180ms;
+  --ease: cubic-bezier(.2,.65,.3,1);
+}
+[data-theme="utility"] {
+  --bg: #F1F5FA;
+  --subtle: #DEEAF8;
+  --surface: #FFFFFF;
+  --ink: #152C46;
+  --muted: #455B71;
+  --border: #C0D0E2;
+  --control: #607994;
+  --primary: #153B69;
+  --accent: #F4CA70;
+  --success: #206144;
+  --error: #A1283B;
+  --warning: #755010;
+  --disabled: #DFE6EE;
+  --on-disabled: #455B71;
+  --focus: #744B0B;
+  --selected: #153B69;
+  --number: #DEEAF8;
+  --display: "Work Sans", system-ui, sans-serif;
+  --radius: 1rem;
+}
+[data-theme="celebration"] {
+  --bg: #FAF3FC;
+  --subtle: #EEE2F8;
+  --surface: #FFFBFF;
+  --ink: #352050;
+  --muted: #5B466D;
+  --border: #D9C9E4;
+  --control: #846B96;
+  --primary: #522D78;
+  --accent: #EF9F88;
+  --success: #246044;
+  --error: #9B2946;
+  --warning: #734C17;
+  --disabled: #EAE0EF;
+  --on-disabled: #5B466D;
+  --focus: #752659;
+  --selected: #522D78;
+  --number: #EEE2F8;
+  --display: "Bricolage Grotesque", system-ui, sans-serif;
+  --radius: .85rem;
+}

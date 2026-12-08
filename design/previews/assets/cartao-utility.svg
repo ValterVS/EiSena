@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img" aria-labelledby="title">
+  <title id="title">EiSena. Escolhas leves para o próximo ano. Combinação ilustrativa: 04, 12, 21, 35, 46 e 58.</title>
+  <path fill="#DEEAF8" d="M0 0h720v720H0z"/>
+  <path fill="#153B69" d="M0 0h720v26H0zM48 56h22v22H48zM78 56h22v22H78zM48 86h22v22H48z"/>
+  <circle fill="#153B69" cx="89" cy="97" r="11"/>
+  <text x="119" y="100" fill="#153B69" font-family="sans-serif" font-weight="700" font-size="49">EiSena</text>
+  <path fill="#fff" d="M48 162h624v442H48z"/>
+  <g fill="#153B69" font-family="sans-serif">
+    <text x="80" y="244" font-size="32">Escolhas leves</text>
+    <text x="80" y="293" font-size="32">para o próximo ano.</text>
+    <text x="80" y="397" font-size="36" font-weight="700">04 · 12 · 21 · 35 · 46 · 58</text>
+    <text x="80" y="548" font-size="23">Combinação ilustrativa</text>
+  </g>
+</svg>

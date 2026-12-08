@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img" aria-labelledby="title">
+  <title id="title">EiSena. Que o novo chegue no seu ritmo. Combinação ilustrativa: 04, 12, 21, 35, 46 e 58.</title>
+  <path fill="#392052" d="M0 0h720v720H0z"/>
+  <path d="M64 483c165 0 115-241 250-241 101 0 25 219 158 219 73 0 117-67 177-156" fill="none" stroke="#CBB5F5" stroke-width="44" stroke-linecap="round"/>
+  <path d="M64 540c104 0 109-145 194-145 66 0 47 106 126 106 45 0 85-26 126-66" fill="none" stroke="#EF9F88" stroke-width="20" stroke-linecap="round"/>
+  <circle fill="#E5D657" cx="539" cy="265" r="34"/>
+  <g font-family="sans-serif" fill="#FFF7FD">
+    <text x="55" y="91" font-size="53" font-weight="700">EiSena</text>
+    <text x="55" y="156" font-size="32">Que o novo chegue no seu ritmo.</text>
+    <text x="55" y="658" font-size="36" font-weight="700">04 · 12 · 21 · 35 · 46 · 58</text>
+  </g>
+</svg>

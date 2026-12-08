@@ -1,0 +1,65 @@
+# Navegação e fluxos
+
+## Rotas propostas
+
+| Navegação | Rotas |
+| --- | --- |
+| Principal | `/`, `/montar-jogos/`, `/quiz/`, `/meus-jogos/` |
+| Ferramentas complementares, a partir da página inicial | `/calculadora/`, `/gerador/`, `/boloes/`, `/resultados/` |
+| Rodapé institucional | `/sobre/`, `/privacidade/`, `/termos/`, `/transparencia/`, `/contato/` |
+
+O endereço padrão abre a proposta revisada. A navegação por fragmento mantém o estado demonstrativo em memória entre telas. Em mobile os acessos principais viram uma pilha compacta, preservando três ações no primeiro quadro. Em desktop, essas mesmas ações ficam em três colunas. O cabeçalho leva à página inicial pela marca e a Meus jogos pelo contador.
+
+## Jornadas da direção revisada
+
+- **Montagem:** escolher a ferramenta na página inicial e tocar nas dezenas. A seleção tem marca visual, contador e resumo. Tentar salvar sem seis dezenas oferece instrução. Adicionar, revisar lista, editar, confirmar exclusão, informar limite e ver o conceito de PDF. Tudo fica em memória durante a sessão.
+- **Quiz:** acesso direto à primeira de seis perguntas de exemplo, alternativas nativas e opção de texto livre, retornar preservando respostas, validar avanço e revelar amostra fixa. Abrir prévia, acessar exemplos de cartão e baixar SVG fixo. O fluxo pode ser repetido e as respostas ficam fora dos cartões.
+- **Calculadora:** simular quantidade de jogos e limite opcional. Entradas inválidas recebem mensagem e foco. O valor de R$ 8,00 por jogo pertence apenas ao cenário fictício.
+- **Complementares:** amostra fixa do gerador, cartão de divisão estimada de bolão e conferência em estado indisponível com origem prevista. A conferência informa a indisponibilidade de resultados oficiais na lista da página inicial e na tela da ferramenta.
+
+## Microcopy
+
+| Momento | Exemplo |
+| --- | --- |
+| Apresentação | “Ei, faça seu jogo!” e “Escolha como montar suas combinações.” |
+| Ações iniciais | “Meus números da sorte”, “Escolher minhas dezenas”, “Combinação aleatória”. |
+| Quiz | “Seis perguntas rápidas e uma combinação simbólica.” |
+| Resposta livre | “Outra resposta”. “Até 80 caracteres. Evite informações pessoais.” |
+| Navegação | “Voltar”, “Continuar”, “Ver resultado”. |
+| Resultado | “Que haja espaço para recomeçar.” |
+| Vazio | “Sua lista está vazia. Adicione uma combinação para ver as dezenas e o total aqui.” |
+| Erro | “Escolha seis dezenas para adicionar um jogo.” |
+| Exportação | “Prévia do PDF”. “Este documento não constitui comprovante oficial de aposta.” |
+| Compartilhamento | “Suas respostas não aparecem no cartão.” |
+| Transparência | “Independente da Caixa. Uso recreativo.” |
+
+Slogans explorados na Etapa 01, para referência histórica: “Um novo ano, novas combinações.”, “Suas combinações, em ordem.” e “Todo começo tem um ritmo.” A escolha de slogan cabe ao proprietário.
+
+## Tema claro e verde
+
+Abra qualquer tela revisada ou a galeria e acione **Tema verde**, ao lado de **Meus jogos**, por toque, clique, Enter ou Espaço. Quando o botão estiver pressionado, o verde está ativo. A nova seleção é aplicada sem recriar a tela, preservando o estado em memória. O script de inicialização lê `eisena.appearance` no LocalStorage antes das folhas de estilo. Só o valor `green` ativa o verde. Primeira visita, valor inválido ou armazenamento indisponível usam o claro. A prévia do PDF e os cartões têm cores próprias, independentes da preferência da interface.
+
+## Visualização local no Windows
+
+Com o repositório aberto no PowerShell e Python disponível:
+
+```powershell
+py -3 -m http.server 4173 --bind 127.0.0.1 --directory design/previews
+```
+
+Em outro terminal:
+
+```powershell
+Start-Process 'http://127.0.0.1:4173/index.html'
+```
+
+A página inicial abre a direção revisada. Para explorar todas as telas da revisão ou comparar com a Etapa 01:
+
+```powershell
+Start-Process 'http://127.0.0.1:4173/index.html?galeria=revisao'
+Start-Process 'http://127.0.0.1:4173/index.html?galeria=arquivo'
+```
+
+Na galeria da revisão, abra o mostruário, os formatos de compartilhamento ou o conceito de PDF. Em um navegador que permita arquivos locais, também é possível abrir `design\previews\index.html`. Os recursos são locais. Os preços, as dezenas de exemplo e os cartões têm finalidade demonstrativa. Consulte [evidências](evidence/stage-01/README.md).
+
+[Capturas da revisão](evidence/stage-01-1/README.md)

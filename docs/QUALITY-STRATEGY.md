@@ -1,0 +1,35 @@
+# Estratégia de qualidade
+
+## Cobertura planejada
+
+| Nível | O que exercitar |
+| --- | --- |
+| Unitário | Limites oficiais, dezenas repetidas e jogos iguais, combinações, centavos inteiros, totais e divisão de bolão. Validar exatamente 120 perguntas, IDs e alternativas únicos, cinco ou seis opções mais Outra resposta, categorias suficientes e seis perguntas distintas por sessão. Exercitar normalização, Unicode, escape, serialização, determinismo, derivações, persistência, dados inválidos, falhas de quota e migrações de cada versão suportada. |
+| Integração | Montar, editar e excluir jogos, identificar repetidos, mostrar totais, restaurar após recarga e limpar dados. Quiz com navegação, respostas livres, correções e erro anunciado. Exportação com conteúdo completo. Testar armazenamento indisponível e conferência com fonte indisponível, desatualizada ou inconsistente. |
+| E2E | Playwright em Chromium, Firefox e WebKit, com perfis mobile, tablet e desktop representativos. Montagem, quiz, armazenamento, PDF, compartilhamento e fallbacks, navegação por teclado, estados de erro e regressões. Usar fixtures determinísticas e verificar em dispositivo real quando a API depender do sistema, como compartilhamento nativo. |
+
+Vetores versionados para o quiz devem registrar versões, pares fictícios, bytes canônicos, hash esperado, inteiros derivados e combinação final. Incluir equivalência entre alternativa e texto, ordens permutadas, espaços Unicode, diacríticos compostos e decompostos, caixa, limites, caracteres de escape, IDs duplicados e resposta vazia. Testar invariantes de faixa, quantidade, unicidade e ordenação. Simular valores no limiar de rejeição para demonstrar o mapeamento sem módulo enviesado. Para o gerador e a seleção de perguntas, usar fontes determinísticas injetadas para regressão e checagens estatísticas com semente, amostra e tolerância documentadas. Para categorias, medir a distribuição conforme a política de seleção. Uma mudança de resposta pode alterar a saída, com colisões permitidas.
+
+PDF: validar texto extraído, nomes e acentos, formato BRL, paginação e cabeçalhos, aviso, ordem, total e cobertura de todos os jogos. Casos com um jogo, virada exata de página e grande lote. Inspecionar renderização e impressão para cortes e sobreposição. Cartões: inspecionar proporção, legibilidade, ação voluntária e ausência de respostas nos artefatos e links.
+
+## Acessibilidade e revisão visual
+
+Meta WCAG 2.2 AA. HTML semântico, rótulos, instruções em português simples, erro associado ao campo, anúncios de estado e foco previsível em transições. Interações funcionam por teclado, com ordem de tabulação lógica, indicadores visíveis e foco não encoberto. Contraste de texto normal de pelo menos 4,5:1, texto grande de 3:1, controles e estados de 3:1 onde aplicável. Alvos de 24 × 24 CSS px ou espaçamento equivalente conforme o critério AA, com 44 × 44 CSS px como alvo de projeto para ações principais. Testar com texto ampliado a 200%, reflow a 320 CSS px, movimento reduzido e uso sem distinguir cores. Combinar análise automatizada, teclado e avaliação manual com NVDA e VoiceOver em plataformas representativas. Aplicar o protocolo de capturas da [Direção visual](DESIGN-DIRECTION.md#critérios-de-uso-e-revisão).
+
+## Desempenho e SEO
+
+| Contexto | Meta inicial proposta |
+| --- | --- |
+| Usuários reais | Core Web Vitals no percentil 75 por categoria de dispositivo: LCP ≤ 2,5 s, CLS ≤ 0,1 e INP ≤ 200 ms. Aferir com volume suficiente e coleta aprovada. Sem amostra, marcar como indisponível. |
+| Laboratório mobile | Em build de produção e perfil fixo de dispositivo e rede, mediana de três execuções: LCP ≤ 2,5 s, CLS ≤ 0,1, TBT ≤ 200 ms. TBT é diagnóstico de bloqueio de CPU. Testar interações representativas em dispositivo modesto para investigar latência. |
+| Orçamento de transferência inicial | Até 250 KiB transferidos comprimidos na primeira navegação, sendo até 100 KiB de JavaScript em páginas editoriais e até 150 KiB nas ferramentas. Incluir imagens e fontes no total, registrar rota, cache frio e perfil de rede. Ajustes exigem evidência. |
+| SEO | HTML pré-renderizado com conteúdo, títulos, descrições, canonical e links navegáveis. Checar Open Graph, sitemap, robots e status HTTP no ambiente apropriado. Monitorar indexação só após autorização de publicação. |
+| Acessibilidade | WCAG 2.2 AA como meta de conformidade. Resolver violações automatizadas confirmadas nas rotas principais e validar manualmente os critérios aplicáveis. |
+
+Usar CDN, arquivos com hash e cache longo para assets imutáveis, revalidação para HTML e conteúdo sujeito a vigência. Reduzir hidratação inicial, carregar bibliotecas pesadas sob demanda, otimizar tamanhos de imagens e fontes, reservar espaço de mídia e publicidade e medir em conexão móvel limitada. Registrar perfil, versões, rotas, número de rodadas e resultados. Nesta etapa os indicadores são metas.
+
+## Privacidade, segurança e verificação de lançamento
+
+Validar valores e tamanhos em cada fronteira, incluindo estado local, PDF e imagem. Exercitar texto com caracteres especiais e marcações como texto literal em entradas e saídas. Verificar CSP em build hospedado de teste, revisar dependências e arquivo de travamento, conferir ausência de segredos e inspecionar solicitações de rede para detectar qualquer saída de respostas do quiz. Conferir opt-out, consentimento quando aplicável, limpeza de dados, modo em memória e ausência de quebra funcional com recursos comerciais desabilitados. Usar dados fictícios em testes e relatórios.
+
+Na Etapa 02, propor checagens de tipo, lint, build, testes e catálogo, e checagens E2E à medida que fluxos existirem. A Etapa 10 consolida regressões e evidências. Registrar comandos e distinguir verificações documentais, testes realmente executados, omitidos e bloqueados. Falhas graves de acessibilidade, privacidade ou integridade de regras impedem a publicação da capacidade afetada.

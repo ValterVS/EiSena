@@ -1,0 +1,23 @@
+# Registro de decisões
+
+Confirmada indica requisito expresso pelo proprietário no escopo de uma etapa ou em sua aprovação. Proposta técnica aguarda aceitação. Provisória indica hipótese que será avaliada em etapa posterior. Pendente exige uma decisão ou evidência adicional.
+
+| ID | Estado | Decisão ou questão | Referência |
+| --- | --- | --- | --- |
+| D01 | Confirmada | EiSena independente, gratuito, em pt-BR, para adultos e com acesso sem cadastro obrigatório. Lançamento temático ligado à Mega da Virada 2026, com evolução para outras temporadas. | [Produto](PRODUCT.md) |
+| D02 | Confirmada | Finalidade recreativa e organizacional, processamento local de respostas, sem apostas, pagamentos, promessas de ganhos ou compartilhamento obrigatório. | [Produto](PRODUCT.md) |
+| D03 | Confirmada | 120 perguntas, seis distintas por sessão, cinco ou seis alternativas mais resposta livre em cada. Geração determinística, versionada e independente do sorteio das perguntas. | [Quiz](PRODUCT.md#quiz-personalizado) |
+| D04 | Confirmada | Regras externas verificadas em fonte oficial antes do uso. Aprovação de etapas, despesas e publicação pertence a Valter da Silva. | [Roadmap](ROADMAP.md) |
+| D05 | Confirmada | Astro com prioridade para páginas estáticas, React nas ferramentas interativas, TypeScript estrito e execução prioritariamente no navegador, sem backend dedicado ou banco de dados inicial. | [Arquitetura](ARCHITECTURE.md#escolha-técnica) |
+| D06 | Confirmada | Persistência local versionada e geração local de PDF e imagens. | [Arquitetura](ARCHITECTURE.md#fronteiras-e-dados-locais) |
+| D07 | Proposta técnica | Sorteio estratificado por categoria e contrato determinístico inicial com normalização Unicode, SHA-256 e amostragem sem viés de módulo. Aprovar limites e vetores antes de estabilizar a versão. | [Quiz determinístico](ARCHITECTURE.md#quiz-determinístico) |
+| D08 | Provisória | Paleta, tipografia e metas iniciais de qualidade sujeitas à aprovação visual e a medições. | [Direção visual](DESIGN-DIRECTION.md), [Qualidade](QUALITY-STRATEGY.md) |
+| D09 | Pendente | Validar fontes oficiais, vigência das regras e cronograma do concurso de 2026. Aprovação do calendário de produto depende da viabilidade após essa verificação. | [Regras oficiais](ARCHITECTURE.md#regras-oficiais-e-serviços-futuros) |
+| D10 | Pendente | Fixar versões e ferramentas de qualidade na fase técnica. Selecionar bibliotecas de PDF e imagem, formatos finais e limites operacionais após provas de compatibilidade e peso. | [Roadmap](ROADMAP.md) |
+| D11 | Pendente | Escolher domínio e hospedagem, aprovar publicação e revisar textos jurídicos, privacidade, consentimento e eventual AdSense. A aprovação do programa de anúncios é externa. | [Arquitetura](ARCHITECTURE.md) |
+| D12 | Confirmada | Etapa 00 aprovada com ressalva de acesso às fontes da Caixa. Etapa 01 autorizada pelo proprietário. | [Estado do projeto](PROJECT-STATUS.md) |
+| D13 | Histórica, não aprovada | Editorial contemporâneo foi a recomendação da Etapa 01. O proprietário não aprovou a direção editorial. As três propostas da etapa ficam no arquivo de comparação. | [Direção visual](DESIGN-DIRECTION.md) |
+| D14 | Pendente | Aprovar a revisão visual e autorizar expressamente a Etapa 02. Confirmar pesquisa formal da marca antes da adoção pública. | [Estado do projeto](PROJECT-STATUS.md) |
+| D15 | Confirmada | Minimalismo funcional contemporâneo é a direção da revisão. Fundo claro, verde vibrante e acesso direto às ferramentas prevalecem quando há conflito com a orientação anterior. Os requisitos funcionais e a arquitetura aprovada permanecem. | [Direção visual](DESIGN-DIRECTION.md#minimalismo-funcional-contemporâneo) |
+| D16 | Pendente | Aprovar visualmente o trevo original proposto, DM Sans, a paleta semântica e os fluxos revisados. | [Design system](DESIGN-SYSTEM.md#sistema-principal) |
+| D17 | Implementada, em revisão | Tema claro padrão e tema verde opcional no mesmo protótipo, com preferência visual local. Cartões e PDF preservam suas cores. | [Design system](DESIGN-SYSTEM.md#aparências-clara-e-verde) |
