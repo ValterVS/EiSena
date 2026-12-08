@@ -29,3 +29,5 @@ Confirmada indica requisito expresso pelo proprietário no escopo de uma etapa o
 | D23 | Implementada, em revisão | Galeria HTML offline e Markdown gerados da fonte TypeScript validada. Somente o Markdown e as evidências ficam versionados. | [Revisão](../README.md#revisar-o-catálogo-do-quiz) |
 | D24 | Implementada, em revisão | Sorteio uniforme sem reposição no catálogo completo. Derivação `eisena-quiz-v1` com SHA-256, amostragem por rejeição e tipos separados para alternativa e texto livre. | [Algoritmo](QUIZ-ALGORITHM.md) |
 | D25 | Implementada, em revisão | Respostas em memória da sessão. Inclusão voluntária na lista v1 com origem e versão do algoritmo. | [Arquitetura](ARCHITECTURE.md#quiz-determinístico) |
+| D26 | Implementada, em revisão | PDF A4 local com pdf-lib sob demanda, instantâneo de campos permitidos e tipografia WinAnsi validada. | [Relatório da exportação](reports/stage-06-export-and-sharing.md) |
+| D27 | Implementada, em revisão | Cartões Canvas fixos, opção de compartilhar arquivo ou texto pelo navegador e download ou cópia como alternativas. | [Fluxo](UX-FLOWS.md#exportação-e-compartilhamento) |

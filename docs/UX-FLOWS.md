@@ -45,6 +45,12 @@ A primeira pergunta abre em `/quiz/` com uma introdução curta e barra `Pergunt
 
 Na sexta pergunta, **Ver resultado** calcula e exibe a combinação. O título recebe foco, as dezenas aparecem em ordem e a tela oferece **Adicionar à lista**, acesso a **Meus jogos** e retorno à home. Duplicidade e falha de gravação conservam o resultado para consulta. [Capturas do quiz](evidence/stage-05/README.md)
 
+## Exportação e compartilhamento
+
+Em **Meus jogos**, a seção **Exportar em PDF** informa o papel A4 e o conteúdo, mostra o número de jogos da lista e, quando há seleção, exibe a quantidade escolhida e sua estimativa. Cada combinação tem download individual. Marque as caixas para baixar a seleção ou use **Baixar PDF de todas**. A lista permanece disponível para edição mesmo durante a geração. Um erro conserva os registros e permite tentar novamente.
+
+Em **Quiz personalizado**, use **Criar cartão** após ver o resultado. A prévia começa no formato quadrado e segue a aparência atual da tela. **Formato** e **Aparência do cartão** controlam só o arquivo. O texto acima da prévia também informa as dezenas. **Baixar PNG** salva no dispositivo. O botão de compartilhamento oferece o arquivo ou o resumo, conforme o suporte do navegador. **Copiar resumo** disponibiliza texto selecionável quando a permissão de copiar falha. **Fechar cartão** devolve o foco à ação de abertura. [Evidências de interface e arquivos](evidence/stage-06/README.md)
+
 ## Revisão editorial do quiz
 
 A galeria interna é de leitura e apresenta as categorias com links diretos, os IDs, a contagem de alternativas e a disponibilidade da resposta livre. Use a galeria para revisar os enunciados e a leitura em mobile. [Como abrir a galeria](../README.md#revisar-o-catálogo-do-quiz) · [Catálogo em Markdown](content/quiz-catalog.md)

@@ -18,6 +18,10 @@ A suíte unitária cobre todos os valores entre 6 e 20 dezenas, entradas inváli
 
 Vitest verifica o sorteio, o contrato do catálogo e das respostas, o estado da sessão, a normalização Unicode, os vetores independentes, o digest, a derivação e a compatibilidade do armazenamento manual. Playwright exercita preenchimento, navegação, teclado, privacidade, falhas de gravação e digest, reinício, determinismo, temas e reflow. O teste de reflow usa as dez larguras de 320 a 3440 px para a pergunta com seis opções e o resultado. Os estados de validação e resultado passam por axe nos dois temas. [Especificação e vetores](QUIZ-ALGORITHM.md) · [Relatório](reports/stage-05-personalized-quiz.md)
 
+## Exportação e compartilhamento
+
+Vitest cobre os modelos de exportação, seleção, validação, custos, privacidade e escolha de payload do Web Share. Playwright baixa e abre PDFs de um, dois, dez e cinquenta registros, inspeciona cabeçalhos, páginas A4 e metadados, verifica PNGs e simula Web Share para arquivo, texto, cancelamento e erro. Também verifica Clipboard API, recuperação de erro, reflow nos dois temas de 320 a 3440 px, texto a 200% e axe. Os PDFs reais passam por Poppler para extração e conferência do texto e das dimensões. As imagens passam por validação de formato, inspeção de metadados e revisão visual. [Evidências](evidence/stage-06/README.md) · [Resultados](reports/stage-06-export-and-sharing.md)
+
 ## Cobertura planejada
 
 | Nível | O que exercitar |
