@@ -1,4 +1,4 @@
-import { useState, type SubmitEvent } from "react";
+import { useRef, useState, type SubmitEvent } from "react";
 import { setSpendingLimit, type GameBook } from "../../domain/games";
 import { parseBrazilianMoney } from "../../domain/money";
 import { changeGameBook, type GameError } from "./game-store";
@@ -16,14 +16,23 @@ export default function SpendingLimitForm({
   const [error, setError] = useState<GameError | null>(null);
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
+  const updating = useRef(false);
+  const field = useRef<HTMLInputElement>(null);
+  const removeButton = useRef<HTMLButtonElement>(null);
 
   async function update(limit: number | null) {
+    if (updating.current) return;
+    updating.current = true;
+    const previousFocus = document.activeElement;
+    const removingWithFocus =
+      limit === null && previousFocus === removeButton.current;
     setBusy(true);
     setError(null);
     setMessage("");
     const result = await changeGameBook((current) =>
       setSpendingLimit(current, limit),
     );
+    updating.current = false;
     setBusy(false);
     if (!result.ok) {
       setError(result.reason);
@@ -32,15 +41,24 @@ export default function SpendingLimitForm({
     setValue("");
     setInvalid(false);
     setMessage(limit === null ? "Limite removido." : "Limite pessoal salvo.");
+    if (
+      removingWithFocus &&
+      (document.activeElement === previousFocus ||
+        document.activeElement === document.body)
+    ) {
+      field.current?.focus();
+    }
   }
 
   function save(event: SubmitEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (updating.current) return;
     const cents = parseBrazilianMoney(value);
     if (cents === null) {
       setInvalid(true);
       setError(null);
       setMessage("");
+      field.current?.focus();
       return;
     }
     void update(cents);
@@ -55,10 +73,12 @@ export default function SpendingLimitForm({
         </label>
         <input
           id="spending-limit"
+          ref={field}
           type="text"
           inputMode="decimal"
           maxLength={28}
           value={value}
+          readOnly={busy}
           aria-invalid={invalid || undefined}
           aria-describedby={invalid ? "limit-help limit-error" : "limit-help"}
           onChange={(event) => {
@@ -76,7 +96,7 @@ export default function SpendingLimitForm({
       <div className="game-actions">
         <button
           className="game-button game-secondary"
-          disabled={busy}
+          aria-disabled={busy || undefined}
           type="submit"
         >
           Salvar limite
@@ -84,7 +104,8 @@ export default function SpendingLimitForm({
         {book.spendingLimit !== null && (
           <button
             className="game-button game-secondary"
-            disabled={busy}
+            aria-disabled={busy || undefined}
+            ref={removeButton}
             type="button"
             onClick={() => void update(null)}
           >

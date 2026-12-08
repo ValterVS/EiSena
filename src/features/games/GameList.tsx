@@ -15,11 +15,13 @@ import { changeGameBook, useGameBook, type GameError } from "./game-store";
 import NumberList from "./NumberList";
 import SpendingLimitForm from "./SpendingLimitForm";
 
+type Confirmation =
+  | { scope: "all"; games: readonly Game[] }
+  | { scope: "one"; game: Game; index: number };
+
 export default function GameList() {
   const snapshot = useGameBook();
-  const [confirmation, setConfirmation] = useState<readonly Game[] | null>(
-    null,
-  );
+  const [confirmation, setConfirmation] = useState<Confirmation | null>(null);
   const [error, setError] = useState<GameError | null>(null);
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
@@ -29,6 +31,7 @@ export default function GameList() {
   const pdf = usePdfExport();
   const dialog = useRef<HTMLDialogElement>(null);
   const listTitle = useRef<HTMLHeadingElement>(null);
+  const deleting = useRef(false);
 
   useEffect(() => {
     const url = new URL(window.location.href);
@@ -38,6 +41,12 @@ export default function GameList() {
       window.history.replaceState(null, "", url);
     }
   }, []);
+
+  useEffect(() => {
+    if (confirmation && dialog.current && !dialog.current.open) {
+      dialog.current.showModal();
+    }
+  }, [confirmation]);
 
   if (!snapshot.ok)
     return (
@@ -50,32 +59,26 @@ export default function GameList() {
   const total = gamesTotal(book.games);
   const selectedGames = selectGames(book.games, selection);
 
-  async function remove(game: Game) {
-    setBusy(true);
-    setError(null);
-    setMessage("");
-    const result = await changeGameBook((current) => removeGame(current, game));
-    setBusy(false);
-    if (result.ok) {
-      setMessage("Combinação excluída.");
-      listTitle.current?.focus();
-    } else {
-      setError(result.reason);
-    }
-  }
-
-  async function clear() {
-    if (!confirmation) return;
+  async function confirmDeletion() {
+    if (!confirmation || deleting.current) return;
+    deleting.current = true;
     setBusy(true);
     setError(null);
     setMessage("");
     const result = await changeGameBook((current) =>
-      clearGames(current, confirmation),
+      confirmation.scope === "all"
+        ? clearGames(current, confirmation.games)
+        : removeGame(current, confirmation.game),
     );
+    deleting.current = false;
     setBusy(false);
     dialog.current?.close();
     if (result.ok) {
-      setMessage("Todas as combinações foram excluídas.");
+      setMessage(
+        confirmation.scope === "all"
+          ? "Todas as combinações foram excluídas."
+          : "Combinação excluída.",
+      );
       listTitle.current?.focus();
     } else {
       setError(result.reason);
@@ -110,7 +113,7 @@ export default function GameList() {
                 <button
                   className="game-button"
                   type="button"
-                  disabled={pdf.pending}
+                  aria-disabled={pdf.pending || undefined}
                   onClick={() => void pdf.exportGames(book.games)}
                 >
                   Baixar PDF de todas ({book.games.length})
@@ -119,7 +122,7 @@ export default function GameList() {
                   <button
                     className="game-button game-secondary"
                     type="button"
-                    disabled={pdf.pending}
+                    aria-disabled={pdf.pending || undefined}
                     onClick={() => void pdf.exportGames(selectedGames)}
                   >
                     Baixar seleção
@@ -187,7 +190,7 @@ export default function GameList() {
                       type="button"
                       className="game-button game-secondary"
                       aria-label={`Baixar PDF da combinação ${index + 1}`}
-                      disabled={pdf.pending}
+                      aria-disabled={pdf.pending || undefined}
                       onClick={() => void pdf.exportGames([game])}
                     >
                       Baixar PDF
@@ -197,7 +200,9 @@ export default function GameList() {
                       className="game-button game-secondary"
                       disabled={busy}
                       aria-label={`Excluir combinação ${index + 1}`}
-                      onClick={() => void remove(game)}
+                      onClick={() =>
+                        setConfirmation({ scope: "one", game, index })
+                      }
                     >
                       Excluir
                     </button>
@@ -213,10 +218,9 @@ export default function GameList() {
                 type="button"
                 className="game-button game-secondary"
                 disabled={busy}
-                onClick={() => {
-                  setConfirmation(book.games);
-                  dialog.current?.showModal();
-                }}
+                onClick={() =>
+                  setConfirmation({ scope: "all", games: book.games })
+                }
               >
                 Excluir todas
               </button>
@@ -242,13 +246,20 @@ export default function GameList() {
       <dialog
         ref={dialog}
         className="game-dialog panel game-stack"
-        aria-labelledby="clear-title"
+        aria-labelledby="deletion-title"
         onClose={() => setConfirmation(null)}
         onCancel={(event) => {
           if (busy) event.preventDefault();
         }}
       >
-        <h2 id="clear-title">Excluir todas as combinações?</h2>
+        <h2 id="deletion-title">
+          {confirmation?.scope === "one"
+            ? `Excluir combinação ${confirmation.index + 1}?`
+            : "Excluir todas as combinações?"}
+        </h2>
+        {confirmation?.scope === "one" && (
+          <NumberList numbers={confirmation.game.numbers} />
+        )}
         <p>O limite pessoal será mantido.</p>
         <div className="game-actions">
           <button
@@ -262,8 +273,8 @@ export default function GameList() {
           <button
             className="game-button"
             type="button"
-            disabled={busy}
-            onClick={() => void clear()}
+            aria-disabled={busy || undefined}
+            onClick={() => void confirmDeletion()}
           >
             Confirmar exclusão
           </button>

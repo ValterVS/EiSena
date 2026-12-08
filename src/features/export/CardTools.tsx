@@ -164,6 +164,7 @@ export default function CardTools({
           <select
             id="card-format"
             value={format}
+            aria-describedby="card-dimensions"
             disabled={busy}
             onChange={(event) => {
               const next = event.target.value as CardFormat;
@@ -174,10 +175,13 @@ export default function CardTools({
           >
             {Object.entries(cardFormats).map(([value, option]) => (
               <option key={value} value={value}>
-                {option.label} · {option.width} × {option.height}
+                {option.label}
               </option>
             ))}
           </select>
+          <small id="card-dimensions">
+            {model.width} × {model.height} px
+          </small>
         </div>
         <div className="game-field">
           <label htmlFor="card-theme">Aparência do cartão</label>
@@ -238,7 +242,7 @@ export default function CardTools({
           <button
             className="game-button game-secondary"
             type="button"
-            disabled={busy}
+            aria-disabled={busy || undefined}
             onClick={() => void share()}
           >
             {data.files ? "Compartilhar cartão" : "Compartilhar resumo"}
@@ -247,7 +251,7 @@ export default function CardTools({
         <button
           className="game-button game-secondary"
           type="button"
-          disabled={busy}
+          aria-disabled={busy || undefined}
           onClick={() => void copy()}
         >
           Copiar resumo

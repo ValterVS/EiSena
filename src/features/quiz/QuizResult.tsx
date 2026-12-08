@@ -88,7 +88,7 @@ export default function QuizResult({
         <button
           className="game-button"
           type="button"
-          disabled={busy || saved}
+          aria-disabled={busy || saved || undefined}
           onClick={() => void save()}
         >
           {busy ? "Salvando…" : "Adicionar à lista"}

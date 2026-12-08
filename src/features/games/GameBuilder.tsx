@@ -1,5 +1,5 @@
 import NumberList from "./NumberList";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { megaSenaRules } from "../../config/lottery-rules";
 import {
   emptyGameBook,
@@ -81,6 +81,7 @@ function SelectionEditor({ existing }: { existing?: Game }) {
   const [draftFailed, setDraftFailed] = useState(false);
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
+  const saving = useRef(false);
 
   const book = snapshot.ok ? snapshot.value : emptyGameBook;
   const total = gamesTotal(book.games);
@@ -124,29 +125,37 @@ function SelectionEditor({ existing }: { existing?: Game }) {
   }
 
   async function save() {
+    if (saving.current) return;
     setError(null);
     setMessage("");
     if (estimate === null) {
       setMinimumError(true);
       return;
     }
+    saving.current = true;
     setBusy(true);
-    const id = previous?.id ?? newGameId();
-    const result = await changeGameBook((current) =>
-      saveGame(current, numbers, id, new Date().toISOString(), previous),
-    );
-    setBusy(false);
-    if (!result.ok) {
-      setError(result.reason);
-      return;
-    }
-    draft.clear();
-    setDraftFailed(false);
-    if (previous) {
-      window.location.assign("/meus-jogos/?alteracao=edicao");
-    } else {
-      setNumbers([]);
-      setMessage("Combinação salva em Meus jogos.");
+    try {
+      const id = previous?.id ?? newGameId();
+      const result = await changeGameBook((current) =>
+        saveGame(current, numbers, id, new Date().toISOString(), previous),
+      );
+      if (!result.ok) {
+        setError(result.reason);
+        return;
+      }
+      draft.clear();
+      setDraftFailed(false);
+      if (previous) {
+        window.location.assign("/meus-jogos/?alteracao=edicao");
+      } else {
+        setNumbers([]);
+        setMessage("Combinação salva em Meus jogos.");
+      }
+    } catch {
+      setError("unavailable");
+    } finally {
+      saving.current = false;
+      setBusy(false);
     }
   }
 
@@ -273,7 +282,8 @@ function SelectionEditor({ existing }: { existing?: Game }) {
           <button
             className="game-button"
             type="button"
-            disabled={!snapshot.ok || stale || busy}
+            disabled={!snapshot.ok || stale}
+            aria-disabled={busy || undefined}
             onClick={save}
           >
             {previous ? "Salvar edição" : "Adicionar à lista"}
