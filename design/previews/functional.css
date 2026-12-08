@@ -220,3 +220,72 @@
 @media print {
   [data-theme="functional"] .paper { aspect-ratio: auto; min-height: 260mm; }
 }
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+}
+.appearance-toggle {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: var(--target);
+  height: var(--target);
+  padding: 0;
+  border: 1px solid var(--control);
+  border-radius: var(--radius-small);
+  background: var(--surface);
+  color: var(--primary);
+}
+.appearance-toggle:hover,
+.appearance-toggle[aria-pressed="true"] { background: var(--subtle); }
+.appearance-status:empty { display: none; }
+.appearance-status {
+  position: absolute;
+  inset: 100% 0 auto;
+  z-index: 1;
+  padding: .5rem .75rem;
+  background: var(--surface);
+  color: var(--ink);
+  border-bottom: 1px solid var(--border);
+  font-size: .88rem;
+}
+[data-theme="functional"] .header { position: relative; }
+
+[data-appearance="light"]:not([data-theme]) { --bg: #F6F8F6; }
+[data-appearance="green"]:is([data-theme="functional"], :not([data-theme])) {
+  --bg: #22C55E;
+  --chrome: #14743A;
+  --muted: #253D2D;
+  --focus: #16422A;
+  --on-chrome: #FFFFFF;
+  --chrome-border: #155C30;
+}
+[data-theme="functional"][data-appearance="green"] :is(.header, .footer) {
+  background: var(--chrome);
+  color: var(--on-chrome);
+  border-color: var(--chrome-border);
+}
+[data-theme="functional"][data-appearance="green"] .header .brand img {
+  filter: brightness(0) invert(1);
+}
+[data-theme="functional"][data-appearance="green"] .header .games-link {
+  background: var(--surface);
+  border-color: var(--surface);
+}
+[data-theme="functional"][data-appearance="green"] .header .games-link:hover,
+[data-theme="functional"][data-appearance="green"] .header .games-link[aria-current] { background: var(--subtle); }
+[data-theme="functional"][data-appearance="green"] .footer small { color: var(--on-chrome); }
+[data-theme="functional"][data-appearance="green"] :is(.header, .footer) { --focus: #FFFFFF; }
+[data-theme="functional"][data-appearance="green"] .tool-row { border-color: var(--chrome-border); }
+
+@media (max-width: 23.75rem) {
+  [data-theme="functional"] .header .brand { font-size: 1.4rem; }
+  [data-theme="functional"] .header .brand img { width: 1.65rem; height: 1.65rem; }
+  .games-link { padding-inline: .4rem; gap: .3rem; font-size: .85rem; }
+  .games-link svg { display: none; }
+}
+@media print {
+  [data-theme="functional"][data-appearance="green"] body { background: #FFFFFF; }
+}

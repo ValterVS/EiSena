@@ -52,7 +52,7 @@ print("5 pares adicionais de texto e foco em composições escuras passaram.")
 
 functional = palettes["Funcional"]
 for first, second, threshold in (
-    ("ink", "accent", 4.5),
+    ("ink", "bg", 4.5),
     ("primary", "surface", 3),
     ("primary", "subtle", 3),
     ("error", "error-bg", 4.5),
@@ -61,3 +61,16 @@ for first, second, threshold in (
     value = contrast(functional[first], functional[second])
     assert value >= threshold, (first, second, value)
     print(f"Funcional: {first}/{second} = {value:.2f}:1")
+
+green_body = re.search(r'\[data-appearance="green"\]:is\([^\n]+\)\s*\{([^}]+)\}', text)[1]
+green = {**functional, **dict(re.findall(r"--([\w-]+):\s*(#[\dA-F]{6});", green_body))}
+for first, second, threshold in (
+    ("ink", "bg", 4.5),
+    ("muted", "bg", 4.5),
+    ("on-chrome", "chrome", 4.5),
+    ("focus", "bg", 3),
+    ("chrome-border", "bg", 3),
+):
+    value = contrast(green[first], green[second])
+    assert value >= threshold, (first, second, value)
+    print(f"Tema verde: {first}/{second} = {value:.2f}:1")

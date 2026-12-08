@@ -32,7 +32,7 @@ const tools = [
 ];
 const institution = {
   sobre: ["Sobre", "O EiSena é um projeto independente para organizar combinações e explorar experiências recreativas. Este estudo utiliza apenas exemplos."],
-  privacidade: ["Privacidade", "Este protótipo usa a memória da página. Ao recarregar ou trocar de proposta, as respostas e os jogos da sessão são descartados."],
+  privacidade: ["Privacidade", "Este protótipo usa a memória da página. Ao recarregar ou trocar de proposta, as respostas e os jogos da sessão são descartados. Só a preferência de tema é salva no navegador."],
   termos: ["Termos", "A experiência é recreativa e demonstrativa. Nenhum valor exibido é preço oficial e nenhum documento comprova aposta."],
   transparencia: ["Transparência e jogo responsável", "As combinações e mensagens do estudo são ilustrativas. O EiSena não recebe pagamentos, registra apostas ou estima ganhos."],
   contato: ["Contato", "Esta tela representa a futura página de contato. O canal público será definido antes da publicação."],
@@ -77,10 +77,18 @@ function designBar() {
     '<nav class="study-links" aria-label="Propostas visuais">' + directionLinks + '</nav></div></div>';
 }
 
+function appearanceControl() {
+  return '<button type="button" class="appearance-toggle" data-action="appearance" aria-label="Tema verde" aria-pressed="' + appearance.isGreen() +
+    '" title="Alternar tema claro ou verde"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24">' +
+    '<circle cx="12" cy="12" r="8" fill="#fff"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/>' +
+    '<circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>' +
+    '<span id="appearance-status" class="appearance-status" role="status"></span>';
+}
+
 function header() {
   if (isFunctional) {
     const count = games.length;
-    return '<header class="header"><div class="wrap">' + brand() + '<nav aria-label="Meus jogos"><a class="games-link" href="#jogos" aria-label="Meus jogos, ' + count + (count === 1 ? ' jogo' : ' jogos') + '"' +
+    return '<header class="header"><div class="wrap">' + brand() + '<nav class="header-actions" aria-label="Ações do cabeçalho">' + appearanceControl() + '<a class="games-link" href="#jogos" aria-label="Meus jogos, ' + count + (count === 1 ? ' jogo' : ' jogos') + '"' +
       (page === "jogos" ? ' aria-current="page"' : '') + '>' + icon("list", 20) +
       'Meus jogos <span class="game-count" aria-hidden="true">' + count + '</span></a></nav></div></header>';
   }
@@ -356,7 +364,7 @@ function render(focusHeading = false) {
   const body = isReview ? revisionGallery() : isArchive ? gallery() : Object.hasOwn(views, page) ? views[page]() : title(...institution[page]);
   document.documentElement.dataset.theme = theme;
   document.querySelector('link[rel="icon"]').href = "assets/" + theme + ".svg";
-  shell.innerHTML = (isFunctional ? "" : designBar()) + (isGallery ? "" : header()) +
+  shell.innerHTML = (isFunctional ? "" : designBar()) + (isArchive ? "" : header()) +
     '<main class="wrap" id="conteudo" tabindex="-1">' + body + '</main>' + (isGallery ? "" : footer());
   document.title = isFunctional && !isReview ? "EiSena" : "EiSena · " + (isGallery ? "Estudo de identidade" : directions[theme].name);
   if (focusHeading) {
@@ -448,6 +456,12 @@ shell.addEventListener("click", (event) => {
   const button = event.target.closest("button");
   if (!button) return;
   const { action, number: value, edit, delete: remove, demoNumber } = button.dataset;
+  if (action === "appearance") {
+    const saved = appearance.toggle();
+    button.setAttribute("aria-pressed", String(appearance.isGreen()));
+    document.querySelector("#appearance-status").textContent = saved ? "" : "Armazenamento indisponível. Tema claro ativado.";
+    return;
+  }
   if (value) {
     const selected = selection.has(Number(value));
     if (!selected && selection.size === 6) {
