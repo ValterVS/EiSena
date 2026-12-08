@@ -1,5 +1,11 @@
 import { megaSenaRules } from "../../config/lottery-rules";
-import { gameCost, gamesTotal, isGame, type Game } from "../games";
+import {
+  gameCost,
+  gameOriginLabel,
+  gamesTotal,
+  isGame,
+  type Game,
+} from "../games";
 import { numberLabel } from "../lottery";
 import { formatCents, isCents } from "../money";
 
@@ -41,7 +47,7 @@ export function buildGameDocument(games: readonly unknown[], date: Date) {
   const rows = records.map((game, index) => ({
     number: index + 1,
     labels: game.numbers.map(numberLabel),
-    origin: game.origin === "manual" ? "Manual" : "Quiz",
+    origin: gameOriginLabel[game.origin],
     estimatedCost: formatCents(gameCost(game)),
   }));
 
