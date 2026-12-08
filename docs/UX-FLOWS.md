@@ -10,7 +10,7 @@
 
 O endereço padrão abre a proposta revisada. A navegação por fragmento mantém o estado demonstrativo em memória entre telas. Em mobile os acessos principais viram uma pilha compacta, preservando três ações no primeiro quadro. Em desktop, essas mesmas ações ficam em três colunas. O cabeçalho leva à página inicial pela marca e a Meus jogos pelo contador.
 
-## Jornadas da direção revisada
+## Jornadas do protótipo aprovado
 
 - **Montagem:** escolher a ferramenta na página inicial e tocar nas dezenas. A seleção tem marca visual, contador e resumo. Tentar salvar sem seis dezenas oferece instrução. Adicionar, revisar lista, editar, confirmar exclusão, informar limite e ver o conceito de PDF. Tudo fica em memória durante a sessão.
 - **Quiz:** acesso direto à primeira de seis perguntas de exemplo, alternativas nativas e opção de texto livre, retornar preservando respostas, validar avanço e revelar amostra fixa. Abrir prévia, acessar exemplos de cartão e baixar SVG fixo. O fluxo pode ser repetido e as respostas ficam fora dos cartões.
@@ -22,11 +22,11 @@ O endereço padrão abre a proposta revisada. A navegação por fragmento manté
 | Momento | Exemplo |
 | --- | --- |
 | Apresentação | “Ei, faça seu jogo!” e “Escolha como montar suas combinações.” |
-| Ações iniciais | “Meus números da sorte”, “Escolher minhas dezenas”, “Combinação aleatória”. |
-| Quiz | “Seis perguntas rápidas e uma combinação simbólica.” |
+| Ações iniciais | “Quiz personalizado”, “Escolher minhas dezenas”, “Combinação aleatória”. |
+| Quiz | “Responda a seis perguntas e descubra uma combinação inspirada nas suas escolhas.” |
 | Resposta livre | “Outra resposta”. “Escreva sua resposta...”. “Até 80 caracteres. Evite informações pessoais ou sensíveis.” |
 | Navegação | “Voltar”, “Continuar”, “Ver resultado”. |
-| Resultado | “Que haja espaço para recomeçar.” |
+| Resultado | “Sua combinação personalizada”. “Suas escolhas não alteram as probabilidades de premiação.” |
 | Vazio | “Sua lista está vazia. Adicione uma combinação para ver as dezenas e o total aqui.” |
 | Erro | “Escolha seis dezenas para adicionar um jogo.” |
 | Exportação | “Prévia do PDF”. “Este documento não constitui comprovante oficial de aposta.” |
@@ -39,9 +39,15 @@ Slogans explorados na Etapa 01, para referência histórica: “Um novo ano, nov
 
 Abra qualquer tela revisada ou a galeria e acione **Tema verde**, ao lado de **Meus jogos**, por toque, clique, Enter ou Espaço. Quando o botão estiver pressionado, o verde está ativo. A nova seleção é aplicada sem recriar a tela, preservando o estado em memória. O script de inicialização lê `eisena.appearance` no LocalStorage antes das folhas de estilo. Só o valor `green` ativa o verde. Primeira visita, valor inválido ou armazenamento indisponível usam o claro. A prévia do PDF e os cartões têm cores próprias, independentes da preferência da interface.
 
+## Fluxo implementado do quiz
+
+A primeira pergunta abre em `/quiz/` com uma introdução curta e barra `Pergunta 1 de 6`. As opções nativas aparecem em lista. **Outra resposta** abre um campo de uma linha, informa o limite e mostra a contagem por pontos de código. **Continuar** valida a resposta e move o foco para o próximo enunciado. **Voltar** preserva a resposta, inclusive o texto digitado, e leva à home na primeira pergunta. **Reiniciar quiz** descarta a sessão.
+
+Na sexta pergunta, **Ver resultado** calcula e exibe a combinação. O título recebe foco, as dezenas aparecem em ordem e a tela oferece **Adicionar à lista**, acesso a **Meus jogos** e retorno à home. Duplicidade e falha de gravação conservam o resultado para consulta. [Capturas do quiz](evidence/stage-05/README.md)
+
 ## Revisão editorial do quiz
 
-A aplicação exibe o aviso de preparação em `/quiz/`. A galeria interna é de leitura e apresenta as categorias com links diretos, os IDs, a contagem de alternativas e a disponibilidade da resposta livre. Use a galeria para revisar os enunciados e a leitura em mobile. [Como abrir a galeria](../README.md#revisar-o-catálogo-do-quiz) · [Catálogo em Markdown](content/quiz-catalog.md)
+A galeria interna é de leitura e apresenta as categorias com links diretos, os IDs, a contagem de alternativas e a disponibilidade da resposta livre. Use a galeria para revisar os enunciados e a leitura em mobile. [Como abrir a galeria](../README.md#revisar-o-catálogo-do-quiz) · [Catálogo em Markdown](content/quiz-catalog.md)
 
 ## Visualização local no Windows
 

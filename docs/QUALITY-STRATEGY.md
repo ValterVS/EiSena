@@ -14,6 +14,10 @@ A suíte unitária cobre todos os valores entre 6 e 20 dezenas, entradas inváli
 
 `npm run quiz:review:check` confere se o Markdown gerado está atualizado. Ao alterar o conteúdo, rode `npm run quiz:review`, examine as perguntas modificadas na galeria e revise o diff dos dois arquivos de fonte e saída. A galeria é verificada fora do build público. [Relatório de validação](reports/stage-04-question-catalog.md) · [Evidências](evidence/stage-04/README.md)
 
+## Quiz implementado
+
+Vitest verifica o sorteio, o contrato do catálogo e das respostas, o estado da sessão, a normalização Unicode, os vetores independentes, o digest, a derivação e a compatibilidade do armazenamento manual. Playwright exercita preenchimento, navegação, teclado, privacidade, falhas de gravação e digest, reinício, determinismo, temas e reflow. O teste de reflow usa as dez larguras de 320 a 3440 px para a pergunta com seis opções e o resultado. Os estados de validação e resultado passam por axe nos dois temas. [Especificação e vetores](QUIZ-ALGORITHM.md) · [Relatório](reports/stage-05-personalized-quiz.md)
+
 ## Cobertura planejada
 
 | Nível | O que exercitar |
@@ -22,7 +26,7 @@ A suíte unitária cobre todos os valores entre 6 e 20 dezenas, entradas inváli
 | Integração | Montar, editar e excluir jogos, identificar repetidos, mostrar totais, restaurar após recarga e limpar dados. Quiz com navegação, respostas livres, correções e erro anunciado. Exportação com conteúdo completo. Testar armazenamento indisponível e conferência com fonte indisponível, desatualizada ou inconsistente. |
 | E2E | Playwright em Chromium, Firefox e WebKit, com perfis mobile, tablet e desktop representativos. Montagem, quiz, armazenamento, PDF, compartilhamento e fallbacks, navegação por teclado, estados de erro e regressões. Usar fixtures determinísticas e verificar em dispositivo real quando a API depender do sistema, como compartilhamento nativo. |
 
-Vetores versionados para o quiz devem registrar versões, pares fictícios, bytes canônicos, hash esperado, inteiros derivados e combinação final. Incluir equivalência entre alternativa e texto, ordens permutadas, espaços Unicode, diacríticos compostos e decompostos, caixa, limites, caracteres de escape, IDs duplicados e resposta vazia. Testar invariantes de faixa, quantidade, unicidade e ordenação. Simular valores no limiar de rejeição para demonstrar o mapeamento sem módulo enviesado. Para o gerador e a seleção de perguntas, usar fontes determinísticas injetadas para regressão e checagens estatísticas com semente, amostra e tolerância documentadas. Para categorias, medir a distribuição conforme a política de seleção. Uma mudança de resposta pode alterar a saída, com colisões permitidas.
+Vetores versionados para o quiz devem registrar versões, pares fictícios, bytes canônicos, hash esperado, inteiros derivados e combinação final. Incluir a distinção entre alternativa e texto de igual rótulo, ordens permutadas, espaços Unicode, diacríticos compostos e decompostos, caixa, limites, caracteres de escape, IDs duplicados e resposta vazia. Testar invariantes de faixa, quantidade, unicidade e ordenação. Simular valores no limiar de rejeição para demonstrar o mapeamento sem módulo enviesado. Para o gerador e a seleção de perguntas, usar fontes determinísticas injetadas para regressão e checagens estatísticas com semente, amostra e tolerância documentadas. Para categorias, medir a distribuição conforme a política de seleção. Uma mudança de resposta pode alterar a saída, com colisões permitidas.
 
 PDF: validar texto extraído, nomes e acentos, formato BRL, paginação e cabeçalhos, aviso, ordem, total e cobertura de todos os jogos. Casos com um jogo, virada exata de página e grande lote. Inspecionar renderização e impressão para cortes e sobreposição. Cartões: inspecionar proporção, legibilidade, ação voluntária e ausência de respostas nos artefatos e links.
 

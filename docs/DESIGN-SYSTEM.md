@@ -10,6 +10,10 @@ Os [tokens da aplicação](../src/styles/tokens.css) organizam as cores, o foco,
 
 A grade usa botões de pelo menos 44 px, com número, marca de confirmação e `aria-pressed` para as dezenas selecionadas. Listas de dezenas quebram em várias linhas. Superfícies, campos e avisos usam os tokens dos dois temas. Totais têm destaque tipográfico e rótulo de estimativa. Formulários de limite informam a sintaxe em reais e erros seguem o mesmo padrão visual. Somente a limpeza total usa diálogo de confirmação.
 
+## Quiz personalizado
+
+A ilha do quiz usa coluna central de até 37 rem, progresso nativo, alternativas em superfícies arredondadas de pelo menos 44 px e verde de seleção acompanhado do rádio marcado. O campo de texto aparece junto à opção livre. Erros usam a linguagem visual dos formulários da aplicação, com rótulos associados. O resultado reaproveita as dezenas tabulares, os estilos de ação e os avisos de Meus jogos. Os dois temas mantêm o mesmo layout e o resultado aparece sem animação. [Capturas do quiz](evidence/stage-05/README.md)
+
 ## Sistema principal
 
 A Etapa 01.1 propõe Minimalismo funcional contemporâneo. Os [tokens revisados](../design/previews/functional.css) complementam os componentes compartilhados do protótipo.
