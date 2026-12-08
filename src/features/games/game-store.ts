@@ -39,6 +39,12 @@ export function useGameBook() {
   return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 }
 
+export function newGameId() {
+  return Array.from(crypto.getRandomValues(new Uint8Array(16)), (byte) =>
+    byte.toString(16).padStart(2, "0"),
+  ).join("");
+}
+
 export async function changeGameBook(change: (book: GameBook) => BookChange) {
   try {
     const perform = () => {
