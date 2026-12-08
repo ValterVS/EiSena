@@ -1,8 +1,8 @@
-# Arquitetura proposta
+# Arquitetura
 
 ## Escolha técnica
 
-Recomenda-se **Astro com saída estática, TypeScript estrito e React nas ferramentas interativas**. Use HTML pré-renderizado nas páginas editoriais e institucionais e hidrate apenas as ferramentas presentes em cada rota. Mantenha cada fluxo que compartilha estado, como montagem e calculadora, em uma única árvore interativa. Comece com CSS organizado e propriedades customizadas para tokens da Etapa 01. Vitest para domínio e integrações locais, Playwright para navegador e ESLint para análise estática são propostas para a Etapa 02. Avalie Prettier quando definir a convenção de formatação.
+O proprietário aprovou **Astro com prioridade para páginas estáticas, TypeScript estrito e React nas ferramentas interativas**, com persistência local versionada e geração local de PDF e imagens. Use HTML pré-renderizado nas páginas editoriais e institucionais e hidrate apenas as ferramentas presentes em cada rota. Mantenha cada fluxo que compartilha estado, como montagem e calculadora, em uma única árvore interativa. Comece com CSS organizado e propriedades customizadas para tokens da Etapa 01. Vitest para domínio e integrações locais, Playwright para navegador e ESLint para análise estática são propostas para a Etapa 02. Avalie Prettier quando definir a convenção de formatação.
 
 | Opção | Avaliação para o EiSena |
 | --- | --- |

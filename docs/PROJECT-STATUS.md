@@ -1,11 +1,11 @@
 # Estado do projeto
 
-**Etapa atual:** 00 · Fundação. Entregáveis preparados para revisão do proprietário em 08/12/2026.
+**Etapa atual:** 01 · Identidade visual. Propostas, protótipos, design system e evidências preparados para avaliação do proprietário.
 
-**Base:** checkout local de `ValterVS/EiSena` em `main`, originado do commit `78f3274`. O projeto está na fase documental. A proposta recomenda execução estática e processamento local. A escolha de stack depende de aprovação.
+**Decisões confirmadas:** Valter da Silva aprovou a Etapa 00 com ressalvas e aprovou a arquitetura com Astro estático, React nas ferramentas, TypeScript estrito, persistência versionada e exportação local. As fontes oficiais da Caixa continuam pendentes.
 
-**Pendências:** aprovar a Etapa 00, verificar fontes oficiais da Caixa antes de implementar comportamentos dependentes e confirmar as propostas técnicas e visuais nas etapas previstas. O acesso à Caixa foi bloqueado pelo proxy deste ambiente na consulta da fundação.
+**Proposta recomendada:** Editorial contemporâneo, com assinatura Horizonte. Utilitário brasileiro e Celebração contemporânea seguem disponíveis para comparação. Direção, marca, paleta, tipografia, textos e fluxos dependem da escolha do proprietário.
 
-**Próximo passo permitido:** revisão por Valter da Silva. A Etapa 01 começa após autorização expressa e abrange referências, exploração de marca, tokens, fluxos e protótipos.
+**Próximo passo permitido:** revisão e aprovação da Etapa 01. A Etapa 02 depende de autorização expressa.
 
-[Decisões](DECISIONS.md) · [Roadmap](ROADMAP.md) · [Relatório da Etapa 00](reports/stage-00-foundation.md)
+[Decisões](DECISIONS.md) · [Roadmap](ROADMAP.md) · [Relatório da Etapa 01](reports/stage-01-visual-identity.md)
