@@ -13,26 +13,39 @@ export function versionedStorage<T>({
   fallback: T;
   storage: StorageAccess;
 }) {
-  return {
-    read(): T {
-      try {
-        const raw = storage().getItem(key);
-        if (raw === null) return fallback;
-        const envelope: unknown = JSON.parse(raw);
-        if (
-          typeof envelope === "object" &&
-          envelope !== null &&
-          "version" in envelope &&
-          envelope.version === version &&
-          "value" in envelope &&
-          accepts(envelope.value)
-        ) {
-          return envelope.value;
-        }
-      } catch {
-        return fallback;
+  function inspect():
+    | { ok: true; value: T }
+    | { ok: false; reason: "unavailable" | "corrupt" | "unknown-version" } {
+    let raw: string | null;
+    try {
+      raw = storage().getItem(key);
+    } catch {
+      return { ok: false, reason: "unavailable" };
+    }
+    if (raw === null) return { ok: true, value: fallback };
+    try {
+      const envelope: unknown = JSON.parse(raw);
+      if (
+        typeof envelope === "object" &&
+        envelope !== null &&
+        "version" in envelope
+      ) {
+        if (envelope.version !== version)
+          return { ok: false, reason: "unknown-version" };
+        if ("value" in envelope && accepts(envelope.value))
+          return { ok: true, value: envelope.value };
       }
-      return fallback;
+    } catch {
+      return { ok: false, reason: "corrupt" };
+    }
+    return { ok: false, reason: "corrupt" };
+  }
+
+  return {
+    inspect,
+    read(): T {
+      const result = inspect();
+      return result.ok ? result.value : fallback;
     },
     write(value: T): boolean {
       if (!accepts(value)) return false;
