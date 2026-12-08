@@ -30,9 +30,9 @@ A calculadora simula o custo por quantidade de dezenas e mostra a composição d
 
 ### Contrato editorial
 
-A primeira versão terá **exatamente 120 perguntas**, cada uma com ID estável, categoria principal, enunciado curto, cinco ou seis alternativas predefinidas e a opção adicional **Outra resposta**, sempre ao final. Cada alternativa terá ID estável e texto distinto após a normalização. Um campo de texto fica disponível em toda pergunta quando essa opção é selecionada. Orientação proposta para edição e revisão: equilibrar preferências, natureza, cotidiano, lazer, cultura, memórias e Ano-Novo sem impor cotas fixas de conteúdo.
+O catálogo `1.0.0` reúne **120 perguntas em 12 categorias de 10**. Cada pergunta tem ID estável, enunciado curto, cinco ou seis alternativas predefinidas e suporte à opção adicional **Outra resposta**, que ficará ao final no quiz. Cada alternativa tem ID estável e texto distinto dentro da pergunta. As categorias organizam a diversidade temática. [Catálogo completo](content/quiz-catalog.md)
 
-As perguntas devem ser curtas, naturais, diversas e adequadas ao público brasileiro. Evite redundâncias, pressupostos socioeconômicos, perguntas invasivas e pedidos de CPF, contatos, dados bancários ou dados sensíveis. Faça revisão humana de linguagem e equivalências, além da validação automática do catálogo. A criação das perguntas pertence à Etapa 04.
+As perguntas são voltadas ao público adulto brasileiro. Em cada revisão, verificar linguagem, equivalências de sentido, coerência das opções e legibilidade em telas pequenas. Evitar perguntas invasivas, pressupostos socioeconômicos e temas sensíveis. A opção livre orienta a evitar informações pessoais ou sensíveis. Preferências, categorias e respostas têm finalidade recreativa. As probabilidades do sorteio independem das escolhas no quiz.
 
 ### Sessão e resultado
 

@@ -8,11 +8,17 @@
 
 A suíte unitária cobre todos os valores entre 6 e 20 dezenas, entradas inválidas, duplicidade exata, edição, exclusão, limite, centavos e dados persistidos incompatíveis. A suíte de navegador percorre montagem, edição e cancelamento, limpeza, recarga, sincronização entre abas, falha de quota e armazenamento bloqueado. Os estados largos da grade e da lista passam por reflow a 320 px com texto a 200%, além da matriz de 320 a 3440 px nos dois temas.
 
+## Catálogo do quiz
+
+`npm run test` valida a fonte canônica, incluindo distribuição, forma e unicidade de IDs, versão, política de resposta livre, textos ausentes, textos repetidos e limites. A suíte preserva os IDs publicados da primeira versão mesmo após reordenação e usa cópias inválidas do catálogo para exercitar rejeições. Os limites editoriais são 110 pontos de código por pergunta e 42 por alternativa. A detecção de duplicidade considera Unicode NFKC, caixa e espaços. A revisão editorial compara também intenções e opções semelhantes entre categorias.
+
+`npm run quiz:review:check` confere se o Markdown gerado está atualizado. Ao alterar o conteúdo, rode `npm run quiz:review`, examine as perguntas modificadas na galeria e revise o diff dos dois arquivos de fonte e saída. A galeria é verificada fora do build público. [Relatório de validação](reports/stage-04-question-catalog.md) · [Evidências](evidence/stage-04/README.md)
+
 ## Cobertura planejada
 
 | Nível | O que exercitar |
 | --- | --- |
-| Unitário | Limites oficiais, dezenas repetidas e jogos iguais, combinações, centavos inteiros, totais e divisão de bolão. Validar exatamente 120 perguntas, IDs e alternativas únicos, cinco ou seis opções mais Outra resposta, categorias suficientes e seis perguntas distintas por sessão. Exercitar normalização, Unicode, escape, serialização, determinismo, derivações, persistência, dados inválidos, falhas de quota e migrações de cada versão suportada. |
+| Unitário | Limites oficiais, dezenas repetidas e jogos iguais, combinações, centavos inteiros, totais e divisão de bolão. No quiz, testar seis perguntas distintas por sessão, normalização, Unicode, escape, serialização, determinismo e derivações. Exercitar persistência, dados inválidos, falhas de quota e migrações de cada versão suportada. |
 | Integração | Montar, editar e excluir jogos, identificar repetidos, mostrar totais, restaurar após recarga e limpar dados. Quiz com navegação, respostas livres, correções e erro anunciado. Exportação com conteúdo completo. Testar armazenamento indisponível e conferência com fonte indisponível, desatualizada ou inconsistente. |
 | E2E | Playwright em Chromium, Firefox e WebKit, com perfis mobile, tablet e desktop representativos. Montagem, quiz, armazenamento, PDF, compartilhamento e fallbacks, navegação por teclado, estados de erro e regressões. Usar fixtures determinísticas e verificar em dispositivo real quando a API depender do sistema, como compartilhamento nativo. |
 

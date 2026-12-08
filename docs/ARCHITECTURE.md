@@ -31,10 +31,26 @@ O store compartilhado entre ilhas usa eventos `storage` e `pageshow`. Cada alter
 ## Fronteiras e dados locais
 
 - **Páginas e ferramentas** lidam com apresentação, semântica, estado de interação e feedback de erros. Regras, combinatória e normalização ficam em módulos puros testáveis.
-- **Catálogo de perguntas** estruturado e versionado no repositório, validado na integração contínua. IDs de pergunta e alternativa são estáveis. Alterações que mudam o significado ou o resultado reproduzível exigem revisão de versão. Banco de dados fica dispensado.
+- **Catálogo de perguntas** em módulos TypeScript versionados no repositório, com validação automatizada na suíte unitária. O carregamento pertence ao futuro fluxo do quiz.
 - **Persistência de jogos** usa o adaptador versionado descrito acima. Futuras versões precisam de migrações sequenciais, validadas antes da escrita. Um eventual aumento do volume ou necessidade de transações em navegadores sem Web Locks pode justificar IndexedDB. Compartilhamento entre dispositivos fica fora do lançamento.
 - **Quiz** em memória por sessão para evitar retenção involuntária de respostas após deixar o fluxo. Processar e validar localmente. Compartilhamento e exportação recebem apenas dados derivados necessários para a saída, sem referências ao estado privado do quiz.
 - **Valores** em centavos inteiros. Usar combinação oficial de preços verificada antes de escolher fórmula ou tabela. Quando a fonte confirmar equivalência combinatória, aplicar o multiplicador inteiro derivado de escolher o número mínimo de dezenas oficiais dentre as selecionadas. Limitar totais à faixa segura e formatar na apresentação com `Intl.NumberFormat` em pt-BR. Versionar regras e exibir divergências entre estimativa histórica e preço vigente sem atualização silenciosa.
+
+## Catálogo do quiz
+
+[`src/content/quiz/catalog.ts`](../src/content/quiz/catalog.ts) agrega 12 arquivos temáticos e expõe o `QuestionCatalog`. O registro de categorias define IDs e rótulos em pt-BR. Cada `QuizQuestion` vincula sua categoria ao enunciado, às opções e a `allowsCustomAnswer: true`. `QuizAnswer` distingue uma `option`, referenciada por `optionId`, de uma `custom`, representada pelo texto digitado. O identificador da pergunta deve acompanhar a resposta para resolver a opção na versão correta.
+
+`CustomAnswerPolicy` centraliza rótulo, placeholder, orientação de privacidade, limite de 80 pontos de código, linha única e obrigatoriedade de texto não vazio. O limite preserva a experiência do protótipo aprovado. A validação editorial de textos duplicados opera apenas sobre o catálogo. A normalização da entrada e o limite bruto pertencem ao contrato futuro abaixo.
+
+Os IDs usam `<categoria>-NNN` para perguntas e `aNN` para alternativas, estas no escopo de uma pergunta. São literais permanentes, independentes da ordem e dos rótulos. Uma sessão futura deve poder identificar a edição exata do catálogo e resolver escolhas com os IDs dessa edição. Caso o algoritmo use texto canônico de opções conforme a proposta abaixo, a edição da sessão determina qual texto é resolvido.
+
+| Mudança | Política a partir de `1.0.0` |
+| --- | --- |
+| Correção ortográfica, de exibição ou de ordem que preserve o significado | Incrementar a versão de correção e manter IDs. Preservar o texto canônico histórico caso ele seja usado para derivação. |
+| Adição compatível | Incrementar a versão secundária se o contrato admitir a expansão. A edição 1 exige 12 categorias e dez perguntas por categoria, com cinco ou seis opções por pergunta. |
+| Mudança de significado, remoção ou quebra do contrato | Incrementar a versão principal. Atribuir novo ID à pergunta ou opção afetada por mudança semântica. Aposentar IDs removidos definitivamente. |
+
+Preservar os snapshots no histórico do Git e identificar a revisão exata ao distribuir versões. A galeria e o Markdown são gerados dessa fonte pelo script interno. A aplicação atual não carrega o catálogo. [Produto](PRODUCT.md#quiz-personalizado) · [Validação](QUALITY-STRATEGY.md#catálogo-do-quiz)
 
 ## Quiz determinístico
 
@@ -46,7 +62,7 @@ Proposta inicial: escolher seis categorias elegíveis distintas e, dentro de cad
 
 1. Validar seis pares com IDs distintos presentes no catálogo. Usar o texto canônico imutável da alternativa, ou o texto livre digitado, como entrada do mesmo processo. IDs de perguntas seguem alfabeto ASCII controlado. Impor teto de 240 unidades UTF-16 na entrada bruta e máximo de 80 pontos de código após normalização, rejeitando resultado vazio, sequências Unicode malformadas e controles que não sejam espaços em branco. Mensagens devem indicar como corrigir. Revalidar antes da derivação.
 2. Normalizar por NFKC, converter maiúsculas para minúsculas com regra Unicode independente de localidade (`toLowerCase`), normalizar por NFKC novamente, reduzir sequências da classe Unicode `White_Space` a um espaço ASCII e remover espaços ASCII das pontas. Acentos e pontuação significativos são preservados, observadas as equivalências de compatibilidade do NFKC. Fixar esta convenção e documentar mudanças de comportamento Unicode com vetores de compatibilidade.
-3. Ordenar os pares por ID com comparação ordinal ASCII e serializar como JSON compacto em UTF-8, com arrays posicionais e sem campos opcionais. O envelope proposto contém marcador de domínio `eisena.quiz`, versão do algoritmo, ID imutável do catálogo, ID da configuração da faixa e lista de pares. A versão do catálogo pode ser preservada em edições que só mudam a apresentação. Separação estrutural e escape do JSON evitam ambiguidades por concatenação.
+3. Ordenar os pares por ID com comparação ordinal ASCII e serializar como JSON compacto em UTF-8, com arrays posicionais e sem campos opcionais. O envelope proposto contém marcador de domínio `eisena.quiz`, versão do algoritmo, ID imutável do catálogo, ID da configuração da faixa e lista de pares. A compatibilidade de uma correção editorial depende de preservar as entradas canônicas da edição histórica, inclusive o ID resolvido para derivação. Separação estrutural e escape do JSON evitam ambiguidades por concatenação.
 4. Obter a semente por SHA-256 do envelope. Expandir em blocos com SHA-256 de prefixo de domínio fixo em ASCII, separador de um byte, semente de 32 bytes e contador de 64 bits big-endian começando em zero. Ler cada bloco como oito inteiros sem sinal de 32 bits big-endian. Em cada escolha de intervalo de tamanho `m`, rejeitar valores a partir de `floor(2^32 / m) × m`. Nos demais, usar o resto por `m`. Isso evita o viés do módulo simples para intervalos não divisores.
 5. Aplicar Fisher–Yates parcial, escolhendo e removendo da parte disponível uma dezena por iteração até completar seis, e ordenar o resultado numericamente. A faixa é a configuração oficial verificada e versionada. Tratar indisponibilidade de Web Crypto com erro claro e caminho de retorno ao fluxo. Entrada, versões e faixa são as únicas dependências do cálculo.
 

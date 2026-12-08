@@ -10,13 +10,15 @@
   "scripts": {
     "dev": "astro dev",
     "check": "astro check",
-    "lint": "eslint src tests *.config.*",
-    "format": "prettier --write src tests *.config.*",
-    "format:check": "prettier --check src tests *.config.*",
+    "lint": "eslint src tests scripts *.config.*",
+    "format": "prettier --write src tests scripts *.config.*",
+    "format:check": "prettier --check src tests scripts *.config.*",
     "test": "vitest run tests/unit",
     "test:e2e": "playwright test",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "quiz:review": "node scripts/quiz-review.mjs",
+    "quiz:review:check": "node scripts/quiz-review.mjs --check"
   },
   "dependencies": {
     "@astrojs/react": "7.1.9",
