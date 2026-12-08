@@ -8,21 +8,21 @@
 | Ferramentas complementares, a partir da página inicial | `/calculadora/`, `/gerador/`, `/boloes/`, `/resultados/` |
 | Rodapé institucional | `/sobre/`, `/privacidade/`, `/termos/`, `/transparencia/`, `/contato/` |
 
-O protótipo usa query de tema e fragmento de tela, para permitir alternar identidades sem servidor de aplicação. Visualização mobile é reorganizada verticalmente, com navegação em linhas, ações de toque maiores e grade de dezenas ajustada à largura.
+O endereço padrão abre a proposta revisada. A navegação por fragmento mantém o estado demonstrativo em memória entre telas. Em mobile os acessos principais viram uma pilha compacta, preservando três ações no primeiro quadro. Em desktop, essas mesmas ações ficam em três colunas. O cabeçalho leva à página inicial pela marca e a Meus jogos pelo contador.
 
-## Jornadas da direção recomendada
+## Jornadas da direção revisada
 
-- **Montagem:** entrar a partir da navegação e tocar nas dezenas. A seleção tem marca visual, contador e resumo. Tentar salvar sem seis dezenas oferece instrução. Adicionar, revisar lista, editar, confirmar exclusão, informar limite e ver o conceito de PDF. Tudo fica em memória durante a sessão.
-- **Quiz:** apresentação, seis perguntas de exemplo, alternativas nativas e opção de texto livre, retornar preservando respostas, validar avanço e revelar amostra fixa. Abrir prévia, acessar exemplos de cartão e baixar SVG fixo. O fluxo pode ser repetido e as respostas ficam fora dos cartões.
+- **Montagem:** escolher a ferramenta na página inicial e tocar nas dezenas. A seleção tem marca visual, contador e resumo. Tentar salvar sem seis dezenas oferece instrução. Adicionar, revisar lista, editar, confirmar exclusão, informar limite e ver o conceito de PDF. Tudo fica em memória durante a sessão.
+- **Quiz:** acesso direto à primeira de seis perguntas de exemplo, alternativas nativas e opção de texto livre, retornar preservando respostas, validar avanço e revelar amostra fixa. Abrir prévia, acessar exemplos de cartão e baixar SVG fixo. O fluxo pode ser repetido e as respostas ficam fora dos cartões.
 - **Calculadora:** simular quantidade de jogos e limite opcional. Entradas inválidas recebem mensagem e foco. O valor de R$ 8,00 por jogo pertence apenas ao cenário fictício.
-- **Complementares:** amostra fixa do gerador, cartão de divisão estimada de bolão e conferência em estado indisponível com origem prevista. As três direções oferecem tela inicial, boas-vindas, pergunta e resultado nas suas composições.
+- **Complementares:** amostra fixa do gerador, cartão de divisão estimada de bolão e conferência em estado indisponível com origem prevista. A conferência informa a indisponibilidade de resultados oficiais na lista da página inicial e na tela da ferramenta.
 
 ## Microcopy
 
 | Momento | Exemplo |
 | --- | --- |
-| Apresentação | “Monte e organize seus jogos ou faça um quiz para encontrar a combinação simbólica do seu Ano-Novo.” |
-| Ações iniciais | “Montar jogos”, “Fazer o quiz”. |
+| Apresentação | “Ei, faça seu jogo!” e “Escolha como montar suas combinações.” |
+| Ações iniciais | “Meus números da sorte”, “Escolher minhas dezenas”, “Combinação aleatória”. |
 | Quiz | “Seis perguntas rápidas e uma combinação simbólica.” |
 | Resposta livre | “Outra resposta”. “Até 80 caracteres. Evite informações pessoais.” |
 | Navegação | “Voltar”, “Continuar”, “Ver resultado”. |
@@ -33,7 +33,7 @@ O protótipo usa query de tema e fragmento de tela, para permitir alternar ident
 | Compartilhamento | “Suas respostas não aparecem no cartão.” |
 | Transparência | “Independente da Caixa. Uso recreativo.” |
 
-Slogans em exploração: “Um novo ano, novas combinações.”, “Suas combinações, em ordem.” e “Todo começo tem um ritmo.” A escolha de slogan cabe ao proprietário.
+Slogans explorados na Etapa 01, para referência histórica: “Um novo ano, novas combinações.”, “Suas combinações, em ordem.” e “Todo começo tem um ritmo.” A escolha de slogan cabe ao proprietário.
 
 ## Visualização local no Windows
 
@@ -49,4 +49,13 @@ Em outro terminal:
 Start-Process 'http://127.0.0.1:4173/index.html'
 ```
 
-Use a galeria para alternar entre as propostas. A partir dela, abra o mostruário, os formatos de compartilhamento e o conceito de PDF. Em um navegador que permita arquivos locais, também é possível abrir `design\previews\index.html`. Os recursos são locais. Os preços, as dezenas de exemplo e os cartões têm finalidade demonstrativa. Consulte [evidências](evidence/stage-01/README.md).
+A página inicial abre a direção revisada. Para explorar todas as telas da revisão ou comparar com a Etapa 01:
+
+```powershell
+Start-Process 'http://127.0.0.1:4173/index.html?galeria=revisao'
+Start-Process 'http://127.0.0.1:4173/index.html?galeria=arquivo'
+```
+
+Na galeria da revisão, abra o mostruário, os formatos de compartilhamento ou o conceito de PDF. Em um navegador que permita arquivos locais, também é possível abrir `design\previews\index.html`. Os recursos são locais. Os preços, as dezenas de exemplo e os cartões têm finalidade demonstrativa. Consulte [evidências](evidence/stage-01/README.md).
+
+[Capturas da revisão](evidence/stage-01-1/README.md)

@@ -1,11 +1,11 @@
 # Estado do projeto
 
-**Etapa atual:** 01 · Identidade visual. Propostas, protótipos, design system e evidências preparados para avaliação do proprietário.
+**Etapa atual:** 01.1 · Revisão visual para avaliação do proprietário. A recomendação editorial da Etapa 01 não foi aprovada. As propostas e evidências dessa etapa permanecem disponíveis para comparação.
 
-**Decisões confirmadas:** Valter da Silva aprovou a Etapa 00 com ressalvas e aprovou a arquitetura com Astro estático, React nas ferramentas, TypeScript estrito, persistência versionada e exportação local. As fontes oficiais da Caixa continuam pendentes.
+**Direção principal proposta:** Minimalismo funcional contemporâneo. Trevo original, DM Sans, verde vibrante, fundo claro e ferramentas logo na página inicial. A aprovação da assinatura, das cores e dos fluxos continua pendente.
 
-**Proposta recomendada:** Editorial contemporâneo, com assinatura Horizonte. Utilitário brasileiro e Celebração contemporânea seguem disponíveis para comparação. Direção, marca, paleta, tipografia, textos e fluxos dependem da escolha do proprietário.
+**Decisões confirmadas:** a Etapa 00 foi aprovada com ressalvas. Astro estático, React nas ferramentas e TypeScript estrito seguem aprovados, com persistência versionada e exportação local previstas na arquitetura aprovada. Preservam-se os requisitos funcionais, inclusive os do quiz de 120 perguntas, seis por sessão e resultado determinístico local. A verificação de regras e preços oficiais da Caixa continua pendente.
 
-**Próximo passo permitido:** revisão e aprovação da Etapa 01. A Etapa 02 depende de autorização expressa.
+**Próximo passo permitido:** revisão visual pelo proprietário. A Etapa 02 depende de autorização expressa.
 
-[Decisões](DECISIONS.md) · [Roadmap](ROADMAP.md) · [Relatório da Etapa 01](reports/stage-01-visual-identity.md)
+[Decisões](DECISIONS.md) · [Roadmap](ROADMAP.md) · [Relatório da Etapa 01.1](reports/stage-01-1-visual-revision.md) · [Relatório da Etapa 01](reports/stage-01-visual-identity.md)

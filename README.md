@@ -14,4 +14,4 @@ O repositório está na fase de avaliação da identidade visual. Acompanhe a et
 - [Estratégia de qualidade](docs/QUALITY-STRATEGY.md)
 - [Roadmap](docs/ROADMAP.md)
 - [Registro de decisões](docs/DECISIONS.md)
-- [Comparar os protótipos](design/previews/index.html) e ver [como abrir localmente](docs/UX-FLOWS.md#visualização-local-no-windows)
+- [Abrir o protótipo revisado](design/previews/index.html) e ver [como abrir localmente](docs/UX-FLOWS.md#visualização-local-no-windows)

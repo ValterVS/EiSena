@@ -1,6 +1,32 @@
 # Design system proposto
 
-A direção Editorial é a base recomendada. Os tokens do protótipo estão em [tokens.css](../design/previews/tokens.css). As outras colunas permitem comparar as alternativas, sem alterar as decisões de arquitetura.
+## Sistema principal
+
+A Etapa 01.1 propõe Minimalismo funcional contemporâneo. Os [tokens revisados](../design/previews/functional.css) complementam os componentes compartilhados do protótipo.
+
+| Papel | Valor | Aplicação |
+| --- | --- | --- |
+| Fundo, superfície | `#F6F8F6`, `#FFFFFF` | Páginas e controles |
+| Texto principal, texto secundário | `#192A20`, `#465A4D` | Cabeçalhos, rótulos, descrições |
+| Verde principal, verde vibrante | `#15803D`, `#22C55E` | Botões com texto branco, ícone de destaque com traço escuro |
+| Verde claro | `#E1F7E9` | Ícones, números de resumo, contagem e realce |
+| Borda de agrupamento, borda de controle | `#D4E0D8`, `#70897A` | Divisores, contorno de campos e dezenas |
+| Foco | `#087766` | Contorno de 3 px com afastamento de 3 px |
+| Seleção | `#146C36` com `#FFFFFF` | Dezena ativa, com marca de seleção e estado semântico |
+| Erro | `#A52631` sobre `#FFF0F1` | Campo inválido e mensagem de correção |
+| Atenção | `#745115` sobre `#FFF5D9` | Avisos sobre disponibilidade e limites |
+| Sucesso | `#176537` sobre `#E1F7E9` | Feedback de ação e ícones |
+| Desabilitado | `#4F6054` sobre `#E5EBE6` | Ações indisponíveis |
+
+**Tipografia.** Manrope, DM Sans e Inter foram avaliadas conceitualmente por forma, numerais e uso em interface. Manrope tem desenho geométrico mais marcado. Inter tem aparência neutra. A proposta usa DM Sans pela abertura dos caracteres e pelo equilíbrio entre leitura e tom amigável. O arquivo latino variável, Fontsource 5.3.1, tem 36.932 bytes, cobertura para português brasileiro e licença SIL OFL 1.1, incluída no repositório. A família é servida localmente com `font-display: swap` e fallback de sistema. Valores e dezenas usam numerais tabulares.
+
+**Composição.** Um único cabeçalho, largura de conteúdo até 65 rem e áreas de leitura até 37 rem. Cards com raio de 1 rem agrupam somente as ações centrais e blocos de trabalho. Links de navegação, alternativas e botões principais preservam área de toque de pelo menos 44 px nas larguras testadas. O verde vibrante destaca ícones com traço escuro. Para texto branco, os botões usam o verde principal mais profundo. As dezenas usam número, marca de seleção e `aria-pressed`.
+
+**Movimento.** A interface dá feedback imediato. Transições de estado usam até 120 ms e são suprimidas sob preferência por movimento reduzido. O resultado do quiz aparece sem animação nesta direção. A marca revisada pode ser vista em fundo claro e invertida no [mostruário](../design/previews/index.html#sistema).
+
+## Referência histórica da Etapa 01
+
+Editorial foi a direção recomendada na Etapa 01 e não foi aprovada pelo proprietário. Os tokens do protótipo estão em [tokens.css](../design/previews/tokens.css). As outras colunas permitem comparar as alternativas, sem alterar as decisões de arquitetura.
 
 | Papel semântico | Editorial | Utilitário | Celebração |
 | --- | --- | --- | --- |

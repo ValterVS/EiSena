@@ -1,5 +1,19 @@
 # Direção visual
 
+## Minimalismo funcional contemporâneo
+
+A direção principal do EiSena é uma ferramenta gratuita, popular e direta. O proprietário não aprovou a recomendação editorial da Etapa 01. A revisão da Etapa 01.1 prioriza fundo claro, verde vibrante nos pontos de interação, tipografia sem serifa e acesso imediato às ferramentas. A escolha visual definitiva segue pendente.
+
+O trevo original usa quatro folhas assimétricas com recorte central e haste curta. O desenho vetorial de uma cor funciona como favicon, ao lado do nome, em cartões e em monocromia na prévia A4. A cor verde aparece em ícones, botões e estados selecionados. Bordas e fundos neutros ajudam a agrupar conteúdo. A assinatura é proposta para aprovação e permanece independente da Caixa.
+
+A abertura tem título, uma linha de orientação e três acessos principais. Calculadora, bolão e conferência aparecem em uma lista compacta. Meus jogos fica no cabeçalho com o contador da sessão. O quiz começa na primeira pergunta. Esta disposição substitui a introdução editorial, a paisagem abstrata e a paleta de tons escuros e dourados da recomendação anterior. A arquitetura e os requisitos funcionais permanecem aprovados nos termos das decisões do projeto.
+
+[Protótipo revisado](../design/previews/index.html) · [Galeria da revisão](../design/previews/index.html?galeria=revisao) · [Evidências](evidence/stage-01-1/README.md)
+
+## Histórico da Etapa 01
+
+As seções a seguir registram a exploração e a recomendação originais. Suas referências, propostas, capturas e matriz permanecem disponíveis para comparação. As orientações visuais em conflito foram substituídas pela revisão.
+
 ## Posicionamento
 
 EiSena organiza combinações e oferece uma experiência simbólica de novos começos para brasileiros adultos. A marca deve transmitir simplicidade, confiança, esperança e autonomia. O contexto de Ano-Novo entra nas campanhas e nas mensagens. Formas, tipografia e navegação devem funcionar o ano todo. A identidade precisa se distinguir da Caixa e de marcas de apostas. Evitar referências a enriquecimento, previsões, ostentação e pressão para jogar ou compartilhar.
@@ -48,7 +62,7 @@ Escala 1–5. As notas são avaliações da etapa, baseadas nas composições, n
 
 **Recomendação:** A · Editorial contemporâneo. O horizonte dá identidade sem encobrir montagem ou quiz, a separação tipográfica preserva a hierarquia e os cartões continuam reconhecíveis. B é uma alternativa se o proprietário priorizar o uso recorrente das ferramentas. C favorece o lançamento se a experiência de quiz for a prioridade.
 
-Veja [protótipos](../design/previews/index.html), [capturas](evidence/stage-01/README.md), [tokens e componentes](DESIGN-SYSTEM.md) e [fluxos](UX-FLOWS.md).
+Veja [protótipos arquivados](../design/previews/index.html?galeria=arquivo), [capturas](evidence/stage-01/README.md), [tokens e componentes](DESIGN-SYSTEM.md) e [fluxos](UX-FLOWS.md).
 
 ## Critérios de uso e revisão
 

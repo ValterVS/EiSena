@@ -54,7 +54,7 @@ Verificados foco por teclado e atalho para o conteúdo, rótulos, seleção sem 
 
 ## 14. Evidências
 
-26 capturas de Chromium, produzidas no protótipo e revisadas em conjunto visual, com destaque para os fluxos, estados e formatos de exportação. [Índice das capturas](../evidence/stage-01/README.md) · [Galeria navegável](../../design/previews/index.html)
+26 capturas de Chromium, produzidas no protótipo e revisadas em conjunto visual, com destaque para os fluxos, estados e formatos de exportação. [Índice das capturas](../evidence/stage-01/README.md) · [Galeria navegável](../../design/previews/index.html?galeria=arquivo)
 
 ## 15. Execução local
 

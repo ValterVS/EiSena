@@ -18,4 +18,4 @@ Capturas de Chromium no protótipo local. Desktop em 1440 px, mobile em 390 px. 
 - Ferramentas. [Calculadora com erro](editorial-calculator-error-desktop.png) · [Resultado indisponível](editorial-unavailable-results.png)
 - Sistema e exportações conceituais. [Componentes](editorial-design-system.png) · [Cartões](editorial-card-formats.png) · [A4](editorial-pdf-a4.png)
 
-[Protótipo navegável](../../../design/previews/index.html) · [Execução local](../../UX-FLOWS.md#visualização-local-no-windows) · [Relatório da etapa](../../reports/stage-01-visual-identity.md)
+[Protótipo navegável](../../../design/previews/index.html?galeria=arquivo) · [Execução local](../../UX-FLOWS.md#visualização-local-no-windows) · [Relatório da etapa](../../reports/stage-01-visual-identity.md)
