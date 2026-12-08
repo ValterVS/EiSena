@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500">
+  <defs><pattern id="grain" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".65" fill="#f3e5bd" opacity=".23"/><circle cx="6" cy="6" r=".5" fill="#f3e5bd" opacity=".17"/></pattern><clipPath id="field"><path d="M0 0h600v500H0z"/></clipPath></defs>
+  <g clip-path="url(#field)">
+    <path d="M0 0h600v500H0z" fill="#153d30"/>
+    <path d="M0 0h600v500H0z" fill="url(#grain)"/>
+    <circle cx="420" cy="172" r="85" fill="#dfbb76"/>
+    <circle cx="420" cy="172" r="85" fill="url(#grain)"/>
+    <path d="M-65 410C100 410 147 100 286 100s166 300 359 300v132H-65z" fill="#2c5846"/>
+    <path d="M-65 410C100 410 147 100 286 100s166 300 359 300v132H-65z" fill="url(#grain)"/>
+    <g fill="none" stroke="#d2d4aa" stroke-width="1.45" opacity=".79">
+      <path d="M-45 411c146-4 191-311 331-311S452 400 665 400"/>
+      <path d="M-52 432c164-4 223-304 348-304s158 297 365 297"/>
+      <path d="M-55 451c179-4 249-294 352-294s157 293 363 293"/>
+      <path d="M-62 470c199-4 268-283 364-283s154 285 362 285"/>
+      <path d="M-62 489c216-4 286-273 372-273s151 280 357 280"/>
+      <path d="M-76 508c236-4 300-260 386-260s157 270 357 270"/>
+      <path d="M-78 528c249-3 317-250 393-250s153 265 355 265"/>
+      <path d="M-84 549c273-5 329-240 404-240s152 251 351 251"/>
+      <path d="M-89 572c293-5 346-233 418-233s148 246 348 246"/>
+    </g>
+    <path d="M34 38h64M34 38v64M566 38h-64M566 38v64M34 462h64M34 462v-64M566 462h-64M566 462v-64" stroke="#f4e1b0" stroke-width="1" opacity=".6" fill="none"/>
+  </g>
+</svg>
