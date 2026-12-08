@@ -1,9 +1,12 @@
 ---
 import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
-import EmptyState from "../components/EmptyState.astro";
 import InlineNotice from "../components/InlineNotice.astro";
 import { institutionalPages, savedGames, tools } from "../config/routes";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import GameBuilder from "../features/games/GameBuilder";
+import GameList from "../features/games/GameList";
+import CostCalculator from "../features/games/CostCalculator";
+import "../styles/games.css";
 
 export const getStaticPaths = (() => [
   ...[...tools, savedGames].map((tool) => ({
@@ -17,6 +20,7 @@ export const getStaticPaths = (() => [
 ]) satisfies GetStaticPaths;
 
 const page: InferGetStaticPropsType<typeof getStaticPaths> = Astro.props;
+const workspace = page.kind === "tool" ? page.workspace : undefined;
 ---
 
 <BaseLayout title={page.title} description={page.description}>
@@ -24,20 +28,35 @@ const page: InferGetStaticPropsType<typeof getStaticPaths> = Astro.props;
     <h1>{page.title}</h1>
     <p>{page.description}</p>
   </div>
-  <div class="reading">
-    {page.kind === "tool" &&
-      (page.empty ? (
-        <EmptyState />
-      ) : (
+  {workspace ? (
+    <>
+      <noscript>
+        <style is:inline>
+          .games-loading {
+            display: none;
+          }
+        </style>
+        <p class="inline-notice reading">
+          Ative JavaScript para usar a ferramenta local.
+        </p>
+      </noscript>
+      {workspace === "builder" && <GameBuilder client:load />}
+      {workspace === "games" && <GameList client:load />}
+      {workspace === "calculator" && <CostCalculator client:load />}
+    </>
+  ) : (
+    <div class="reading">
+      {page.kind === "tool" && (
         <InlineNotice>Ferramenta em preparação.</InlineNotice>
-      ))}
-    {page.kind === "institutional" && page.slug === "termos" && (
-      <InlineNotice>
-        Texto preliminar, sujeito a revisão antes da publicação.
-      </InlineNotice>
-    )}
-    <a class="button-link" href="/">
-      Voltar ao início
-    </a>
-  </div>
+      )}
+      {page.kind === "institutional" && page.slug === "termos" && (
+        <InlineNotice>
+          Texto preliminar, sujeito a revisão antes da publicação.
+        </InlineNotice>
+      )}
+      <a class="button-link" href="/">
+        Voltar ao início
+      </a>
+    </div>
+  )}
 </BaseLayout>
