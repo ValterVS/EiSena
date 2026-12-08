@@ -1,0 +1,50 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("/fonts/dmsans.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --canvas: #f6f8f6;
+  --surface: #ffffff;
+  --ink: #192a20;
+  --muted: #465a4d;
+  --border: #d4e0d8;
+  --control: #70897a;
+  --primary: #15803d;
+  --accent: #22c55e;
+  --on-primary: #ffffff;
+  --soft-green: #e1f7e9;
+  --hover: #f0faf3;
+  --selected: #146c36;
+  --success: #176537;
+  --error: #a52631;
+  --error-bg: #fff0f1;
+  --warning: #745115;
+  --warning-bg: #fff5d9;
+  --disabled: #e5ebe6;
+  --on-disabled: #4f6054;
+  --focus: #087766;
+  --font: "DM Sans", system-ui, sans-serif;
+  --reading: 37rem;
+  --content: 65rem;
+  --gutter: clamp(1rem, 4.5vw, 4.5rem);
+  --space-xs: 0.4rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.75rem;
+  --touch: 2.75rem;
+  --radius-sm: 0.65rem;
+  --radius: 1rem;
+  --shadow: 0 3px 10px #192a2008;
+  --fast: 120ms;
+}
+
+:root[data-appearance="green"] {
+  --canvas: #22c55e;
+  --muted: #253d2d;
+  --focus: #16422a;
+}

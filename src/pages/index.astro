@@ -1,0 +1,28 @@
+---
+import ToolCard from "../components/ToolCard.astro";
+import { tools } from "../config/routes";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const primary = tools.filter((tool) => tool.primary);
+const complementary = tools.filter((tool) => !tool.primary);
+---
+
+<BaseLayout>
+  <div class="intro">
+    <h1>Ei, faça seu jogo!</h1>
+    <p>Conheça as ferramentas em preparação para montar suas combinações.</p>
+  </div>
+  <nav class="primary-tools" aria-label="Montar combinações">
+    {primary.map((tool) => (
+      <ToolCard {...tool} />
+    ))}
+  </nav>
+  <section class="extra-tools" aria-labelledby="mais-ferramentas">
+    <h2 id="mais-ferramentas">Mais ferramentas</h2>
+    <nav aria-label="Ferramentas complementares">
+      {complementary.map((tool) => (
+        <ToolCard {...tool} />
+      ))}
+    </nav>
+  </section>
+</BaseLayout>

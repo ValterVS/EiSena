@@ -1,0 +1,19 @@
+---
+import { institutionalPages } from "../config/routes";
+---
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <nav aria-label="Institucional">
+      {institutionalPages.map(({ slug, title }) => (
+        <a
+          href={`/${slug}/`}
+          aria-current={Astro.url.pathname === `/${slug}/` ? "page" : undefined}
+        >
+          {title}
+        </a>
+      ))}
+    </nav>
+    <small>Independente da Caixa. Uso recreativo.</small>
+  </div>
+</footer>
