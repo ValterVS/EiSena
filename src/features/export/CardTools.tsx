@@ -180,7 +180,7 @@ export default function CardTools({
             ))}
           </select>
           <small id="card-dimensions">
-            {model.width} × {model.height} px
+            {model.label} · {model.width} × {model.height} px
           </small>
         </div>
         <div className="game-field">

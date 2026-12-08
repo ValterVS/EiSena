@@ -512,8 +512,10 @@ test("quiz com janela curta mantém entrada, resultado, cartão e cópia acessí
   await format.selectOption("vertical");
   await page.setViewportSize({ width: 320, height: 620 });
   await page.addStyleTag({ content: "html { font-size:200%; }" });
-  await expect(format).toHaveAccessibleDescription("1080 × 1920 px");
-  const dimensions = page.getByText("1080 × 1920 px", { exact: true });
+  await expect(format).toHaveAccessibleDescription("Vertical · 1080 × 1920 px");
+  const dimensions = page.getByText("Vertical · 1080 × 1920 px", {
+    exact: true,
+  });
   await expect(dimensions).toBeVisible();
   await noHorizontalScroll(page, "cartão vertical com texto a 200%");
   await dimensions.scrollIntoViewIfNeeded();
