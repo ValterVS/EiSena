@@ -35,6 +35,10 @@ O endereço padrão abre a proposta revisada. A navegação por fragmento manté
 
 Slogans explorados na Etapa 01, para referência histórica: “Um novo ano, novas combinações.”, “Suas combinações, em ordem.” e “Todo começo tem um ritmo.” A escolha de slogan cabe ao proprietário.
 
+## Tema claro e verde
+
+Abra qualquer tela revisada ou a galeria e acione **Tema verde**, ao lado de **Meus jogos**, por toque, clique, Enter ou Espaço. Quando o botão estiver pressionado, o verde está ativo. A nova seleção é aplicada sem recriar a tela, preservando o estado em memória. O script de inicialização lê `eisena.appearance` no LocalStorage antes das folhas de estilo. Só o valor `green` ativa o verde. Primeira visita, valor inválido ou armazenamento indisponível usam o claro. A prévia do PDF e os cartões têm cores próprias, independentes da preferência da interface.
+
 ## Visualização local no Windows
 
 Com o repositório aberto no PowerShell e Python disponível:

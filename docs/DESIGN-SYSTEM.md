@@ -24,6 +24,12 @@ A Etapa 01.1 propõe Minimalismo funcional contemporâneo. Os [tokens revisados]
 
 **Movimento.** A interface dá feedback imediato. Transições de estado usam até 120 ms e são suprimidas sob preferência por movimento reduzido. O resultado do quiz aparece sem animação nesta direção. A marca revisada pode ser vista em fundo claro e invertida no [mostruário](../design/previews/index.html#sistema).
 
+### Aparências clara e verde
+
+O tema claro mantém o fundo `#F6F8F6` e as superfícies brancas. O verde usa `#22C55E` no fundo, `#14743A` no cabeçalho e no rodapé, branco nessas faixas, bordas de faixa `#155C30`, texto secundário `#253D2D` e foco `#16422A` no conteúdo e branco nas faixas. A cor dos cartões, campos, seleção, erros, sucessos, alertas e estados desabilitados continua definida pelos tokens compartilhados. Texto escuro no fundo vibrante mantém a legibilidade.
+
+O seletor `data-appearance` altera tokens e decorações do tema funcional no mesmo HTML. `data-theme` continua identificando a direção visual, inclusive as propostas históricas. O botão com círculo dividido tem alvo de 44 px, nome constante “Tema verde” e estado `aria-pressed`. A prévia A4 e a impressão usam fundo branco. Os cartões mantêm a identidade fixa do artefato.
+
 ## Referência histórica da Etapa 01
 
 Editorial foi a direção recomendada na Etapa 01 e não foi aprovada pelo proprietário. Os tokens do protótipo estão em [tokens.css](../design/previews/tokens.css). As outras colunas permitem comparar as alternativas, sem alterar as decisões de arquitetura.

@@ -10,6 +10,10 @@ A abertura tem título, uma linha de orientação e três acessos principais. Ca
 
 [Protótipo revisado](../design/previews/index.html) · [Galeria da revisão](../design/previews/index.html?galeria=revisao) · [Evidências](evidence/stage-01-1/README.md)
 
+### Personalização visual
+
+A Etapa 01.2 mantém o claro como padrão e oferece o verde vibrante como aparência alternativa. Trevo, DM Sans, hierarquia, navegação e fluxos são compartilhados. O novo controle no cabeçalho altera somente a aparência. [Comparação](evidence/stage-01-2/README.md)
+
 ## Histórico da Etapa 01
 
 As seções a seguir registram a exploração e a recomendação originais. Suas referências, propostas, capturas e matriz permanecem disponíveis para comparação. As orientações visuais em conflito foram substituídas pela revisão.
