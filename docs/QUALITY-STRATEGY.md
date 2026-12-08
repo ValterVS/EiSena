@@ -4,6 +4,10 @@
 
 `npm run check`, `npm run lint` e `npm run format:check` verificam tipos, regras estáticas e estilo. `npm run test` executa a suíte Vitest de armazenamento e tema. `npm run test:e2e` compila o projeto e abre uma visualização local para testar navegação real com Playwright, incluindo o HTML sem JavaScript, o alternador React, os fallbacks, as rotas provisórias e a continuidade visual até 3440 px. As verificações do axe são uma amostra, complementadas por teclado, ampliação e inspeção de capturas. A instalação reproduzível usa `npm ci`; a análise de dependências usa `npm audit`.
 
+## Montagem e gestão de combinações
+
+A suíte unitária cobre todos os valores entre 6 e 20 dezenas, entradas inválidas, duplicidade exata, edição, exclusão, limite, centavos e dados persistidos incompatíveis. A suíte de navegador percorre montagem, edição e cancelamento, limpeza, recarga, sincronização entre abas, falha de quota e armazenamento bloqueado. Os estados largos da grade e da lista passam por reflow a 320 px com texto a 200%, além da matriz de 320 a 3440 px nos dois temas.
+
 ## Cobertura planejada
 
 | Nível | O que exercitar |

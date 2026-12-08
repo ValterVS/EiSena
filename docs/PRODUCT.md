@@ -20,6 +20,12 @@ Geração, organização, exportação e compartilhamento são gratuitos, sem co
 
 A [arquitetura](ARCHITECTURE.md) define persistência, geração local e regras oficiais. As fases de entrega estão no [roadmap](ROADMAP.md).
 
+### Ferramentas disponíveis
+
+A montagem manual aceita de 6 a 20 dezenas distintas entre 01 e 60. Mostra o preço estimado, o total já registrado e o total após salvar. A lista Meus jogos permite editar, cancelar a edição, excluir uma combinação ou limpar todas com confirmação. Seleções com as mesmas dezenas são equivalentes independentemente da ordem. Seleções parcialmente coincidentes podem coexistir.
+
+A calculadora simula o custo por quantidade de dezenas e mostra a composição do valor, os preços dos itens guardados e o total da lista. O limite pessoal pode ser definido ou removido na calculadora e em Meus jogos. Acima do limite, um aviso informativo é exibido. Todos os valores são estimativas e a aplicação continua independente da Caixa.
+
 ## Quiz personalizado
 
 ### Contrato editorial

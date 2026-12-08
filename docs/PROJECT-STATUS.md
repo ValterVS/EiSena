@@ -1,11 +1,11 @@
 # Estado do projeto
 
-**Etapa atual:** 02 · Fundação da aplicação. As Etapas 00, 01, 01.1 e 01.2 foram concluídas, e a identidade Minimalismo funcional contemporâneo, com claro e verde, foi aprovada pelo proprietário. O PR #1 foi integrado à `main`.
+**Etapa atual:** 03 · Montagem manual, gestão de combinações e calculadora de despesas. A fundação da aplicação foi integrada à `main` pelo PR #2. A implementação da Etapa 03 está em revisão.
 
-**Aplicação:** homepage, rotas estruturais, identidade aprovada, canvas contínuo, composição centralizada e preferência local de tema. Astro estático, React no alternador e TypeScript estrito. As ferramentas de negócio e a persistência de jogos ficam para as etapas previstas no roadmap.
+**Aplicação:** montagem entre 6 e 20 dezenas, custo em centavos, detecção de duplicidades, rascunho por aba, lista local versionada, edição, exclusão, contador global, calculadora e limite opcional. Temas claro e verde preservados. Quiz, gerador, PDF, compartilhamento, bolão e conferência seguem em preparação.
 
-**Ressalvas:** auditoria integral de acessibilidade pendente. A avaliação externa registrou faixa, limites e dois preços oficiais de Mega-Sena em 08/12/2026. A consulta pelo Cloud foi bloqueada e ainda há dados da modalidade e de concursos a verificar.
+**Ressalvas:** a Caixa foi bloqueada no Cloud e os valores usados vêm da verificação externa de 08/12/2026. Dados específicos do concurso e regras de bolões seguem pendentes. Auditoria integral de acessibilidade e execução nativa no Windows também permanecem pendentes.
 
-**Próximo passo permitido:** revisão da Etapa 02. A Etapa 03 depende de autorização expressa.
+**Próximo passo permitido:** revisão da Etapa 03. A Etapa 04 depende de autorização expressa.
 
-[Fundação da aplicação](reports/stage-02-app-foundation.md) · [Decisões](DECISIONS.md) · [Roadmap](ROADMAP.md) · [Relatório da Etapa 01.2](reports/stage-01-2-appearance.md)
+[Relatório da Etapa 03](reports/stage-03-game-management.md) · [Decisões](DECISIONS.md) · [Roadmap](ROADMAP.md) · [Fundação da aplicação](reports/stage-02-app-foundation.md)
