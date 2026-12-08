@@ -1,5 +1,9 @@
 # Estratégia de qualidade
 
+## Fundação da aplicação
+
+`npm run check`, `npm run lint` e `npm run format:check` verificam tipos, regras estáticas e estilo. `npm run test` executa a suíte Vitest de armazenamento e tema. `npm run test:e2e` compila o projeto e abre uma visualização local para testar navegação real com Playwright, incluindo o HTML sem JavaScript, o alternador React, os fallbacks, as rotas provisórias e a continuidade visual até 3440 px. As verificações do axe são uma amostra, complementadas por teclado, ampliação e inspeção de capturas. A instalação reproduzível usa `npm ci`; a análise de dependências usa `npm audit`.
+
 ## Cobertura planejada
 
 | Nível | O que exercitar |
@@ -32,4 +36,4 @@ Usar CDN, arquivos com hash e cache longo para assets imutáveis, revalidação 
 
 Validar valores e tamanhos em cada fronteira, incluindo estado local, PDF e imagem. Exercitar texto com caracteres especiais e marcações como texto literal em entradas e saídas. Verificar CSP em build hospedado de teste, revisar dependências e arquivo de travamento, conferir ausência de segredos e inspecionar solicitações de rede para detectar qualquer saída de respostas do quiz. Conferir opt-out, consentimento quando aplicável, limpeza de dados, modo em memória e ausência de quebra funcional com recursos comerciais desabilitados. Usar dados fictícios em testes e relatórios.
 
-Na Etapa 02, propor checagens de tipo, lint, build, testes e catálogo, e checagens E2E à medida que fluxos existirem. A Etapa 10 consolida regressões e evidências. Registrar comandos e distinguir verificações documentais, testes realmente executados, omitidos e bloqueados. Falhas graves de acessibilidade, privacidade ou integridade de regras impedem a publicação da capacidade afetada.
+A fundação já inclui checagens de tipo, lint, build e navegador. Ampliar os testes por módulo à medida que os fluxos forem implementados. A Etapa 10 consolida regressões e evidências. Registrar comandos e distinguir verificações documentais, testes realmente executados, omitidos e bloqueados. Falhas graves de acessibilidade, privacidade ou integridade de regras impedem a publicação da capacidade afetada.
