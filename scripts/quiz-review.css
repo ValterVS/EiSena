@@ -1,0 +1,162 @@
+:root {
+  color: #192a20;
+  background: #f6f8f6;
+  font:
+    1rem/1.52 "DM Sans",
+    system-ui,
+    sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+header,
+main {
+  width: min(65rem, calc(100% - 2rem));
+  margin-inline: auto;
+}
+main {
+  padding-bottom: 2rem;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.18;
+  overflow-wrap: anywhere;
+}
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 1.4rem 0 0.5rem;
+  letter-spacing: -0.04em;
+}
+h2 {
+  margin: 0 0 0.8rem;
+  scroll-margin-top: 1rem;
+}
+h3 {
+  margin: 0 0 1rem;
+  font-size: 1.12rem;
+}
+p {
+  margin-block: 0.55rem;
+}
+a {
+  color: #146c36;
+  text-underline-offset: 0.15em;
+}
+a:focus-visible {
+  outline: 3px solid #087766;
+  outline-offset: 3px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 1.6rem;
+  font-weight: 830;
+  margin: 1rem 0;
+}
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -6rem;
+  background: white;
+  padding: 0.8rem;
+}
+.skip:focus {
+  top: 0.5rem;
+}
+nav {
+  padding: clamp(0.8rem, 3vw, 1.35rem);
+  background: white;
+  border: 1px solid #d4e0d8;
+  border-radius: 1rem;
+  margin-top: 1.5rem;
+}
+nav ul,
+.options {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+nav ul {
+  display: grid;
+  gap: 0.35rem 0.8rem;
+}
+nav a {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 44px;
+  align-items: center;
+  border-bottom: 1px solid #d4e0d8;
+  font-weight: 700;
+}
+nav a span {
+  color: #465a4d;
+  font-variant-numeric: tabular-nums;
+}
+section {
+  margin-top: 2rem;
+}
+.questions {
+  display: grid;
+  gap: 0.8rem;
+  align-items: start;
+}
+article {
+  padding: clamp(0.85rem, 3vw, 1.3rem);
+  border: 1px solid #d4e0d8;
+  border-radius: 1rem;
+  background: white;
+  scroll-margin-top: 1rem;
+}
+article:target {
+  outline: 2px solid #15803d;
+  outline-offset: 2px;
+}
+.meta {
+  margin: 0 0 0.6rem;
+  font-size: 0.84rem;
+  color: #465a4d;
+}
+.options li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7rem;
+  border-block-start: 1px solid #d4e0d8;
+  padding-block: 0.45rem;
+}
+code {
+  overflow-wrap: anywhere;
+}
+.options code {
+  flex: none;
+  color: #465a4d;
+}
+.custom {
+  background: #e1f7e9;
+  color: #176537;
+  padding: 0.55rem 0.65rem;
+  border-radius: 0.5rem;
+  font-weight: 700;
+  margin-block: 0.8rem 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+.custom span {
+  font-weight: 550;
+}
+@media (min-width: 43rem) {
+  nav ul {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .questions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

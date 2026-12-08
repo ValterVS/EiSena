@@ -14,7 +14,7 @@ export default questionsFor("fun-choices", [
   ],
   [
     "fun-choices-002",
-    "Num campeonato sem valor sério, em que prova você se inscreveria?",
+    "Num campeonato de brincadeira, em que prova você se inscreveria?",
     [
       ["a01", "Avião de papel mais distante"],
       ["a02", "Pilha mais alta de copos"],

@@ -26,13 +26,13 @@ export default questionsFor("travel-and-places", [
   ],
   [
     "travel-and-places-003",
-    "Que janela você gostaria de ter numa viagem de trem?",
+    "Que vista você gostaria de ter da janela de um trem?",
     [
-      ["a01", "Com vista para o mar"],
-      ["a02", "Voltada para montanhas"],
-      ["a03", "De frente para campos"],
-      ["a04", "Ao lado de um rio"],
-      ["a05", "Com vista para pequenas cidades"],
+      ["a01", "O mar"],
+      ["a02", "Montanhas"],
+      ["a03", "Campos abertos"],
+      ["a04", "Um rio"],
+      ["a05", "Pequenas cidades"],
     ],
   ],
   [

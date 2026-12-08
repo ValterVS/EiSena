@@ -44,7 +44,7 @@ export default questionsFor("feelings", [
       ["a03", "Ondas no mar"],
       ["a04", "Passos sobre areia"],
       ["a05", "Chuva miúda"],
-      ["a06", "Uma chaleira baixinha"],
+      ["a06", "Água fervendo na chaleira"],
     ],
   ],
   [
