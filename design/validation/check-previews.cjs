@@ -24,7 +24,7 @@ async function run(browser) {
 
   async function open(theme, route, width = 1440) {
     await page.setViewportSize({ width, height: width < 600 ? 900 : 1050 });
-    await page.goto(address + (theme ? "?tema=" + theme + "#" + route : ""));
+    await page.goto(address + (theme ? "?tema=" + theme + "#" + route : "?galeria=arquivo"));
     await page.evaluate(async () => {
       await document.fonts.ready;
       await Promise.all([...document.images].map((image) => image.decode()));

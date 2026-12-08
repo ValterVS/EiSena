@@ -6,7 +6,7 @@ const axePath = process.env.AXE_BUNDLE || require.resolve("axe-core/axe.min.js")
   const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH, chromiumSandbox: false });
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 900 } });
-    const routes = ["", ...["editorial", "utility", "celebration"].flatMap(theme =>
+    const routes = ["?galeria=arquivo", ...["editorial", "utility", "celebration"].flatMap(theme =>
       ["inicio", "pergunta", "resultado"].map(route => "?tema=" + theme + "#" + route)),
       ...["montar", "jogos", "calculadora", "sistema", "cartoes", "pdf"].map(route => "?tema=editorial#" + route)];
     let errors = 0;

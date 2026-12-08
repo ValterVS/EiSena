@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img" aria-labelledby="title">
+  <title id="title">EiSena. Que venham bons começos. Combinação simbólica: 04, 12, 21, 35, 46 e 58.</title>
+  <rect width="720" height="720" rx="42" fill="#22C55E"/>
+  <rect x="32" y="32" width="656" height="656" rx="29" fill="#FFFFFF"/>
+  <g transform="translate(64 105) scale(1.4)" fill="#15803D">
+    <path d="M22.5 22.5H13A8.5 8.5 0 1 1 21.5 14l1 8.5ZM25.5 22.5V13A8.5 8.5 0 1 1 34 21.5l-8.5 1ZM25.5 25.5H35a8.5 8.5 0 1 1-8.5 8.5l-1-8.5ZM22.5 25.5V34A8.5 8.5 0 1 1 14 25.5h8.5Z"/>
+    <path d="M24 27c1 8-1 13-5 16" fill="none" stroke="#15803D" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g fill="#192A20" font-family="system-ui, sans-serif">
+    <text x="147" y="156" font-size="54" font-weight="700">EiSena</text>
+    <text x="70" y="282" font-size="49" font-weight="700">Que venham</text>
+    <text x="70" y="345" font-size="49" font-weight="700">bons começos.</text>
+    <g fill="#E1F7E9">
+      <circle cx="109" cy="452" r="39"/><circle cx="209" cy="452" r="39"/><circle cx="309" cy="452" r="39"/>
+      <circle cx="409" cy="452" r="39"/><circle cx="509" cy="452" r="39"/><circle cx="609" cy="452" r="39"/>
+    </g>
+    <text y="464" text-anchor="middle" font-size="33" font-weight="700"><tspan x="109">04</tspan><tspan x="209">12</tspan><tspan x="309">21</tspan><tspan x="409">35</tspan><tspan x="509">46</tspan><tspan x="609">58</tspan></text>
+    <text x="70" y="590" font-size="24" fill="#4A5E51">Combinação simbólica · Uso recreativo</text>
+  </g>
+</svg>

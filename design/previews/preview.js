@@ -6,9 +6,13 @@ const directions = {
   utility: { label: "Utilitário", name: "Utilitário brasileiro", concept: "Mosaico", summary: "Uma mesa de trabalho clara, com navegação direta, módulos compactos e numerais fáceis de comparar." },
   celebration: { label: "Celebração", name: "Celebração contemporânea", concept: "Ritmo", summary: "Um traço contínuo e cores quentes sobre ameixa para dar protagonismo ao quiz e à partilha." },
 };
-const requestedTheme = new URLSearchParams(location.search).get("tema");
-const theme = Object.hasOwn(directions, requestedTheme) ? requestedTheme : "editorial";
-const isGallery = !requestedTheme;
+const params = new URLSearchParams(location.search);
+const requestedTheme = params.get("tema");
+const isArchive = params.get("galeria") === "arquivo";
+const isReview = params.get("galeria") === "revisao";
+const theme = isArchive ? "editorial" : Object.hasOwn(directions, requestedTheme) ? requestedTheme : "functional";
+const isFunctional = theme === "functional";
+const isGallery = isArchive || isReview;
 const sample = [4, 12, 21, 35, 46, 58];
 const questions = [
   ["Que lugar combina com o seu momento?", "À beira do mar", "Em casa", "No meio da natureza", "Na cidade", "Na estrada"],
@@ -45,6 +49,7 @@ let gamesMessage = "";
 let quizCompleted = false;
 
 const href = (view) => "#" + view;
+const selectionLabel = () => selection.size + (isFunctional ? " de 6 selecionadas" : " de 6 dezenas selecionadas");
 const number = (value) => String(value).padStart(2, "0");
 const currency = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
 const money = (value) => currency.format(value);
@@ -68,11 +73,17 @@ function link(view, label, treatment = "") {
 function designBar() {
   const directionLinks = Object.entries(directions).map(([key, direction]) =>
     '<a href="?tema=' + key + '#inicio"' + (!isGallery && theme === key ? ' aria-current="true"' : '') + '>' + direction.label + '</a>').join("");
-  return '<div class="study"><div class="wrap"><a href="index.html">← Estudo de identidade</a>' +
+  return '<div class="study"><div class="wrap"><a href="?galeria=arquivo">← Estudo de identidade</a>' +
     '<nav class="study-links" aria-label="Propostas visuais">' + directionLinks + '</nav></div></div>';
 }
 
 function header() {
+  if (isFunctional) {
+    const count = games.length;
+    return '<header class="header"><div class="wrap">' + brand() + '<nav aria-label="Meus jogos"><a class="games-link" href="#jogos" aria-label="Meus jogos, ' + count + (count === 1 ? ' jogo' : ' jogos') + '"' +
+      (page === "jogos" ? ' aria-current="page"' : '') + '>' + icon("list", 20) +
+      'Meus jogos <span class="game-count" aria-hidden="true">' + count + '</span></a></nav></div></header>';
+  }
   const links = [["inicio", "Início"], ["montar", "Montar jogos"], ["quiz", "Quiz"], ["jogos", "Meus jogos"]];
   return '<header class="header"><div class="wrap">' + brand() + '<nav class="nav" aria-label="Navegação principal">' +
     links.map(([view, label]) => '<a href="' + href(view) + '"' + (view === page ? ' aria-current="page"' : '') + '>' + label + '</a>').join("") +
@@ -81,6 +92,10 @@ function header() {
 
 function footer() {
   const links = [["sobre", "Sobre"], ["privacidade", "Privacidade"], ["termos", "Termos"], ["transparencia", "Transparência"], ["contato", "Contato"]];
+  if (isFunctional) {
+    return '<footer class="footer"><div class="wrap"><small>Independente da Caixa. Uso recreativo.</small><nav aria-label="Institucional">' +
+      links.slice(0, 4).map(([view, label]) => '<a href="' + href(view) + '">' + label + '</a>').join("") + '</nav></div></footer>';
+  }
   return '<footer class="footer"><div class="wrap"><div>' + brand() + '<small>Independente da Caixa. Uso recreativo.</small></div>' +
     '<nav aria-label="Institucional">' + links.map(([view, label]) => '<a href="' + href(view) + '">' + label + '</a>').join("") + '</nav></div></footer>';
 }
@@ -95,7 +110,42 @@ function row([name, description, view]) {
     '</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 12h16m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.75"/></svg></a>';
 }
 
+const iconPaths = {
+  quiz: '<path d="M7 18l-3 3v-5a7 7 0 0 1-2-5c0-4 4-7 10-7s10 3 10 7-4 7-10 7H7Z"/><path d="M10 9a2 2 0 1 1 3 2c-.7.4-1 1-1 1.5M12 15h.01"/>',
+  grid: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18m6-18v18M3 9h18M3 15h18"/>',
+  dice: '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 8h.01M16 8h.01M12 12h.01M8 16h.01M16 16h.01" stroke-width="3"/>',
+  calculator: '<rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M9 7h6M9 12h.01M15 12h.01M9 17h.01M15 17h.01"/>',
+  group: '<circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2m2-15a3 3 0 0 1 0 6m0 3a5 5 0 0 1 4 5v1"/>',
+  check: '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 3 3 5-6"/>',
+  list: '<rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6m-6 4h6m-6 4h4"/>',
+  arrow: '<path d="M4 12h15m-6-5 5 5-5 5"/>',
+};
+
+function icon(name, size = 24) {
+  return '<svg aria-hidden="true" width="' + size + '" height="' + size + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + iconPaths[name] + '</svg>';
+}
+
+function functionalHome() {
+  const primary = [
+    ["Meus números da sorte", "Responda ao quiz e receba uma combinação simbólica.", "pergunta", "quiz"],
+    ["Escolher minhas dezenas", "Marque as dezenas e salve sua combinação.", "montar", "grid"],
+    ["Combinação aleatória", "Veja como funciona o gerador de combinações.", "gerador", "dice"],
+  ];
+  const extra = [
+    ["Calculadora de gastos", "Simule o custo dos seus jogos.", "calculadora", "calculator"],
+    ["Organizador de bolão", "Veja como dividir o custo entre participantes.", "bolao", "group"],
+    ["Conferência de resultados", "Resultados oficiais indisponíveis neste protótipo.", "conferencia", "check"],
+  ];
+  const tool = ([label, description, view, symbol]) =>
+    '<a class="tool-link" href="' + href(view) + '"><span class="tool-icon">' + icon(symbol) + '</span><span class="tool-copy">' +
+    '<strong>' + label + '</strong><span>' + description + '</span></span><span class="tool-arrow">' + icon("arrow", 21) + '</span></a>';
+  return '<div class="home-intro"><h1 tabindex="-1">Ei, faça seu jogo!</h1><p class="lede">Escolha como montar suas combinações.</p></div>' +
+    '<nav class="primary-tools" aria-label="Montar combinações">' + primary.map(tool).join("") + '</nav>' +
+    '<section class="extra-tools"><h2>Mais ferramentas</h2><nav aria-label="Ferramentas complementares">' + extra.map(tool).join("") + '</nav></section>';
+}
+
 function home() {
+  if (isFunctional) return functionalHome();
   if (theme === "utility") {
     return '<section class="utility-intro"><h1 tabindex="-1">Suas combinações, em ordem.</h1>' +
       '<p class="lede">Monte jogos, acompanhe o custo demonstrativo e encontre o quiz no mesmo lugar.</p></section>' +
@@ -132,7 +182,20 @@ function gallery() {
     '<a class="button secondary" href="?tema=editorial#pdf">Conceito do PDF</a></section>';
 }
 
+function revisionGallery() {
+  const screens = [
+    ["inicio", "Página inicial"], ["montar", "Escolher dezenas"], ["jogos", "Meus jogos"],
+    ["pergunta", "Quiz e resposta personalizada"], ["resultado", "Resultado do quiz"], ["calculadora", "Calculadora de gastos"],
+    ["cartoes", "Cartões compartilháveis"], ["pdf", "Conceito de PDF"], ["sistema", "Componentes e estados"],
+  ];
+  return title("Minimalismo funcional contemporâneo", "Abra uma tela do protótipo revisado.") +
+    '<nav class="review-links" aria-label="Telas da revisão">' + screens.map(([view, label]) =>
+      '<a class="tool-row" href="index.html#' + view + '"><strong>' + label + '</strong>' + icon("arrow", 21) + '</a>').join("") +
+    '</nav><p class="archive-link"><a href="?galeria=arquivo">Comparar com a Etapa 01</a></p>';
+}
+
 function quizWelcome() {
+  if (isFunctional) return quizQuestion();
   return title("Uma combinação para o seu momento", "Seis perguntas rápidas e uma combinação simbólica. Você pode voltar e mudar suas respostas.", "Quiz personalizado") +
     '<div class="split"><section class="panel">' + '<button class="button" data-action="quiz-start">Começar quiz →</button>' + link("resultado", "Ver resultado ilustrativo", "text") +
     '<p class="small">Atividade recreativa. O resultado deste protótipo é fixo.</p></section>' +
@@ -146,7 +209,7 @@ function quizQuestion() {
   const choices = [...options, "Outra resposta"].map((option, index) =>
     '<div class="choice"><label><input type="radio" name="choice" value="' + index + '"' +
     (saved.choice === String(index) ? " checked" : "") + '><span>' + option + '</span></label></div>').join("");
-  const progress = '<div class="progress"><span>As suas escolhas · ' + (question + 1) +
+  const progress = '<div class="progress"><span>' + (isFunctional ? "Pergunta " : "As suas escolhas · ") + (question + 1) +
     ' de 6</span><progress value="' + (question + 1) + '" max="6" aria-label="Progresso do quiz"></progress></div>';
   const heading = '<h1 class="quiz-title" tabindex="-1">' + prompt + '</h1>';
   return '<div class="page-title quiz-layout"><div class="quiz-intro">' + progress +
@@ -160,9 +223,9 @@ function quizQuestion() {
 }
 
 function result() {
-  const caption = { editorial: "Que haja espaço para recomeçar.", utility: "Escolhas leves para o próximo ano.", celebration: "Que o novo chegue no seu ritmo." }[theme];
+  const caption = { functional: "Meus números da sorte", editorial: "Que haja espaço para recomeçar.", utility: "Escolhas leves para o próximo ano.", celebration: "Que o novo chegue no seu ritmo." }[theme];
   const summary = '<div class="result-hero stack"><p class="eyebrow">Combinação ilustrativa</p><h1 tabindex="-1">' + caption +
-    '</h1>' + numbers(sample) + '<p class="measure">Uma lembrança simbólica do quiz. Este exemplo é fixo e não é uma previsão.</p></div>';
+    '</h1>' + numbers(sample) + '<p class="measure">' + (isFunctional ? "Uma combinação simbólica para o seu momento. Exemplo fixo, sem valor de previsão." : "Uma lembrança simbólica do quiz. Este exemplo é fixo e não é uma previsão.") + '</p></div>';
   const actions = '<div class="actions"><button class="button" data-action="share">Compartilhar</button>' +
     '<a class="button secondary" href="assets/cartao-' + theme + '.svg" download="eisena-cartao.svg">Baixar cartão de exemplo</a>' +
     '<button class="button text" data-action="quiz-restart">Voltar ao início</button></div>';
@@ -187,9 +250,14 @@ function builder() {
     return '<button type="button" data-number="' + value + '" aria-pressed="' + selection.has(value) + '" aria-label="Dezena ' +
       number(value) + '">' + number(value) + '<span aria-hidden="true">' + (selection.has(value) ? "✓" : "") + '</span></button>';
   }).join("");
-  return title(editing === null ? "Monte seu jogo" : "Editar combinação", "Selecione seis dezenas para experimentar a montagem. As dezenas e os preços são demonstrativos.") +
-    '<div class="split builder"><section class="panel"><h2>Escolha as dezenas</h2><p id="selection-count" role="status">' + selection.size + ' de 6 dezenas selecionadas</p><p class="notice error" role="alert" id="grid-error" hidden></p><div class="number-grid" role="group" aria-label="Grade de dezenas">' +
-    buttons + '</div><button class="button text" data-action="clear">Limpar seleção</button></section>' +
+  const count = '<p id="selection-count" role="status">' + selectionLabel() + '</p>';
+  const clearButton = '<button class="button text" data-action="clear">Limpar seleção</button>';
+  const gridHeader = isFunctional ? '<div class="selection-tools">' + count + clearButton + '</div>' : '<h2>Escolha as dezenas</h2>' + count;
+  return title(editing === null ? (isFunctional ? "Escolher minhas dezenas" : "Monte seu jogo") : "Editar combinação",
+    isFunctional ? "Escolha 6 dezenas. Valores apenas ilustrativos." : "Selecione seis dezenas para experimentar a montagem. As dezenas e os preços são demonstrativos.") +
+    '<div class="split builder"><section class="panel">' + gridHeader +
+    '<p class="notice error" role="alert" id="grid-error" hidden></p><div class="number-grid" role="group" aria-label="Grade de dezenas">' +
+    buttons + '</div>' + (isFunctional ? "" : clearButton) + '</section>' +
     '<aside class="panel stack" aria-labelledby="builder-label"><h2 id="builder-label">Sua seleção</h2>' +
     '<div id="selected-numbers">' +
     numbers([...selection].sort((a, b) => a - b)) + '</div><div><h3>Valor demonstrativo</h3><span class="money">R$ 8,00</span></div>' +
@@ -202,19 +270,19 @@ function savedGames() {
     '<p class="small">R$ 8,00 · valor demonstrativo</p><div class="actions"><button class="button secondary" data-edit="' + id +
     '">Editar <span class="small">jogo ' + number(id) + '</span></button><button class="button text" data-delete="' + id +
     '">Excluir <span class="small">jogo ' + number(id) + '</span></button></div></article>').join("");
-  const content = entries ? '<h2>Combinações da sessão</h2>' + entries : '<h2>Sua lista está vazia</h2><p>Adicione uma combinação para ver as dezenas e o total aqui.</p>' +
+  const content = entries ? '<h2>' + (isFunctional ? games.length + (games.length === 1 ? " jogo" : " jogos") : "Combinações da sessão") + '</h2>' + entries : '<h2>Sua lista está vazia</h2><p>Adicione uma combinação para ver as dezenas e o total aqui.</p>' +
     link("montar", "Montar o primeiro jogo");
-  return title("Meus jogos", "Confira ou ajuste suas combinações demonstrativas.") + '<div class="split">' +
+  return title("Meus jogos", isFunctional ? "" : "Confira ou ajuste suas combinações demonstrativas.") + '<div class="split">' +
     '<section class="panel">' + (gamesMessage ? '<p class="notice success" role="status">' + gamesMessage + '</p>' : '') + content + '</section><aside class="panel"><h2>Resumo</h2><p>Total demonstrativo</p><p class="money">' +
     money(games.length * 8) + '</p><div class="form-row"><label for="limit">Limite pessoal (opcional)</label><input id="limit" type="number" min="0" step=".01" inputmode="decimal" placeholder="R$ 0,00"></div>' +
     '<p id="limit-note" class="small" role="status">Use o limite apenas como referência pessoal.</p><div class="actions">' +
-    link("pdf", "Prévia do PDF", "secondary") + '</div></aside></div><dialog id="remove-game" class="panel" aria-labelledby="delete-title"><h2 id="delete-title">Excluir jogo?</h2>' +
+    link("pdf", isFunctional ? "Ver prévia do PDF" : "Prévia do PDF", "secondary") + '</div></aside></div><dialog id="remove-game" class="panel" aria-labelledby="delete-title"><h2 id="delete-title">Excluir jogo?</h2>' +
     '<p>Esta combinação será removida da lista demonstrativa.</p><div class="actions">' +
     '<button class="button" data-action="confirm-delete">Excluir jogo</button><form method="dialog"><button class="button secondary" autofocus>Cancelar</button></form></div></dialog>';
 }
 
 function calculator() {
-  return title("Calculadora de gastos", "Compare valores fictícios para entender como o resumo será apresentado.") +
+  return title("Calculadora de gastos", isFunctional ? "Simule com valores ilustrativos." : "Compare valores fictícios para entender como o resumo será apresentado.") +
     '<div class="split"><form class="panel" id="calculator" novalidate><h2>Simular gasto</h2>' +
     '<div class="form-row"><label for="quantity">Quantidade de jogos</label><input id="quantity" type="number" min="1" max="20" step="1" value="2" aria-describedby="calc-error"></div>' +
     '<div class="form-row"><label for="calc-limit">Limite pessoal (opcional)</label><input id="calc-limit" type="number" min="0" step=".01" inputmode="decimal"></div>' +
@@ -237,13 +305,15 @@ function complementary(view) {
 function cards() {
   return title("Cartões compartilháveis", "Três formatos de exemplo com a mesma combinação simbólica e sem dados pessoais.") +
     '<div class="cards-area">' + [["square", "Quadrado · 1:1"], ["story", "Stories · 9:16"], ["landscape", "Link · 1,91:1"]].map(([ratio, label]) =>
-      '<figure><div class="art-card ' + ratio + '"><strong>EiSena</strong><h3>Que haja espaço para recomeçar.</h3>' + numbers(sample) +
+      '<figure><div class="art-card ' + ratio + '">' + (isFunctional
+        ? '<div class="art-brand"><img src="assets/functional.svg" alt="" width="28" height="28"><strong>EiSena</strong></div><h3>Que venham bons começos.</h3>'
+        : '<strong>EiSena</strong><h3>Que haja espaço para recomeçar.</h3>') + numbers(sample) +
       '</div><figcaption>' + label + '</figcaption></figure>').join("") + '</div>';
 }
 
 function paper() {
   return title("Conceito do PDF", "Estudo de impressão A4 com estimativas fictícias.") +
-    '<article class="paper"><header>' + brand("editorial") + '<h2>Resumo de jogos</h2><p>Gerado em 08/12/2026 · dados demonstrativos</p></header>' +
+    '<article class="paper"><header>' + brand(isFunctional ? "functional" : "editorial") + '<h2>Resumo de jogos</h2><p>Gerado em 08/12/2026 · dados demonstrativos</p></header>' +
     '<table><thead><tr><th scope="col">Jogo</th><th scope="col">Dezenas</th><th scope="col">Estimativa</th></tr></thead><tbody>' +
     '<tr><th scope="row">01</th><td>04 · 12 · 21 · 35 · 46 · 58</td><td>R$ 8,00</td></tr>' +
     '<tr><th scope="row">02</th><td>06 · 17 · 23 · 39 · 42 · 55</td><td>R$ 8,00</td></tr></tbody></table>' +
@@ -278,12 +348,17 @@ const views = {
 function render(focusHeading = false) {
   const requestedPage = location.hash.slice(1);
   page = Object.hasOwn(views, requestedPage) || Object.hasOwn(institution, requestedPage) ? requestedPage : "inicio";
-  const body = isGallery ? gallery() : Object.hasOwn(views, page) ? views[page]() : title(...institution[page]);
+  if (isFunctional && (page === "pergunta" || page === "quiz") && quizCompleted) {
+    quizCompleted = false;
+    question = 0;
+    answers = [];
+  }
+  const body = isReview ? revisionGallery() : isArchive ? gallery() : Object.hasOwn(views, page) ? views[page]() : title(...institution[page]);
   document.documentElement.dataset.theme = theme;
   document.querySelector('link[rel="icon"]').href = "assets/" + theme + ".svg";
-  shell.innerHTML = designBar() + (isGallery ? "" : header()) +
+  shell.innerHTML = (isFunctional ? "" : designBar()) + (isGallery ? "" : header()) +
     '<main class="wrap" id="conteudo" tabindex="-1">' + body + '</main>' + (isGallery ? "" : footer());
-  document.title = "EiSena · " + (isGallery ? "Estudo de identidade" : directions[theme].name);
+  document.title = isFunctional && !isReview ? "EiSena" : "EiSena · " + (isGallery ? "Estudo de identidade" : directions[theme].name);
   if (focusHeading) {
     window.scrollTo(0, 0);
     shell.querySelector("h1").focus({ preventScroll: true });
@@ -307,7 +382,7 @@ function rememberAnswer(form) {
 }
 
 function updateSelection() {
-  document.querySelector("#selection-count").textContent = selection.size + " de 6 dezenas selecionadas";
+  document.querySelector("#selection-count").textContent = selectionLabel();
   document.querySelector("#selected-numbers").innerHTML = numbers([...selection].sort((a, b) => a - b));
 }
 
@@ -443,7 +518,7 @@ shell.addEventListener("click", (event) => {
       break;
     case "quiz-back":
       rememberAnswer(document.querySelector("#quiz-form"));
-      if (question === 0) route("quiz");
+      if (question === 0) route(isFunctional ? "inicio" : "quiz");
       else {
         question -= 1;
         render(true);
