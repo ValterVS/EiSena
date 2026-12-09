@@ -1,5 +1,7 @@
 # Matriz de prontidão para publicação
 
+Registro histórico da Etapa 10. Consulte a [matriz atualizada e o checklist da Etapa 11](../LAUNCH-CHECKLIST.md).
+
 O estado descreve a evidência disponível nesta etapa. `PASS` refere-se ao cenário ensaiado. `PARTIAL` identifica uma confirmação ou verificação pendente. `BLOCKED` identifica acesso ou execução indisponível no Cloud. `NOT_TESTED` e `NOT_APPLICABLE` distinguem, respectivamente, falta de teste e item fora da arquitetura.
 
 | Dimensão | Estado | Evidência e condição de prontidão |

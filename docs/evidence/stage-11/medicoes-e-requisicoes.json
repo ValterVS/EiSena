@@ -1,0 +1,1128 @@
+{
+  "base": {
+    "bytes": 961173,
+    "files": 44,
+    "html": 13,
+    "routes": {
+      "/": {
+        "status": 200,
+        "javascriptGzip": 73527,
+        "javascriptRaw": 230215,
+        "external": [],
+        "cspErrors": [],
+        "islands": 2,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.BybYESB3.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      },
+      "/quiz/": {
+        "status": 200,
+        "javascriptGzip": 93021,
+        "javascriptRaw": 284676,
+        "external": [],
+        "cspErrors": [],
+        "islands": 3,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/quiz/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/games.Cqmc-hie.css"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.BybYESB3.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/Quiz.DH2ybTGJ.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/categories.DuwJIUK3.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameFeedback.uuJ2oT8q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/NumberList.Ddj-HneI.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/export.BZE2QuYF.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/catalog.D58ue87G.js"
+          }
+        ]
+      },
+      "/privacidade/": {
+        "status": 200,
+        "javascriptGzip": 73527,
+        "javascriptRaw": 230215,
+        "external": [],
+        "cspErrors": [],
+        "islands": 2,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/privacidade/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.BybYESB3.css"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/games.Cqmc-hie.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      }
+    }
+  },
+  "final": {
+    "bytes": 1004083,
+    "files": 46,
+    "html": 13,
+    "routes": {
+      "/": {
+        "status": 200,
+        "javascriptGzip": 73527,
+        "javascriptRaw": 230215,
+        "external": [],
+        "cspErrors": [],
+        "islands": 2,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.CjRbKOHb.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      },
+      "/montar-jogos/": {
+        "status": 200,
+        "javascriptGzip": 76718,
+        "javascriptRaw": 237545,
+        "external": [],
+        "cspErrors": [],
+        "islands": 3,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/montar-jogos/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.CjRbKOHb.css"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/games.Cqmc-hie.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameBuilder.D_qogrnK.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/NumberList.Ddj-HneI.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameFeedback.uuJ2oT8q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      },
+      "/meus-jogos/": {
+        "status": 200,
+        "javascriptGzip": 79569,
+        "javascriptRaw": 244367,
+        "external": [],
+        "cspErrors": [],
+        "islands": 3,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/meus-jogos/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.CjRbKOHb.css"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/games.Cqmc-hie.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameList.Dl8-KVeR.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-document._VQvrpmt.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/export.BZE2QuYF.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameFeedback.uuJ2oT8q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/NumberList.Ddj-HneI.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/SpendingLimitForm.Bl2hc1MQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      },
+      "/calculadora/": {
+        "status": 200,
+        "javascriptGzip": 76084,
+        "javascriptRaw": 235970,
+        "external": [],
+        "cspErrors": [],
+        "islands": 3,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/calculadora/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.CjRbKOHb.css"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/games.Cqmc-hie.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/CostCalculator.i56DcS8X.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameFeedback.uuJ2oT8q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/SpendingLimitForm.Bl2hc1MQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      },
+      "/quiz/": {
+        "status": 200,
+        "javascriptGzip": 93021,
+        "javascriptRaw": 284676,
+        "external": [],
+        "cspErrors": [],
+        "islands": 3,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/quiz/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/games.Cqmc-hie.css"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.CjRbKOHb.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/Quiz.DH2ybTGJ.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/categories.DuwJIUK3.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameFeedback.uuJ2oT8q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/NumberList.Ddj-HneI.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/export.BZE2QuYF.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/catalog.D58ue87G.js"
+          }
+        ]
+      },
+      "/gerador/": {
+        "status": 200,
+        "javascriptGzip": 75566,
+        "javascriptRaw": 234114,
+        "external": [],
+        "cspErrors": [],
+        "islands": 3,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/gerador/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.CjRbKOHb.css"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/games.Cqmc-hie.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/RandomGenerator.kQrlMhxT.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameFeedback.uuJ2oT8q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/NumberList.Ddj-HneI.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      },
+      "/bolao/": {
+        "status": 200,
+        "javascriptGzip": 78053,
+        "javascriptRaw": 241566,
+        "external": [],
+        "cspErrors": [],
+        "islands": 3,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/bolao/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.CjRbKOHb.css"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/games.Cqmc-hie.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GroupOrganizer.fMZMgv4v.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameFeedback.uuJ2oT8q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/NumberList.Ddj-HneI.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      },
+      "/resultados/": {
+        "status": 200,
+        "javascriptGzip": 76081,
+        "javascriptRaw": 235854,
+        "external": [],
+        "cspErrors": [],
+        "islands": 3,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/resultados/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.CjRbKOHb.css"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/games.Cqmc-hie.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ResultChecker.BWSj348t.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameFeedback.uuJ2oT8q.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/NumberList.Ddj-HneI.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      },
+      "/sobre/": {
+        "status": 200,
+        "javascriptGzip": 73527,
+        "javascriptRaw": 230215,
+        "external": [],
+        "cspErrors": [],
+        "islands": 2,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/sobre/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.CjRbKOHb.css"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/games.Cqmc-hie.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      },
+      "/privacidade/": {
+        "status": 200,
+        "javascriptGzip": 73527,
+        "javascriptRaw": 230215,
+        "external": [],
+        "cspErrors": [],
+        "islands": 2,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/privacidade/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.CjRbKOHb.css"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/games.Cqmc-hie.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      },
+      "/termos/": {
+        "status": 200,
+        "javascriptGzip": 73527,
+        "javascriptRaw": 230215,
+        "external": [],
+        "cspErrors": [],
+        "islands": 2,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/termos/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.CjRbKOHb.css"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/games.Cqmc-hie.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      },
+      "/jogo-responsavel/": {
+        "status": 200,
+        "javascriptGzip": 73527,
+        "javascriptRaw": 230215,
+        "external": [],
+        "cspErrors": [],
+        "islands": 2,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/jogo-responsavel/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.CjRbKOHb.css"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/games.Cqmc-hie.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      },
+      "/ausente-sintetica/": {
+        "status": 404,
+        "javascriptGzip": 73527,
+        "javascriptRaw": 230215,
+        "external": [],
+        "cspErrors": [],
+        "islands": 2,
+        "requests": [
+          {
+            "type": "document",
+            "path": "/ausente-sintetica/"
+          },
+          {
+            "type": "stylesheet",
+            "path": "/_astro/BaseLayout.CjRbKOHb.css"
+          },
+          {
+            "type": "image",
+            "path": "/brand/trevo.svg"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/ThemeToggle.DNv4twTa.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/client.C8qkQAXW.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/GameLink.CFDj772q.js"
+          },
+          {
+            "type": "font",
+            "path": "/fonts/dmsans.woff2"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/react.BRuyTisD.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/jsx-runtime.DjvmXUOy.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/game-store.DElHKKIQ.js"
+          },
+          {
+            "type": "script",
+            "path": "/_astro/rolldown-runtime.Dl_DZoUm.js"
+          },
+          {
+            "type": "other",
+            "path": "/brand/trevo.svg"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -71,3 +71,8 @@ Capture as telas antes e depois com a mesma janela, tema e dados sintéticos. Ve
 ## Regressão operacional da auditoria
 
 Em builds, as regressões exercitam CSP ativa, mantendo folhas de ensaio na mesma origem. Verifique que a rota desconhecida responde 404, que o quiz exibe caracteres como texto e que a recuperação de versões incompatíveis preserva o conteúdo existente. Compare duas compilações locais e consulte o ambiente de hospedagem autorizado separadamente. [Auditoria e comandos](reports/stage-10-technical-audit.md)
+
+
+## Regressão de SEO e das páginas institucionais
+
+Os testes de unidade exercitam a política de publicação, configurações incompletas, origens inválidas, preview, 404 e manifesto do sitemap. Em navegador, validar títulos, descrições, Open Graph, idioma, links, robots, 404 e rede no build padrão. Usar os dois temas, teclado, texto a 200% e axe nas páginas institucionais. Comparar os arquivos com um build de preview simulado e um de produção sintética. A auditoria no host e o ensaio em navegadores e dispositivos adicionais permanecem separados. [Política de SEO](SEO.md) · [Evidências](evidence/stage-11/README.md)

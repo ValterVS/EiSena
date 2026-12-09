@@ -94,9 +94,7 @@ Um backend pode se justificar para atualização centralizada verificável, cach
 
 ## SEO e distribuição
 
-Pré-renderizar HTML semântico com URLs estáveis e descritivas. Propostas: `/montar-jogos/`, `/quiz/`, `/mega-da-virada/` e páginas próprias para informações institucionais. Gerar título e descrição únicos, canonical absoluto, Open Graph e imagens sociais editoriais. Gerar sitemap só com páginas públicas canônicas e revisar robots.txt conforme o ambiente. Na preparação, impedir indexação de ambiente privado por controle de acesso e diretivas apropriadas. Atualizar conteúdo sazonal com indicação de edição e fontes. Manter navegação original e direta. Conteúdo em massa, repetição, densidade artificial de termos, promessas de previsão e dados inventados ficam fora da estratégia. Domínio, distribuição oficial e pedidos de indexação dependem da Etapa 12.
-
-A fundação tem títulos e descrições por página, favicon, Open Graph básico e diretiva `noindex, nofollow`. A URL canônica será emitida quando houver um domínio configurado em Astro.
+O manifesto de rotas e a política de publicação alimentam o layout e os endpoints estáticos. O build padrão emite `noindex, nofollow` e um `robots.txt` que permite ler essa diretiva. Canonical, URLs sociais absolutas e sitemap exigem decisão explícita de produção e uma origem HTTPS autorizada. O documento 404 sempre tem `noindex`. Os quatro textos institucionais usam HTML do Astro e os componentes existentes. A imagem social é local e estática. [Contratos e configuração](SEO.md)
 
 ## Proteções do build e operação
 

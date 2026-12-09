@@ -15,7 +15,7 @@ npm ci
 npm run dev
 ```
 
-Abra `http://localhost:4321/quiz/` para experimentar o quiz ou `http://localhost:4321/` para ver as ferramentas. Para retomar um checkout existente, use `git fetch origin` e selecione a branch que deseja revisar. Para a auditoria, use `git switch --track origin/fix/technical-audit` na primeira visita à branch.
+Abra `http://localhost:4321/quiz/` para experimentar o quiz ou `http://localhost:4321/` para ver as ferramentas. Para retomar um checkout existente, use `git fetch origin` e selecione a branch que deseja revisar. Para revisar a preparação de SEO, use `git switch --track origin/feat/seo-and-launch-readiness` na primeira visita à branch.
 
 ## Validar e visualizar o build
 
@@ -75,3 +75,8 @@ A galeria interna reúne as capturas antes e depois em mobile, tablet, desktop e
 ## Revisar a auditoria técnica
 
 Valide a CSP e a página 404 com `npm run build` e `npm run preview`. Os cabeçalhos HTTP preparados em `vercel.json` dependem de verificação no ambiente autorizado do provedor. [Relatório técnico](docs/reports/stage-10-technical-audit.md) · [Matriz de prontidão](docs/reports/stage-10-readiness.md) · [Rollback](docs/ROLLBACK.md)
+
+
+## Revisar SEO e preparação para publicação
+
+O build padrão mantém as páginas fora da indexação. Sobre, Jogo responsável e as minutas de Privacidade e Termos estão no rodapé. A origem pública, a ativação de indexação, o lançamento e qualquer integração comercial dependem de autorização. [Política de SEO e ensaio local](docs/SEO.md) · [Checklist de lançamento](docs/LAUNCH-CHECKLIST.md) · [Avaliação comercial](docs/COMMERCIAL-READINESS.md) · [Relatório da Etapa 11](docs/reports/stage-11-seo-and-commercial-readiness.md)
