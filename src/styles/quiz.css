@@ -9,6 +9,7 @@
 
 .quiz-intro p + p {
   margin-block-start: var(--space-xs);
+  color: var(--muted);
   font-size: 0.9rem;
 }
 
@@ -28,8 +29,8 @@
   accent-color: var(--selected);
 }
 
-.quiz-panel {
-  padding: clamp(var(--space-sm), 3vw, var(--space-lg));
+.quiz-panel h2 {
+  line-height: 1.25;
 }
 
 .quiz-choices {
@@ -84,41 +85,6 @@
   justify-content: space-between;
 }
 
-.quiz-text-action {
-  display: inline-flex;
-  align-items: center;
-  min-block-size: var(--touch);
-  padding: 0 0.35rem;
-  border: 0;
-  border-radius: var(--radius-sm);
-  background: transparent;
-  color: var(--ink);
-  font-weight: 680;
-  text-decoration: underline;
-}
-
 .quiz-restart {
   margin-block-start: var(--space-xs);
-}
-
-.quiz .inline-notice {
-  padding: var(--space-sm);
-}
-
-.quiz .game-error {
-  border-inline-start-color: var(--error);
-  background: var(--error-bg);
-  color: var(--error);
-}
-
-.quiz .game-warning {
-  border-inline-start-color: var(--warning);
-  background: var(--warning-bg);
-  color: var(--warning);
-}
-
-.quiz .game-success {
-  border-inline-start-color: var(--success);
-  background: var(--soft-green);
-  color: var(--success);
 }

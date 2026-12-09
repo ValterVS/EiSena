@@ -329,7 +329,7 @@ export default function GroupOrganizer() {
           </button>
           {stored.value && (
             <button
-              className="game-button game-secondary"
+              className="game-button game-danger"
               type="button"
               disabled={pending}
               onClick={() => dialog.current?.showModal()}
@@ -404,7 +404,7 @@ export default function GroupOrganizer() {
             Cancelar
           </button>
           <button
-            className="game-button"
+            className="game-button game-danger"
             type="button"
             onClick={() => {
               dialog.current?.close();

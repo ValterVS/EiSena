@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import {
   clearGames,
   gameCost,
+  gameOriginLabel,
   gamesTotal,
   removeGame,
   type Game,
@@ -92,6 +93,14 @@ export default function GameList() {
           Combinações locais
         </h2>
         <ActionFeedback error={error} message={message} />
+        {book.games.length === 0 && (
+          <div className="empty-state">
+            <p>Sua lista está vazia.</p>
+            <a className="game-button" href="/montar-jogos/">
+              Montar combinação
+            </a>
+          </div>
+        )}
         <section className="pdf-tools game-stack" aria-labelledby="pdf-title">
           <h3 id="pdf-title">Exportar em PDF</h3>
           {book.games.length === 0 ? (
@@ -143,24 +152,20 @@ export default function GameList() {
             </p>
           )}
         </section>
-        {book.games.length === 0 ? (
-          <>
-            <p>Sua lista está vazia.</p>
-            <a className="game-button" href="/montar-jogos/">
-              Montar combinação
-            </a>
-          </>
-        ) : (
+        {book.games.length > 0 && (
           <>
             <ol className="game-list">
               {book.games.map((game, index) => (
                 <li className="game-entry game-stack" key={game.id}>
                   <h3>Combinação {index + 1}</h3>
                   <NumberList numbers={game.numbers} />
-                  <p>
-                    {game.numbers.length} dezenas ·{" "}
-                    {formatCents(gameCost(game))} estimados
-                  </p>
+                  <div className="game-entry-summary">
+                    <p>
+                      {game.numbers.length} dezenas ·{" "}
+                      {gameOriginLabel[game.origin]}
+                    </p>
+                    <strong>{formatCents(gameCost(game))} estimados</strong>
+                  </div>
                   <label className="pdf-selection">
                     <input
                       type="checkbox"
@@ -197,7 +202,7 @@ export default function GameList() {
                     </button>
                     <button
                       type="button"
-                      className="game-button game-secondary"
+                      className="game-button game-danger"
                       disabled={busy}
                       aria-label={`Excluir combinação ${index + 1}`}
                       onClick={() =>
@@ -216,7 +221,7 @@ export default function GameList() {
               </a>
               <button
                 type="button"
-                className="game-button game-secondary"
+                className="game-button game-danger"
                 disabled={busy}
                 onClick={() =>
                   setConfirmation({ scope: "all", games: book.games })
@@ -271,7 +276,7 @@ export default function GameList() {
             Cancelar
           </button>
           <button
-            className="game-button"
+            className="game-button game-danger"
             type="button"
             aria-disabled={busy || undefined}
             onClick={() => void confirmDeletion()}

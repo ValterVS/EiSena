@@ -73,10 +73,12 @@ export default function QuizResult({
       </p>
       {snapshot.ok && projected !== null && (
         <>
-          <p>
-            Total estimado {existing ? "da lista" : "após salvar"}:{" "}
-            {formatCents(projected)}
-          </p>
+          <dl className="amounts">
+            <div>
+              <dt>Total estimado {existing ? "da lista" : "após salvar"}</dt>
+              <dd className="money">{formatCents(projected)}</dd>
+            </div>
+          </dl>
           <SpendingContext book={snapshot.value} total={projected} />
         </>
       )}
@@ -93,9 +95,6 @@ export default function QuizResult({
         >
           {busy ? "Salvando…" : "Adicionar à lista"}
         </button>
-        <a className="game-button game-secondary" href="/meus-jogos/">
-          Meus jogos
-        </a>
         <button
           className="game-button game-secondary"
           type="button"
@@ -116,11 +115,14 @@ export default function QuizResult({
         />
       )}
       <div className="game-actions">
-        <a className="quiz-text-action" href="/">
+        <a className="game-text-action" href="/meus-jogos/">
+          Meus jogos
+        </a>
+        <a className="game-text-action" href="/">
           Voltar ao início
         </a>
         <button
-          className="quiz-text-action"
+          className="game-text-action"
           type="button"
           onClick={onRestart}
           disabled={busy}

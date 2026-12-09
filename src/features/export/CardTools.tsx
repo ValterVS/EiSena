@@ -285,7 +285,7 @@ export default function CardTools({
         </div>
       )}
       <button
-        className="quiz-text-action"
+        className="game-text-action"
         type="button"
         onClick={onClose}
         disabled={busy}

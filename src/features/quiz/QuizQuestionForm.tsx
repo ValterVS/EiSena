@@ -151,12 +151,12 @@ export default function QuizQuestionForm({
           )}
           <div className="game-actions quiz-navigation">
             {current === 0 ? (
-              <a className="quiz-text-action" href="/">
+              <a className="game-text-action" href="/">
                 Voltar
               </a>
             ) : (
               <button
-                className="quiz-text-action"
+                className="game-text-action"
                 type="button"
                 disabled={busy}
                 onClick={onBack}
@@ -175,7 +175,7 @@ export default function QuizQuestionForm({
         </form>
       </section>
       <button
-        className="quiz-text-action quiz-restart"
+        className="game-text-action quiz-restart"
         type="button"
         disabled={busy}
         onClick={onRestart}
