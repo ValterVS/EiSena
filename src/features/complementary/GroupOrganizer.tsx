@@ -320,7 +320,11 @@ export default function GroupOrganizer() {
           </p>
         )}
         <div className="game-actions">
-          <button className="game-button" type="submit" disabled={pending}>
+          <button
+            className="game-button"
+            type="submit"
+            aria-disabled={pending || undefined}
+          >
             {pending ? "Salvando…" : "Salvar organização"}
           </button>
           {stored.value && (

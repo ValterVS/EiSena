@@ -47,7 +47,7 @@
   text-align: center;
 }
 
-.game-button:hover:not(:disabled) {
+.game-button:hover:not(:disabled, [aria-disabled="true"]) {
   background: var(--selected);
 }
 .game-secondary {
@@ -55,10 +55,13 @@
   color: var(--ink);
   border-color: var(--control);
 }
-.game-secondary:hover:not(:disabled) {
+.game-secondary:hover:not(:disabled, [aria-disabled="true"]) {
   background: var(--soft-green);
 }
-.game-button:disabled {
+.game-button:is(:disabled, [aria-disabled="true"]) {
+  cursor: default;
+  background: var(--disabled);
+  color: var(--on-disabled);
   border-color: var(--border);
 }
 .game-field {

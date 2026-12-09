@@ -63,3 +63,7 @@ npm run quiz:review:check
 `quiz:review` valida a fonte TypeScript e gera a galeria offline e o Markdown. `quiz:review:check` detecta divergências no Markdown. A galeria permite navegar entre as categorias e fica em uma pasta local fora do build Astro.
 
 [Catálogo completo](docs/content/quiz-catalog.md) · [Relatório do catálogo](docs/reports/stage-04-question-catalog.md) · [Capturas da galeria](docs/evidence/stage-04/README.md)
+
+## Revisar acessibilidade em dispositivos
+
+A auditoria cobre as 12 rotas, os dois temas e os fluxos de teclado e ampliação exercitados em Chromium. O roteiro físico orienta testes em Windows, Android e iPhone, incluindo leitores de tela, teclado virtual, downloads e compartilhamento em HTTPS privado. [Relatório da auditoria](docs/reports/stage-08-accessibility-and-responsiveness.md) · [Roteiro de dispositivos](docs/DEVICE-TEST-CHECKLIST.md)

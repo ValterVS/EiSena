@@ -87,10 +87,12 @@ h2 {
   gap: var(--space-xs);
 }
 .header-inner {
-  position: relative;
   justify-content: space-between;
   min-block-size: 4.2rem;
   padding-block: var(--space-xs);
+}
+.header-actions {
+  min-inline-size: 0;
 }
 .brand {
   display: inline-flex;
@@ -141,15 +143,15 @@ h2 {
   color: var(--primary);
 }
 .theme-feedback {
-  position: absolute;
-  z-index: 1;
-  inset: 100% 0 auto;
+  order: 1;
+  flex-basis: 100%;
   padding: var(--space-sm);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
   background: var(--surface);
   color: var(--ink);
   font-size: 0.88rem;
+  overflow-wrap: anywhere;
 }
 .theme-feedback:empty {
   display: none;

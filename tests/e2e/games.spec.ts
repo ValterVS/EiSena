@@ -122,6 +122,10 @@ for (const theme of ["light", "green"] as const) {
     await page.reload();
     await count(page, 2);
     await page.getByRole("button", { name: "Excluir combinação 2" }).click();
+    await page
+      .getByRole("dialog", { name: "Excluir combinação 2?" })
+      .getByRole("button", { name: "Confirmar exclusão" })
+      .click();
     await expect(page.locator(".money")).toHaveText(/R\$\s42,00/);
     await count(page, 1);
 
@@ -253,6 +257,10 @@ test("sincroniza outra aba, preserva dados incompatíveis e não confirma grava�
   await save(page, 1);
   await count(other, 1);
   await other.getByRole("button", { name: "Excluir combinação 1" }).click();
+  await other
+    .getByRole("dialog", { name: "Excluir combinação 1?" })
+    .getByRole("button", { name: "Confirmar exclusão" })
+    .click();
   await count(page, 0);
 
   const incompatible = '{"version":2,"value":{"games":[]}}';

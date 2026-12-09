@@ -83,7 +83,7 @@ export default function RandomGenerator() {
             <button
               type="button"
               className="game-button game-secondary"
-              disabled={pending || saved}
+              aria-disabled={pending || saved || undefined}
               onClick={() => void save()}
             >
               {pending ? "Salvando…" : "Adicionar à lista"}

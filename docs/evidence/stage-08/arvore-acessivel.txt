@@ -1,0 +1,104 @@
+Montagem [
+  {
+    role: 'link',
+    name: 'Meus jogos 1 jogo local',
+    description: undefined,
+    value: undefined,
+    states: {}
+  },
+  {
+    role: 'link',
+    name: 'Meus jogos',
+    description: undefined,
+    value: undefined,
+    states: {}
+  },
+  {
+    role: 'button',
+    name: 'Dezena 01',
+    description: undefined,
+    value: undefined,
+    states: { invalid: 'false', focused: true, pressed: 'true' }
+  }
+]
+Alvos montagem [ 44.3, 44 ] [ 44, 44 ] [ 152.9, 44 ]
+Quiz [
+  {
+    role: 'progressbar',
+    name: 'Pergunta 1 de 6',
+    description: undefined,
+    value: 1,
+    states: { valuetext: '' }
+  },
+  {
+    role: 'textbox',
+    name: 'Sua resposta',
+    description: 'Evite informações pessoais ou sensíveis. 0 de 80 caracteres',
+    value: undefined,
+    states: { invalid: 'false' }
+  },
+  {
+    role: 'radio',
+    name: 'Outra resposta',
+    description: undefined,
+    value: undefined,
+    states: { invalid: 'false', focused: true, checked: 'true' }
+  }
+]
+Alvo do rótulo do quiz [ 324.9, 44 ]
+Calculadora [
+  {
+    role: 'textbox',
+    name: 'Novo limite pessoal (R$, opcional)',
+    description: 'Use vírgula para os centavos, como 50,00. Informe um valor válido em reais.',
+    value: '0,001',
+    states: { invalid: 'true', focused: true }
+  },
+  {
+    role: 'alert',
+    name: '',
+    description: undefined,
+    value: undefined,
+    states: { live: 'assertive' }
+  }
+]
+Conferência [
+  {
+    role: 'heading',
+    name: 'Coincidências em Meus jogos',
+    description: undefined,
+    value: undefined,
+    states: { focused: true }
+  },
+  {
+    role: 'StaticText',
+    name: 'Resultado informado pelo usuário — não verificado oficialmente pelo EiSena.',
+    description: undefined,
+    value: undefined,
+    states: {}
+  },
+  {
+    role: 'StaticText',
+    name: '5 dezenas coincidentes.',
+    description: undefined,
+    value: undefined,
+    states: {}
+  },
+  {
+    role: 'StaticText',
+    name: 'Dezenas coincidentes: ',
+    description: undefined,
+    value: undefined,
+    states: {}
+  }
+]
+Independência [
+  {
+    role: 'StaticText',
+    name: 'Independente da Caixa. Uso recreativo.',
+    description: undefined,
+    value: undefined,
+    states: {}
+  }
+]
+Alvos PDF [ 205, 44 ] [ 74.5, 44 ] [ 80.3, 44 ]

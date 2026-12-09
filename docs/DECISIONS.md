@@ -34,3 +34,7 @@ Confirmada indica requisito expresso pelo proprietário no escopo de uma etapa o
 | D28 | Implementada, em revisão | Combinação aleatória produz seis dezenas sem reposição e pode ser guardada no envelope v1 com origem `random`. | [Arquitetura](ARCHITECTURE.md#ferramentas-complementares) |
 | D29 | Implementada, em revisão | Organização local usa cópias versionadas por registro. A divisão informativa distribui centavos residuais em parcelas que diferem em no máximo um centavo. | [Relatório](reports/stage-07-complementary-tools.md) |
 | D30 | Implementada, em revisão | Conferência usa entrada manual efêmera e interseção de dezenas. A fonte externa permanece indisponível até verificação. | [Relatório](reports/stage-07-complementary-tools.md) |
+
+## Ações temporariamente indisponíveis
+
+Em ações assíncronas que precisam reter foco, usar `aria-disabled` junto de uma guarda síncrona no handler. O estado semântico, o estilo de indisponibilidade e a proteção contra novas ativações acompanham a mesma operação. Redirecionar o foco apenas quando o acionador focado for removido ou o fluxo mudar de etapa. [Registro de defeitos](reports/stage-08-defects.md)
