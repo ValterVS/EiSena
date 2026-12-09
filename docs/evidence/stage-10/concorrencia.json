@@ -1,0 +1,190 @@
+[
+  {
+    "locks": true,
+    "append": [
+      {
+        "records": 2,
+        "feedback": [
+          "saved",
+          "saved"
+        ]
+      },
+      {
+        "records": 2,
+        "feedback": [
+          "saved",
+          "saved"
+        ]
+      },
+      {
+        "records": 2,
+        "feedback": [
+          "saved",
+          "saved"
+        ]
+      },
+      {
+        "records": 2,
+        "feedback": [
+          "saved",
+          "saved"
+        ]
+      },
+      {
+        "records": 2,
+        "feedback": [
+          "saved",
+          "saved"
+        ]
+      },
+      {
+        "records": 2,
+        "feedback": [
+          "saved",
+          "saved"
+        ]
+      }
+    ],
+    "remove": [
+      {
+        "records": 0,
+        "feedback": [
+          "removed",
+          "removed"
+        ]
+      },
+      {
+        "records": 0,
+        "feedback": [
+          "removed",
+          "removed"
+        ]
+      },
+      {
+        "records": 0,
+        "feedback": [
+          "removed",
+          "removed"
+        ]
+      },
+      {
+        "records": 0,
+        "feedback": [
+          "removed",
+          "removed"
+        ]
+      },
+      {
+        "records": 0,
+        "feedback": [
+          "removed",
+          "removed"
+        ]
+      },
+      {
+        "records": 0,
+        "feedback": [
+          "removed",
+          "removed"
+        ]
+      }
+    ],
+    "editConflict": true,
+    "groupConflict": true,
+    "privateContextIsolation": true
+  },
+  {
+    "locks": false,
+    "append": [
+      {
+        "records": 2,
+        "feedback": [
+          "saved",
+          "saved"
+        ]
+      },
+      {
+        "records": 2,
+        "feedback": [
+          "saved",
+          "saved"
+        ]
+      },
+      {
+        "records": 2,
+        "feedback": [
+          "saved",
+          "saved"
+        ]
+      },
+      {
+        "records": 2,
+        "feedback": [
+          "saved",
+          "saved"
+        ]
+      },
+      {
+        "records": 2,
+        "feedback": [
+          "saved",
+          "saved"
+        ]
+      },
+      {
+        "records": 2,
+        "feedback": [
+          "saved",
+          "saved"
+        ]
+      }
+    ],
+    "remove": [
+      {
+        "records": 0,
+        "feedback": [
+          "removed",
+          "removed"
+        ]
+      },
+      {
+        "records": 0,
+        "feedback": [
+          "removed",
+          "removed"
+        ]
+      },
+      {
+        "records": 0,
+        "feedback": [
+          "removed",
+          "removed"
+        ]
+      },
+      {
+        "records": 0,
+        "feedback": [
+          "removed",
+          "removed"
+        ]
+      },
+      {
+        "records": 0,
+        "feedback": [
+          "removed",
+          "removed"
+        ]
+      },
+      {
+        "records": 0,
+        "feedback": [
+          "removed",
+          "removed"
+        ]
+      }
+    ],
+    "editConflict": true,
+    "groupConflict": true,
+    "privateContextIsolation": true
+  }
+]

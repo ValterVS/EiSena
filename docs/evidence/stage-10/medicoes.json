@@ -1,0 +1,495 @@
+{
+  "builds": {
+    "base": {
+      "bytes": 931697,
+      "files": 41,
+      "html": 12,
+      "routes": {
+        "/": {
+          "status": 200,
+          "gzipJS": 73421,
+          "requests": 12,
+          "external": 0,
+          "violations": [],
+          "modules": 7,
+          "islands": 2,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": false,
+          "heading": "Ei, faça seu jogo!"
+        },
+        "/montar-jogos/": {
+          "status": 200,
+          "gzipJS": 76583,
+          "requests": 16,
+          "external": 0,
+          "violations": [],
+          "modules": 10,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": false,
+          "heading": "Escolher minhas dezenas"
+        },
+        "/meus-jogos/": {
+          "status": 200,
+          "gzipJS": 79391,
+          "requests": 19,
+          "external": 0,
+          "violations": [],
+          "modules": 13,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": false,
+          "heading": "Meus jogos"
+        },
+        "/calculadora/": {
+          "status": 200,
+          "gzipJS": 75903,
+          "requests": 16,
+          "external": 0,
+          "violations": [],
+          "modules": 10,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": false,
+          "heading": "Calculadora de gastos"
+        },
+        "/quiz/": {
+          "status": 200,
+          "gzipJS": 92916,
+          "requests": 19,
+          "external": 0,
+          "violations": [],
+          "modules": 13,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": true,
+          "pdf": false,
+          "card": false,
+          "policy": false,
+          "heading": "Quiz personalizado"
+        },
+        "/gerador/": {
+          "status": 200,
+          "gzipJS": 75462,
+          "requests": 16,
+          "external": 0,
+          "violations": [],
+          "modules": 10,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": false,
+          "heading": "Combinação aleatória"
+        },
+        "/bolao/": {
+          "status": 200,
+          "gzipJS": 77937,
+          "requests": 16,
+          "external": 0,
+          "violations": [],
+          "modules": 10,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": false,
+          "heading": "Organizador em grupo"
+        },
+        "/resultados/": {
+          "status": 200,
+          "gzipJS": 75977,
+          "requests": 16,
+          "external": 0,
+          "violations": [],
+          "modules": 10,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": false,
+          "heading": "Conferência de resultados"
+        },
+        "/sobre/": {
+          "status": 200,
+          "gzipJS": 73421,
+          "requests": 13,
+          "external": 0,
+          "violations": [],
+          "modules": 7,
+          "islands": 2,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": false,
+          "heading": "Sobre"
+        },
+        "/privacidade/": {
+          "status": 200,
+          "gzipJS": 73421,
+          "requests": 13,
+          "external": 0,
+          "violations": [],
+          "modules": 7,
+          "islands": 2,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": false,
+          "heading": "Privacidade"
+        },
+        "/termos/": {
+          "status": 200,
+          "gzipJS": 73421,
+          "requests": 13,
+          "external": 0,
+          "violations": [],
+          "modules": 7,
+          "islands": 2,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": false,
+          "heading": "Termos"
+        },
+        "/jogo-responsavel/": {
+          "status": 200,
+          "gzipJS": 73421,
+          "requests": 13,
+          "external": 0,
+          "violations": [],
+          "modules": 7,
+          "islands": 2,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": false,
+          "heading": "Transparência e jogo responsável"
+        }
+      },
+      "largest": [
+        {
+          "path": "_astro/render-pdf.CTNNmHRw.js",
+          "raw": 420808
+        },
+        {
+          "path": "_astro/client.C8qkQAXW.js",
+          "raw": 212347
+        },
+        {
+          "path": "fonts/dmsans.woff2",
+          "raw": 36932
+        },
+        {
+          "path": "_astro/catalog.D58ue87G.js",
+          "raw": 29006
+        },
+        {
+          "path": "_astro/Quiz.iqgMZcYQ.js",
+          "raw": 21245
+        },
+        {
+          "path": "index.html",
+          "raw": 13429
+        }
+      ]
+    },
+    "final": {
+      "bytes": 961173,
+      "files": 44,
+      "html": 13,
+      "routes": {
+        "/": {
+          "status": 200,
+          "gzipJS": 73527,
+          "requests": 12,
+          "external": 0,
+          "violations": [],
+          "modules": 7,
+          "islands": 2,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": true,
+          "heading": "Ei, faça seu jogo!"
+        },
+        "/montar-jogos/": {
+          "status": 200,
+          "gzipJS": 76718,
+          "requests": 16,
+          "external": 0,
+          "violations": [],
+          "modules": 10,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": true,
+          "heading": "Escolher minhas dezenas"
+        },
+        "/meus-jogos/": {
+          "status": 200,
+          "gzipJS": 79569,
+          "requests": 19,
+          "external": 0,
+          "violations": [],
+          "modules": 13,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": true,
+          "heading": "Meus jogos"
+        },
+        "/calculadora/": {
+          "status": 200,
+          "gzipJS": 76084,
+          "requests": 16,
+          "external": 0,
+          "violations": [],
+          "modules": 10,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": true,
+          "heading": "Calculadora de gastos"
+        },
+        "/quiz/": {
+          "status": 200,
+          "gzipJS": 93021,
+          "requests": 19,
+          "external": 0,
+          "violations": [],
+          "modules": 13,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": true,
+          "pdf": false,
+          "card": false,
+          "policy": true,
+          "heading": "Quiz personalizado"
+        },
+        "/gerador/": {
+          "status": 200,
+          "gzipJS": 75566,
+          "requests": 16,
+          "external": 0,
+          "violations": [],
+          "modules": 10,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": true,
+          "heading": "Combinação aleatória"
+        },
+        "/bolao/": {
+          "status": 200,
+          "gzipJS": 78053,
+          "requests": 16,
+          "external": 0,
+          "violations": [],
+          "modules": 10,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": true,
+          "heading": "Organizador em grupo"
+        },
+        "/resultados/": {
+          "status": 200,
+          "gzipJS": 76081,
+          "requests": 16,
+          "external": 0,
+          "violations": [],
+          "modules": 10,
+          "islands": 3,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": true,
+          "heading": "Conferência de resultados"
+        },
+        "/sobre/": {
+          "status": 200,
+          "gzipJS": 73527,
+          "requests": 13,
+          "external": 0,
+          "violations": [],
+          "modules": 7,
+          "islands": 2,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": true,
+          "heading": "Sobre"
+        },
+        "/privacidade/": {
+          "status": 200,
+          "gzipJS": 73527,
+          "requests": 13,
+          "external": 0,
+          "violations": [],
+          "modules": 7,
+          "islands": 2,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": true,
+          "heading": "Privacidade"
+        },
+        "/termos/": {
+          "status": 200,
+          "gzipJS": 73527,
+          "requests": 13,
+          "external": 0,
+          "violations": [],
+          "modules": 7,
+          "islands": 2,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": true,
+          "heading": "Termos"
+        },
+        "/jogo-responsavel/": {
+          "status": 200,
+          "gzipJS": 73527,
+          "requests": 13,
+          "external": 0,
+          "violations": [],
+          "modules": 7,
+          "islands": 2,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": true,
+          "heading": "Transparência e jogo responsável"
+        },
+        "/rota-sintetica-ausente/": {
+          "status": 404,
+          "gzipJS": 73527,
+          "requests": 12,
+          "external": 0,
+          "violations": [],
+          "modules": 7,
+          "islands": 2,
+          "fonts": 1,
+          "catalog": false,
+          "pdf": false,
+          "card": false,
+          "policy": true,
+          "heading": "Página não encontrada"
+        }
+      },
+      "largest": [
+        {
+          "path": "_astro/render-pdf.D3LkMRot.js",
+          "raw": 420808
+        },
+        {
+          "path": "_astro/client.C8qkQAXW.js",
+          "raw": 212347
+        },
+        {
+          "path": "fonts/dmsans.woff2",
+          "raw": 36932
+        },
+        {
+          "path": "_astro/catalog.D58ue87G.js",
+          "raw": 29006
+        },
+        {
+          "path": "_astro/Quiz.DH2ybTGJ.js",
+          "raw": 21245
+        },
+        {
+          "path": "index.html",
+          "raw": 14349
+        }
+      ]
+    }
+  },
+  "legacy": [
+    {
+      "name": "manual",
+      "read": false,
+      "alert": [
+        "Os dados locais da lista não puderam ser validados. O conteúdo original foi preservado."
+      ],
+      "preservedCount": 4
+    },
+    {
+      "name": "manual+quiz",
+      "read": false,
+      "alert": [
+        "Os dados locais da lista não puderam ser validados. O conteúdo original foi preservado."
+      ],
+      "preservedCount": 4
+    },
+    {
+      "name": "atual",
+      "read": true,
+      "alert": [],
+      "preservedCount": 4
+    }
+  ],
+  "longList": {
+    "/meus-jogos/": 202,
+    "/calculadora/": 340,
+    "checkersInteractionMs": 432,
+    "/resultados/": 556,
+    "/bolao/": 158
+  },
+  "export": {
+    "pdf50ms": 1198,
+    "claro-quadradoMs": 23,
+    "claro-verticalMs": 92,
+    "verde-quadradoMs": 148,
+    "verde-verticalMs": 81,
+    "cardsMaxPreviewUrls": 1,
+    "cardsOpenUrlsAfterClose": 0
+  },
+  "noScript": {
+    "/quiz/": {
+      "message": true,
+      "loader": false
+    },
+    "/montar-jogos/": {
+      "message": true,
+      "loader": false
+    }
+  }
+}

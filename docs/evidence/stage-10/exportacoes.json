@@ -1,0 +1,78 @@
+{
+  "audit-4.pdf": {
+    "bytes": 6074,
+    "sha256": "c92502e20a35ce9eb7bad577150082e27c564477e0b813b2884e7ba1cd0a2274",
+    "pdfinfo": {
+      "Title": "EiSena — Resumo de combinações",
+      "Creator": "EiSena",
+      "Tagged": "no",
+      "Pages": "1",
+      "Page size": "595.28 x 841.89 pts (A4)"
+    },
+    "total": "R$ 232.578,00"
+  },
+  "audit-50.pdf": {
+    "bytes": 15150,
+    "sha256": "8de447e03b519da031a022ef9a0f0979587a8ed3e42470d34a814d6aac2350ef",
+    "pdfinfo": {
+      "Title": "EiSena — Resumo de combinações",
+      "Creator": "EiSena",
+      "Tagged": "no",
+      "Pages": "5",
+      "Page size": "595.28 x 841.89 pts (A4)"
+    },
+    "total": "R$ 232.854,00"
+  },
+  "audit-claro-quadrado.png": {
+    "bytes": 147222,
+    "sha256": "4ed74ed6ac37e050df59ce5c4daf5a8c2223952bb4387178c6dbcf3d11890099",
+    "pixels": [
+      1080,
+      1080
+    ],
+    "chunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  "audit-claro-vertical.png": {
+    "bytes": 187246,
+    "sha256": "024c44175b93510ea6765591e373bec91e4b099d80345fb6638529687e489e6d",
+    "pixels": [
+      1080,
+      1920
+    ],
+    "chunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  "audit-verde-quadrado.png": {
+    "bytes": 145885,
+    "sha256": "822784784653000890496b84f9d82c36e213f3cf474cd2fd8b62f11e74e741ef",
+    "pixels": [
+      1080,
+      1080
+    ],
+    "chunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  },
+  "audit-verde-vertical.png": {
+    "bytes": 185857,
+    "sha256": "92e0a64788832e32a3e0eae4f29a6a03bffef1c6f7f122c74dea8779a059796d",
+    "pixels": [
+      1080,
+      1920
+    ],
+    "chunks": [
+      "IDAT",
+      "IEND",
+      "IHDR"
+    ]
+  }
+}
