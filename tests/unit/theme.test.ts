@@ -50,6 +50,15 @@ describe("preferência visual", () => {
     expect(themeStorage(storage).read()).toBe("light");
   });
 
+  it.each(["{quebrado", '{"version":2,"value":"green"}'])(
+    "mantém %s mesmo quando o usuário tenta alternar o tema",
+    (raw) => {
+      const { entries, preference } = storageFixture(raw);
+      expect(preference.write("green")).toBe(false);
+      expect(entries.get(themeKey)).toBe(raw);
+    },
+  );
+
   it("tolera falha de acesso ao storage", () => {
     const preference = themeStorage(() => {
       throw new Error("Armazenamento bloqueado");

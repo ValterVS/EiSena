@@ -23,13 +23,12 @@ export function gameRepository(
   return {
     read: data.inspect,
     update(change: (book: GameBook) => BookChange) {
-      const current = data.inspect();
+      const current = data.snapshot();
       if (!current.ok) return current;
       const next = change(current.value);
       if (!next.ok) return next;
-      return data.write(next.book)
-        ? next
-        : ({ ok: false, reason: "write" } as const);
+      const committed = data.writeIfCurrent(current.raw, next.book);
+      return committed.ok ? next : committed;
     },
   };
 }

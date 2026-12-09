@@ -67,3 +67,7 @@ A suíte `tests/e2e/accessibility.spec.ts` usa os dois temas e 16 larguras de 32
 ## Comparações de acabamento
 
 Capture as telas antes e depois com a mesma janela, tema e dados sintéticos. Verifique a ordem das ações, legibilidade de valores e estados dinâmicos, além da largura do documento. Nas exportações locais, renderize o PDF e confira as quatro imagens. Use comparação byte a byte quando o relógio e os dados forem fixos. A galeria interna permanece fora do build. [Galeria](evidence/stage-09/README.md) · [Resultados](reports/stage-09-visual-polish.md)
+
+## Regressão operacional da auditoria
+
+Em builds, as regressões exercitam CSP ativa, mantendo folhas de ensaio na mesma origem. Verifique que a rota desconhecida responde 404, que o quiz exibe caracteres como texto e que a recuperação de versões incompatíveis preserva o conteúdo existente. Compare duas compilações locais e consulte o ambiente de hospedagem autorizado separadamente. [Auditoria e comandos](reports/stage-10-technical-audit.md)

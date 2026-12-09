@@ -41,11 +41,7 @@ const workspace = page.kind === "tool" ? page.workspace : undefined;
         <p>{page.description}</p>
       </div>
       <noscript>
-        <style is:inline>
-          .games-loading {
-            display: none;
-          }
-        </style>
+        <link rel="stylesheet" href="/noscript.css" />
         <p class="inline-notice reading">
           Ative JavaScript para usar a ferramenta local.
         </p>

@@ -1,3 +1,4 @@
+import { addAuditStyles } from "./audit-styles";
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import AxeBuilder from "@axe-core/playwright";
@@ -208,13 +209,14 @@ for (const theme of ["light", "green"] as const) {
           }
         }
         await page.setViewportSize({ width: 320, height: 568 });
-        await page.addStyleTag({
-          content: `
+        await addAuditStyles(
+          page,
+          `
           html { font-size: 200%; }
           * { line-height: 1.5 !important; letter-spacing: .12em !important; word-spacing: .16em !important; }
           p { margin-block-end: 2em !important; }
         `,
-        });
+        );
         await noHorizontalScroll(
           page,
           `${route} · texto ampliado e espaçamento · ${theme}`,
@@ -237,7 +239,7 @@ test("aviso do tema fica no fluxo mesmo com a altura reduzida e texto ampliado",
     };
   }, themeKey);
   await page.goto("/");
-  await page.addStyleTag({ content: "html { font-size: 200%; }" });
+  await addAuditStyles(page, "html { font-size: 200%; }");
   const toggle = page.getByRole("button", { name: "Tema verde" });
   await toggle.focus();
   await toggle.press("Enter");
@@ -511,7 +513,7 @@ test("quiz com janela curta mantém entrada, resultado, cartão e cópia acessí
   const format = page.getByLabel("Formato", { exact: true });
   await format.selectOption("vertical");
   await page.setViewportSize({ width: 320, height: 620 });
-  await page.addStyleTag({ content: "html { font-size:200%; }" });
+  await addAuditStyles(page, "html { font-size:200%; }");
   await expect(format).toHaveAccessibleDescription("Vertical · 1080 × 1920 px");
   const dimensions = page.getByText("Vertical · 1080 × 1920 px", {
     exact: true,
