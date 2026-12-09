@@ -19,7 +19,8 @@ type Route = {
 type Tool = Route & {
   icon: IconName;
   primary?: true;
-  workspace?: "builder" | "games" | "calculator";
+  workspace?:
+    "builder" | "games" | "calculator" | "generator" | "group" | "results";
 };
 
 export const quizRoute = {
@@ -43,9 +44,10 @@ export const tools: readonly Tool[] = [
   {
     slug: "gerador",
     title: "Combinação aleatória",
-    description: "Gerador de combinações para uso recreativo.",
+    description: "Sorteie seis dezenas para uso recreativo.",
     icon: "dice",
     primary: true,
+    workspace: "generator",
   },
   {
     slug: "calculadora",
@@ -56,16 +58,17 @@ export const tools: readonly Tool[] = [
   },
   {
     slug: "bolao",
-    title: "Organizador de bolão",
-    description: "Organize participantes e despesas em grupo.",
+    title: "Organizador em grupo",
+    description: "Reúna combinações e divida estimativas de despesas.",
     icon: "group",
+    workspace: "group",
   },
   {
     slug: "resultados",
     title: "Conferência de resultados",
-    description:
-      "Consulte resultados quando houver uma fonte oficial verificada.",
+    description: "Compare seus registros com seis dezenas informadas por você.",
     icon: "check",
+    workspace: "results",
   },
 ];
 
@@ -88,7 +91,7 @@ export const institutionalPages: readonly Route[] = [
     slug: "privacidade",
     title: "Privacidade",
     description:
-      "O navegador guarda o tema, as combinações, o limite opcional de despesas e o rascunho da montagem na aba. As respostas do quiz ficam em memória durante a sessão. O EiSena não solicita cadastro nem envia esses dados a serviços externos.",
+      "O navegador guarda o tema, as combinações, a organização em grupo, o limite opcional de despesas e o rascunho da montagem na aba. As respostas do quiz e as dezenas informadas na conferência ficam em memória durante o uso. O EiSena não solicita cadastro nem envia esses dados a serviços externos.",
   },
   {
     slug: "termos",

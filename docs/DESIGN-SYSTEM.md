@@ -18,6 +18,10 @@ A ilha do quiz usa coluna central de até 37 rem, progresso nativo, alternativas
 
 O PDF A4 usa branco, trevo original, um traço verde curto, Helvetica e separadores discretos para economizar tinta. Os cartões usam DM Sans, fundo branco ou verde vibrante e dezenas em círculos. No formato quadrado, as dezenas ficam em uma linha. No vertical, ficam em duas linhas, com margens ampliadas nas extremidades. A interface reaproveita superfícies, foco, estados e botões dos temas existentes. [Arquivos reais](evidence/stage-06/README.md)
 
+## Ferramentas complementares
+
+O gerador reutiliza a superfície de leitura centralizada. O organizador e a conferência usam dois painéis em desktop e uma coluna em mobile. Campos, caixas de seleção e ações reaproveitam raios, estados e alvos de toque do sistema. Na conferência, as dezenas coincidentes têm marca ✓, indicação textual acessível e cor de seleção. [Capturas nos dois temas](evidence/stage-07/README.md)
+
 ## Sistema principal
 
 A Etapa 01.1 propõe Minimalismo funcional contemporâneo. Os [tokens revisados](../design/previews/functional.css) complementam os componentes compartilhados do protótipo.

@@ -16,8 +16,8 @@ Geração, organização, exportação e compartilhamento são gratuitos, sem co
 | Gerenciamento | Identificar, ordenar, editar e excluir jogos. Restaurar após recarga, oferecer limpeza voluntária e informar quando o armazenamento estiver indisponível. Prever migração de versões. |
 | PDF | Baixar em A4 um registro, uma seleção ou a lista de Meus jogos. Incluir data de geração, dezenas, origem, estimativas com a referência da regra e aviso de registro pessoal. |
 | Gerador aleatório | Gerar combinações válidas, com seleção uniforme sem reposição, em fluxo independente do quiz. Exibir o caráter aleatório e recreativo. |
-| Organizador de bolões | Ajudar adultos a dividir despesas estimadas. Explicitar arredondamento e sobra em centavos. Pagamentos, carteira, custódia, vendas de cotas e intermediação ficam fora do módulo. |
-| Conferência | Comparar jogos a resultados oficiais, identificando concurso, fonte e última atualização. Representar resultado indisponível, desatualizado ou inconsistente. Indicar coincidências de dezenas e só afirmar premiação quando houver dados suficientes e regra aplicável validada. |
+| Organizador em grupo | Reunir cópias locais de combinações e dividir o total estimado entre participantes, incluindo a distribuição dos centavos residuais. |
+| Conferência | Comparar registros com seis dezenas informadas pela pessoa. Identificar a origem manual e mostrar quantidade e dezenas coincidentes. |
 
 A [arquitetura](ARCHITECTURE.md) define persistência, geração local e regras oficiais. As fases de entrega estão no [roadmap](ROADMAP.md).
 
@@ -26,6 +26,10 @@ A [arquitetura](ARCHITECTURE.md) define persistência, geração local e regras 
 A montagem manual aceita de 6 a 20 dezenas distintas entre 01 e 60. Mostra o preço estimado, o total já registrado e o total após salvar. A lista Meus jogos permite editar, cancelar a edição, excluir uma combinação ou limpar todas com confirmação. Seleções com as mesmas dezenas são equivalentes independentemente da ordem. Seleções parcialmente coincidentes podem coexistir.
 
 A calculadora simula o custo por quantidade de dezenas e mostra a composição do valor, os preços dos itens guardados e o total da lista. O limite pessoal pode ser definido ou removido na calculadora e em Meus jogos. Acima do limite, um aviso informativo é exibido. Todos os valores são estimativas e a aplicação continua independente da Caixa.
+
+### Ferramentas complementares
+
+A combinação aleatória sai de um sorteio local de seis dezenas distintas, com inclusão voluntária em Meus jogos. O organizador mantém uma organização pessoal no navegador, com total e divisão de estimativas. A conferência aceita entrada manual e compara dezenas sem interpretar premiações. [Fluxos disponíveis](UX-FLOWS.md#ferramentas-complementares)
 
 ## Quiz personalizado
 

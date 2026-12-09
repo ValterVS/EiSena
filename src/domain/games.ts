@@ -8,7 +8,7 @@ import { isCents } from "./money";
 import { quizAlgorithm, quizQuestionCount } from "./quiz/contract";
 
 type GameOrigin =
-  | { origin: "manual"; quizAlgorithmVersion?: never }
+  | { origin: "manual" | "random"; quizAlgorithmVersion?: never }
   | { origin: "quiz"; quizAlgorithmVersion: typeof quizAlgorithm };
 
 export type Game = GameOrigin & {
@@ -48,6 +48,7 @@ export function isGame(value: unknown): value is Game {
     !isRecord(value) ||
     !isGameId(value.id) ||
     (value.origin !== "manual" &&
+      value.origin !== "random" &&
       (value.origin !== "quiz" ||
         value.quizAlgorithmVersion !== quizAlgorithm)) ||
     value.ruleVersion !== megaSenaRules.ruleVersion ||
@@ -60,9 +61,12 @@ export function isGame(value: unknown): value is Game {
   const sorted = validateNumbers(numbers);
   return (
     sorted !== null &&
-    (value.origin !== "quiz" ||
+    (value.origin === "manual" ||
       value.updatedAt !== undefined ||
-      sorted.length === quizQuestionCount) &&
+      sorted.length ===
+        (value.origin === "quiz"
+          ? quizQuestionCount
+          : megaSenaRules.selection.min)) &&
     Array.isArray(numbers) &&
     sorted.every((number, index) => number === numbers[index])
   );
@@ -90,6 +94,12 @@ export function isGameBook(value: unknown): value is GameBook {
 export function gameCost(game: Game): number {
   return estimateForQuantity(game.numbers.length)!;
 }
+
+export const gameOriginLabel = {
+  manual: "Manual",
+  quiz: "Quiz",
+  random: "Aleatória",
+} satisfies Record<Game["origin"], string>;
 
 export function gamesTotal(games: readonly Game[]): number {
   return games.reduce((total, game) => total + gameCost(game), 0);
@@ -128,6 +138,9 @@ export function saveGame(
     !isGameId(id) ||
     !isIsoDate(now) ||
     (!previous &&
+      source.origin === "random" &&
+      canonical.length !== megaSenaRules.selection.min) ||
+    (!previous &&
       source.origin === "quiz" &&
       (canonical.length !== quizQuestionCount ||
         source.quizAlgorithmVersion !== quizAlgorithm))
@@ -161,7 +174,7 @@ export function saveGame(
         numbers: canonical,
         ...(source.origin === "quiz"
           ? { origin: "quiz", quizAlgorithmVersion: quizAlgorithm }
-          : { origin: "manual" }),
+          : { origin: source.origin }),
         ruleVersion: megaSenaRules.ruleVersion,
         createdAt: now,
       };

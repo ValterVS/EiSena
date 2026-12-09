@@ -18,7 +18,7 @@ Astro gera HTML para 12 rotas a partir de `src/pages/` e do catálogo em `src/co
 
 A preferência visual é persistida em `eisena:preferences:appearance`, no formato `{ version: 1, value: "light" | "green" }`. O layout aplica a preferência antes da pintura e da hidratação, seguindo a mesma chave, versão e lista de valores da ilha. O adaptador valida formato e valores, tolera JSON inválido, armazenamento bloqueado e falhas de escrita. O tema claro é o fallback. O tema do protótipo usava chave e formato distintos.
 
-Montagem manual, Meus jogos e calculadora têm ilhas React por rota. O contador do cabeçalho é uma ilha pequena que compartilha a lista por um store externo. As demais ferramentas têm estados de preparação. As quatro páginas institucionais têm conteúdo preliminar. A rota `/jogo-responsavel/` materializa a navegação de transparência e `/bolao/` representa o organizador.
+Montagem manual, Meus jogos, calculadora, quiz, gerador, organização em grupo e conferência têm ilhas React por rota. O contador do cabeçalho é uma ilha pequena que compartilha a lista por um store externo. As quatro páginas institucionais têm conteúdo preliminar. A rota `/jogo-responsavel/` materializa a navegação de transparência e `/bolao/` representa o organizador.
 
 ## Montagem manual e despesas
 
@@ -69,6 +69,14 @@ Em **Meus jogos**, `buildGameDocument` valida os registros pela regra vigente do
 A camada de exportação lê instantâneos e produz arquivos ou textos em memória. As ferramentas não registram os arquivos nem os IDs da sessão. O compartilhamento entrega o arquivo ou texto ao destino escolhido no sistema. [Relatório técnico](reports/stage-06-export-and-sharing.md)
 
 Servir por HTTPS em produção. Renderizar texto por APIs seguras de template, validar dados em cada fronteira e usar CSP compatível com a hospedagem para limitar origens de scripts e conexões. Evitar segredos em código, bundles ou estado local. Respostas livres ficam fora de logs, URLs, Google Analytics, AdSense, outras plataformas de rastreamento e APIs de IA. Avaliar scripts de terceiros antes de abrir novas origens. O quiz e os jogos devem continuar funcionando sem scripts comerciais. A futura configuração publicitária deve permitir desabilitar tudo, reservar espaço para evitar deslocamentos e aplicar consentimento conforme orientação jurídica e política vigente. Evitar publicidade em contextos com texto privado.
+
+## Ferramentas complementares
+
+`/gerador/` usa o intervalo e a quantidade mínima da regra existente. A amostragem local lê `crypto.getRandomValues`, rejeita a cauda de módulo e retira das opções cada dezena escolhida. A inclusão usa o mesmo store e o envelope v1 de `eisena:games`, agora com origem `random`. Registros manuais e do quiz, limites e edição continuam compatíveis. Builds anteriores à Etapa 07 não leem uma lista que já contenha `random`. O validador antigo preserva o conteúdo incompatível.
+
+`/bolao/` usa `eisena:local-group` com envelope v1 para uma organização. Cada item guarda ID de origem, dezenas e versão da regra. O instantâneo conserva a escolha e a estimativa quando o registro de Meus jogos é editado ou excluído. A interface indica divergências e permite atualizar explicitamente um item ou retirar a cópia. Salvar ou remover relê o envelope, recusa origem de dados desconhecida e usa Web Locks se disponível. Remover guarda o valor nulo no envelope e mantém os jogos. A função de divisão usa quociente e resto em centavos inteiros, sem vincular parcelas a pessoas.
+
+`/resultados/` valida seis inteiros distintos e guarda a entrada só durante o uso da página. A comparação é a interseção com cada registro validado de Meus jogos. A saída identifica a origem manual e mostra coincidências. A consulta externa segue indisponível no Cloud. [Relatório das ferramentas](reports/stage-07-complementary-tools.md)
 
 ## Regras oficiais e serviços futuros
 

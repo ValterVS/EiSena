@@ -11,6 +11,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import GameBuilder from "../features/games/GameBuilder";
 import GameList from "../features/games/GameList";
 import CostCalculator from "../features/games/CostCalculator";
+import RandomGenerator from "../features/complementary/RandomGenerator";
+import GroupOrganizer from "../features/complementary/GroupOrganizer";
+import ResultChecker from "../features/complementary/ResultChecker";
 import "../styles/games.css";
 
 export const getStaticPaths = (() => [
@@ -50,12 +53,12 @@ const workspace = page.kind === "tool" ? page.workspace : undefined;
       {workspace === "builder" && <GameBuilder client:load />}
       {workspace === "games" && <GameList client:load />}
       {workspace === "calculator" && <CostCalculator client:load />}
+      {workspace === "generator" && <RandomGenerator client:load />}
+      {workspace === "group" && <GroupOrganizer client:load />}
+      {workspace === "results" && <ResultChecker client:load />}
     </>
   ) : (
     <div class="reading">
-      {page.kind === "tool" && (
-        <InlineNotice>Ferramenta em preparação.</InlineNotice>
-      )}
       {page.kind === "institutional" && page.slug === "termos" && (
         <InlineNotice>
           Texto preliminar, sujeito a revisão antes da publicação.

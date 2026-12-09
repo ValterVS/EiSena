@@ -1,0 +1,49 @@
+.game-layout.complementary-single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.tool-fieldset {
+  min-inline-size: 0;
+  margin-inline: 0;
+  padding: 0;
+  border: 0;
+}
+
+.tool-fieldset legend {
+  margin-block-end: var(--space-xs);
+  padding: 0;
+  font-weight: 700;
+}
+
+.result-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 5rem), 1fr));
+  gap: var(--space-sm);
+}
+
+.group-choice {
+  display: flex;
+  align-items: center;
+  min-block-size: var(--touch);
+  gap: var(--space-xs);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.group-choice input {
+  flex: none;
+  inline-size: 1.15em;
+  block-size: 1.15em;
+  margin: 0;
+  accent-color: var(--selected);
+}
+
+.number-list li.matched-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2em;
+  padding-inline: 0.45em;
+  background: var(--selected);
+  color: var(--on-primary);
+}
