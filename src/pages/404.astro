@@ -1,10 +1,11 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { notFoundPage } from "../config/routes";
 ---
 
-<BaseLayout title="Página não encontrada">
+<BaseLayout page={notFoundPage}>
   <section class="reading institutional">
-    <h1>Página não encontrada</h1>
+    <h1>{notFoundPage.title}</h1>
     <p>Confira o endereço ou volte ao início para escolher uma ferramenta.</p>
     <a class="button-link" href="/">
       Voltar ao início

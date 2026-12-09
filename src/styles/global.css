@@ -174,8 +174,12 @@ h2 {
 .institutional > * + * {
   margin-block-start: var(--space-md);
 }
-.institutional > p {
+.institutional > p,
+.institutional section p {
   line-height: 1.6;
+}
+.institutional section p {
+  margin-block-start: var(--space-sm);
 }
 .intro-compact h1 {
   font-size: clamp(1.9rem, 4vw, 2.6rem);
