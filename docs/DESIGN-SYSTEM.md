@@ -104,3 +104,7 @@ Os estados de foco e hover podem ser acionados no [mostruário navegável](../de
 ## Controles com texto ampliado e foco
 
 O aviso de falha do tema ocupa uma linha no próprio cabeçalho e pode quebrar internamente. O seletor do cartão usa nomes curtos de formato e mostra o formato completo e as dimensões em texto associado. Ações que aguardam gravação, PDF ou compartilhamento mantêm o foco visível e indicam indisponibilidade temporária. Os alvos medidos da grade, do tema e das ações principais têm altura mínima de 44 CSS px. [Evidências](evidence/stage-08/README.md)
+
+## Acabamento da interface
+
+Os cards de desktop usam a largura interna para título e descrição. Título, corpo e retorno das páginas institucionais compartilham uma coluna de leitura de 37 rem. Os valores monetários usam numerais tabulares, com rótulos comuns entre montagem, lista, quiz e ferramentas. O token de erro distingue ações destrutivas, com rótulos explícitos e confirmação onde o fluxo já exige. Estados de erro, atenção e sucesso usam a mesma regra visual nos jogos e no quiz. [Comparações](evidence/stage-09/README.md)

@@ -6,7 +6,8 @@
   overflow-wrap: anywhere;
 }
 
-.game-layout .panel {
+.game-layout .panel,
+.quiz-panel {
   padding: clamp(var(--space-sm), 3vw, var(--space-lg));
 }
 
@@ -24,6 +25,9 @@
 
 .selection-heading {
   justify-content: space-between;
+}
+.selection-heading p {
+  margin-block-start: var(--space-xs);
 }
 
 .game-button,
@@ -58,11 +62,31 @@
 .game-secondary:hover:not(:disabled, [aria-disabled="true"]) {
   background: var(--soft-green);
 }
+.game-danger {
+  border-color: var(--error);
+  background: var(--surface);
+  color: var(--error);
+}
+.game-danger:hover:not(:disabled, [aria-disabled="true"]) {
+  background: var(--error-bg);
+}
 .game-button:is(:disabled, [aria-disabled="true"]) {
   cursor: default;
   background: var(--disabled);
   color: var(--on-disabled);
   border-color: var(--border);
+}
+.game-text-action {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--touch);
+  padding-inline: var(--space-xs);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink);
+  font-weight: 680;
+  text-decoration: underline;
 }
 .game-field {
   display: grid;
@@ -156,6 +180,22 @@
   margin: 0;
   font-size: 1.06rem;
 }
+.game-entry-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-xs) var(--space-sm);
+}
+.game-entry-summary p {
+  color: var(--muted);
+}
+.game-entry-summary strong,
+.cost-list strong {
+  margin-inline-start: auto;
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+}
 .cost-list li {
   display: flex;
   flex-wrap: wrap;
@@ -165,21 +205,23 @@
   border-bottom: 1px solid var(--border);
 }
 
-.game-layout .inline-notice {
+.game-layout .inline-notice,
+.quiz .inline-notice,
+.inline-notice:is(.game-error, .game-warning, .game-success) {
   padding: var(--space-sm);
   border-radius: var(--radius-sm);
 }
-.game-layout .game-error {
+.inline-notice.game-error {
   background: var(--error-bg);
   color: var(--error);
   border-inline-start-color: var(--error);
 }
-.game-layout .game-warning {
+.inline-notice.game-warning {
   background: var(--warning-bg);
   color: var(--warning);
   border-inline-start-color: var(--warning);
 }
-.game-layout .game-success {
+.inline-notice.game-success {
   background: var(--soft-green);
   color: var(--success);
   border-inline-start-color: var(--success);
@@ -190,6 +232,9 @@
 .amounts,
 .amounts dd {
   margin: 0;
+}
+.amounts dd {
+  font-variant-numeric: tabular-nums;
 }
 .amounts > div + div {
   margin-block-start: var(--space-sm);

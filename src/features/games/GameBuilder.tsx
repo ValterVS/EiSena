@@ -163,9 +163,14 @@ function SelectionEditor({ existing }: { existing?: Game }) {
     <div className="game-layout builder-layout">
       <section className="panel game-stack" aria-labelledby="selection-title">
         <div className="selection-heading">
-          <h2 id="selection-title">
-            {previous ? "Editar combinação" : "Dezenas"}
-          </h2>
+          <div>
+            <h2 id="selection-title">
+              {previous ? "Editar combinação" : "Dezenas"}
+            </h2>
+            <p className="muted">
+              {numbers.length} de {selection.max} selecionadas
+            </p>
+          </div>
           <button
             className="game-button game-secondary"
             type="button"
@@ -175,9 +180,6 @@ function SelectionEditor({ existing }: { existing?: Game }) {
             Limpar seleção
           </button>
         </div>
-        <p>
-          {numbers.length} de {selection.max} selecionadas
-        </p>
         {atMaximum && (
           <p className="inline-notice game-warning">
             Limite de {selection.max} dezenas atingido. Desmarque uma para

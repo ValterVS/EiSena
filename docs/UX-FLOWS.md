@@ -91,3 +91,7 @@ Na galeria da revisão, abra o mostruário, os formatos de compartilhamento ou o
 ## Foco durante ações e erros
 
 Ao baixar PDF, guardar um registro ou uma organização e copiar o cartão pelo teclado, o foco permanece no acionador durante a espera. Ao recusar um limite inválido, o campo recebe foco e descreve o erro. Ao remover o limite, o foco volta ao campo se estava no botão de remoção. A exclusão individual mostra as dezenas no diálogo de confirmação. Ao cancelar uma exclusão com Escape ou fechar a prévia do cartão, o acionador volta a receber foco. [Cobertura e limitações](reports/stage-08-accessibility-and-responsiveness.md)
+
+## Hierarquia das ações
+
+A lista vazia oferece **Montar combinação** antes da ajuda de exportação. A lista preenchida mostra origem, dezenas, estimativa e ações. Após o quiz, adicionar e criar cartão ficam juntos, com os links de navegação depois. Na conferência, os seis campos mantêm duas linhas de três na ordem de entrada. O aviso de resultado manual e os estados de validação continuam próximos à tarefa. [Evidências](evidence/stage-09/README.md)

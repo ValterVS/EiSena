@@ -73,7 +73,7 @@ export default function RandomGenerator() {
         <div className="game-actions">
           <button
             type="button"
-            className="game-button"
+            className={numbers ? "game-button game-secondary" : "game-button"}
             disabled={pending}
             onClick={generate}
           >
@@ -101,7 +101,7 @@ export default function RandomGenerator() {
           error={saveError}
           message={saved ? "Combinação salva em Meus jogos." : undefined}
         />
-        <a className="game-button game-secondary" href="/meus-jogos/">
+        <a className="game-text-action" href="/meus-jogos/">
           Meus jogos
         </a>
       </section>

@@ -36,7 +36,7 @@ export const tools: readonly Tool[] = [
   {
     slug: "montar-jogos",
     title: "Escolher minhas dezenas",
-    description: `Selecione de ${megaSenaRules.selection.min} a ${megaSenaRules.selection.max} dezenas e veja a estimativa antes de salvar.`,
+    description: `Escolha de ${megaSenaRules.selection.min} a ${megaSenaRules.selection.max} dezenas e veja o custo estimado.`,
     workspace: "builder",
     icon: "grid",
     primary: true,
@@ -97,7 +97,7 @@ export const institutionalPages: readonly Route[] = [
     slug: "termos",
     title: "Termos",
     description:
-      "O conteúdo desta versão é preliminar e tem finalidade recreativa. As ferramentas não registram apostas, recebem pagamentos ou emitem comprovantes.",
+      "As ferramentas têm finalidade recreativa. O EiSena não registra apostas, não recebe pagamentos e não emite comprovantes.",
   },
   {
     slug: "jogo-responsavel",

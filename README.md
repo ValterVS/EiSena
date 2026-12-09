@@ -67,3 +67,7 @@ npm run quiz:review:check
 ## Revisar acessibilidade em dispositivos
 
 A auditoria cobre as 12 rotas, os dois temas e os fluxos de teclado e ampliação exercitados em Chromium. O roteiro físico orienta testes em Windows, Android e iPhone, incluindo leitores de tela, teclado virtual, downloads e compartilhamento em HTTPS privado. [Relatório da auditoria](docs/reports/stage-08-accessibility-and-responsiveness.md) · [Roteiro de dispositivos](docs/DEVICE-TEST-CHECKLIST.md)
+
+## Comparar o acabamento visual
+
+A galeria interna reúne as capturas antes e depois em mobile, tablet, desktop e ultrawide. Ela inclui os PDFs e cartões de referência gerados no navegador. [Galeria da revisão](docs/evidence/stage-09/README.md) · [Relatório](docs/reports/stage-09-visual-polish.md)

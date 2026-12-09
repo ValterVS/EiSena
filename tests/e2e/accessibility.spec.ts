@@ -561,3 +561,55 @@ test("campos focados continuam acessíveis na simulação de teclado virtual", a
       await screenshot(page, "resultado-janela-reduzida");
   }
 });
+
+test("lista mostra as origens e prioriza a montagem quando fica vazia", async ({
+  page,
+}) => {
+  await seed(page, "green");
+  await page.setViewportSize({ width: 390, height: 844 });
+  await open(page, "/meus-jogos/");
+
+  const rows = page.locator(".game-list > li");
+  await expect(rows.nth(0)).toContainText("6 dezenas · Manual");
+  await expect(rows.nth(1)).toContainText("20 dezenas · Manual");
+  await expect(rows.nth(2)).toContainText("6 dezenas · Quiz");
+  await expect(rows.nth(3)).toContainText("6 dezenas · Aleatória");
+  await page.getByRole("button", { name: "Excluir todas" }).press("Enter");
+  await page
+    .getByRole("dialog", { name: "Excluir todas as combinações?" })
+    .getByRole("button", { name: "Confirmar exclusão" })
+    .press("Enter");
+  const empty = page.getByText("Sua lista está vazia.");
+  const create = page.getByRole("link", { name: "Montar combinação" });
+  const exportHeading = page.getByRole("heading", { name: "Exportar em PDF" });
+  await expect(empty).toBeVisible();
+  expect((await create.boundingBox())!.y).toBeLessThan(
+    (await exportHeading.boundingBox())!.y,
+  );
+});
+
+test("confere seis dezenas em duas linhas de três com alvos de toque", async ({
+  page,
+}) => {
+  await seed(page, "green");
+  await open(page, "/resultados/");
+  const fields = page.getByRole("textbox", { name: /^Dezena [1-6]$/ });
+  for (const width of [320, 430, 1024]) {
+    await page.setViewportSize({ width, height: 844 });
+    const rows = await fields.evaluateAll((inputs) =>
+      inputs.map((input) => {
+        const box = input.getBoundingClientRect();
+        return { top: box.top, width: box.width, height: box.height };
+      }),
+    );
+    expect(rows).toHaveLength(6);
+    expect(rows.slice(0, 3).every(({ top }) => top === rows[0]?.top)).toBe(
+      true,
+    );
+    expect(rows.slice(3).every(({ top }) => top === rows[3]?.top)).toBe(true);
+    expect(rows[3]!.top).toBeGreaterThan(rows[0]!.top);
+    expect(rows.every(({ width, height }) => width >= 44 && height >= 44)).toBe(
+      true,
+    );
+  }
+});

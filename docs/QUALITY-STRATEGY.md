@@ -63,3 +63,7 @@ A fundação já inclui checagens de tipo, lint, build e navegador. Ampliar os t
 ## Regressões de acessibilidade e responsividade
 
 A suíte `tests/e2e/accessibility.spec.ts` usa os dois temas e 16 larguras de 320 a 3440 CSS px nas 12 rotas. Ela verifica semântica, reflow, escala de texto, espaçamento, estados do axe, navegação por teclado e retorno de foco. Pode salvar capturas e resultados do axe no diretório indicado por `EISENA_A11Y_EVIDENCE_DIR`. A avaliação de WCAG 2.2 AA reúne a automação, inspeções e verificações ainda pendentes. [Relatório](reports/stage-08-accessibility-and-responsiveness.md) · [Matriz WCAG](reports/stage-08-wcag-matrix.md) · [Roteiro de dispositivos](DEVICE-TEST-CHECKLIST.md)
+
+## Comparações de acabamento
+
+Capture as telas antes e depois com a mesma janela, tema e dados sintéticos. Verifique a ordem das ações, legibilidade de valores e estados dinâmicos, além da largura do documento. Nas exportações locais, renderize o PDF e confira as quatro imagens. Use comparação byte a byte quando o relógio e os dados forem fixos. A galeria interna permanece fora do build. [Galeria](evidence/stage-09/README.md) · [Resultados](reports/stage-09-visual-polish.md)

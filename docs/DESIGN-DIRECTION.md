@@ -2,9 +2,9 @@
 
 ## Minimalismo funcional contemporâneo
 
-A direção principal do EiSena é uma ferramenta gratuita, popular e direta. O proprietário não aprovou a recomendação editorial da Etapa 01. A revisão da Etapa 01.1 prioriza fundo claro, verde vibrante nos pontos de interação, tipografia sem serifa e acesso imediato às ferramentas. A escolha visual definitiva segue pendente.
+A direção principal do EiSena é uma ferramenta gratuita, popular e direta. O proprietário não aprovou a recomendação editorial da Etapa 01. A revisão da Etapa 01.1 prioriza fundo claro, verde vibrante nos pontos de interação, tipografia sem serifa e acesso imediato às ferramentas. A direção e os dois temas foram aprovados para a aplicação. O acabamento da Etapa 09 segue para revisão do proprietário.
 
-O trevo original usa quatro folhas assimétricas com recorte central e haste curta. O desenho vetorial de uma cor funciona como favicon, ao lado do nome, em cartões e em monocromia na prévia A4. A cor verde aparece em ícones, botões e estados selecionados. Bordas e fundos neutros ajudam a agrupar conteúdo. A assinatura é proposta para aprovação e permanece independente da Caixa.
+O trevo original usa quatro folhas assimétricas com recorte central e haste curta. O desenho vetorial de uma cor funciona como favicon, ao lado do nome, em cartões e em monocromia na prévia A4. A cor verde aparece em ícones, botões e estados selecionados. Bordas e fundos neutros ajudam a agrupar conteúdo. A assinatura mantém a identidade independente da Caixa.
 
 A abertura tem título, uma linha de orientação e três acessos principais. Calculadora, bolão e conferência aparecem em uma lista compacta. Meus jogos fica no cabeçalho com o contador da sessão. O quiz começa na primeira pergunta. Esta disposição substitui a introdução editorial, a paisagem abstrata e a paleta de tons escuros e dourados da recomendação anterior. A arquitetura e os requisitos funcionais permanecem aprovados nos termos das decisões do projeto.
 
@@ -13,6 +13,10 @@ A abertura tem título, uma linha de orientação e três acessos principais. Ca
 ### Personalização visual
 
 A Etapa 01.2 mantém o claro como padrão e oferece o verde vibrante como aparência alternativa. Trevo, DM Sans, hierarquia, navegação e fluxos são compartilhados. O novo controle no cabeçalho altera somente a aparência. [Comparação](evidence/stage-01-2/README.md)
+
+## Refinamento de interface
+
+Na Etapa 09, as ferramentas permanecem organizadas em três cards principais e uma lista complementar. O refinamento concentra-se na leitura e na ordem das ações. A comparação usa os mesmos dados sintéticos, dimensões e temas em cada par de imagens. [Galeria de acabamento](evidence/stage-09/README.md)
 
 ## Histórico da Etapa 01
 
