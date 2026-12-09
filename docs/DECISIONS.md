@@ -38,3 +38,7 @@ Confirmada indica requisito expresso pelo proprietário no escopo de uma etapa o
 ## Ações temporariamente indisponíveis
 
 Em ações assíncronas que precisam reter foco, usar `aria-disabled` junto de uma guarda síncrona no handler. O estado semântico, o estilo de indisponibilidade e a proteção contra novas ativações acompanham a mesma operação. Redirecionar o foco apenas quando o acionador focado for removido ou o fluxo mudar de etapa. [Registro de defeitos](reports/stage-08-defects.md)
+
+## Refinamento visual
+
+Consolidar aparência e hierarquia na interface existente. Avisos de estado e ações textuais usam estilos compartilhados. Estimativas preservam os contratos em centavos e exibem numerais tabulares. A revisão de exportações usa arquivos reais e compara o resultado com a mesma entrada. [Relatório de acabamento](reports/stage-09-visual-polish.md)

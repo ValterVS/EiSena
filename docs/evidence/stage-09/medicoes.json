@@ -1,0 +1,724 @@
+{
+  "antes": {
+    "build": {
+      "files": 41,
+      "html": 12,
+      "bytes": 930654
+    },
+    "rotas": {
+      "home-mobile": {
+        "route": "/",
+        "width": 320,
+        "height": 568,
+        "theme": "light",
+        "initialGzip": 73421
+      },
+      "home-ultrawide": {
+        "route": "/",
+        "width": 3440,
+        "height": 1440,
+        "theme": "green",
+        "initialGzip": 73421
+      },
+      "montagem-maxima": {
+        "route": "/montar-jogos/",
+        "width": 360,
+        "height": 640,
+        "theme": "green",
+        "initialGzip": 76582
+      },
+      "jogos-lista": {
+        "route": "/meus-jogos/",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "initialGzip": 79342
+      },
+      "jogos-vazio": {
+        "route": "/meus-jogos/",
+        "width": 320,
+        "height": 568,
+        "theme": "green",
+        "initialGzip": 79342
+      },
+      "quiz-resposta": {
+        "route": "/quiz/",
+        "width": 390,
+        "height": 844,
+        "theme": "green",
+        "initialGzip": 92897
+      },
+      "quiz-resultado": {
+        "route": "/quiz/",
+        "width": 430,
+        "height": 932,
+        "theme": "light",
+        "initialGzip": 92897
+      },
+      "quiz-cartao": {
+        "route": "/quiz/",
+        "width": 430,
+        "height": 932,
+        "theme": "light",
+        "initialGzip": 92897
+      },
+      "calculadora": {
+        "route": "/calculadora/",
+        "width": 414,
+        "height": 896,
+        "theme": "light",
+        "initialGzip": 75903
+      },
+      "gerador": {
+        "route": "/gerador/",
+        "width": 360,
+        "height": 640,
+        "theme": "green",
+        "initialGzip": 75449
+      },
+      "organizador": {
+        "route": "/bolao/",
+        "width": 1024,
+        "height": 768,
+        "theme": "green",
+        "initialGzip": 77930
+      },
+      "conferencia": {
+        "route": "/resultados/",
+        "width": 430,
+        "height": 932,
+        "theme": "green",
+        "initialGzip": 75977
+      },
+      "sobre": {
+        "route": "/sobre/",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "initialGzip": 73421
+      },
+      "privacidade": {
+        "route": "/privacidade/",
+        "width": 768,
+        "height": 1024,
+        "theme": "green",
+        "initialGzip": 73421
+      },
+      "termos": {
+        "route": "/termos/",
+        "width": 320,
+        "height": 568,
+        "theme": "green",
+        "initialGzip": 73421
+      },
+      "jogo-responsavel": {
+        "route": "/jogo-responsavel/",
+        "width": 1280,
+        "height": 720,
+        "theme": "light",
+        "initialGzip": 73421
+      }
+    },
+    "cardsHome": {
+      "home-mobile": [
+        {
+          "x": 16,
+          "y": 200.9375,
+          "w": 288,
+          "h": 103.46875,
+          "font": "16px",
+          "align": "start"
+        },
+        {
+          "x": 16,
+          "y": 316.40625,
+          "w": 288,
+          "h": 122.65625,
+          "font": "16px",
+          "align": "start"
+        },
+        {
+          "x": 16,
+          "y": 451.0625,
+          "w": 288,
+          "h": 84.890625,
+          "font": "16px",
+          "align": "start"
+        }
+      ],
+      "home-ultrawide": [
+        {
+          "x": 1200,
+          "y": 264.265625,
+          "w": 336,
+          "h": 157.5625,
+          "font": "16px",
+          "align": "start"
+        },
+        {
+          "x": 1552,
+          "y": 264.265625,
+          "w": 336,
+          "h": 157.5625,
+          "font": "16px",
+          "align": "start"
+        },
+        {
+          "x": 1904,
+          "y": 264.265625,
+          "w": 336,
+          "h": 157.5625,
+          "font": "16px",
+          "align": "start"
+        }
+      ]
+    }
+  },
+  "depois": {
+    "build": {
+      "files": 41,
+      "html": 12,
+      "bytes": 931697
+    },
+    "rotas": {
+      "home-mobile": {
+        "route": "/",
+        "width": 320,
+        "height": 568,
+        "theme": "light",
+        "initialGzip": 73421
+      },
+      "home-ultrawide": {
+        "route": "/",
+        "width": 3440,
+        "height": 1440,
+        "theme": "green",
+        "initialGzip": 73421
+      },
+      "montagem-maxima": {
+        "route": "/montar-jogos/",
+        "width": 360,
+        "height": 640,
+        "theme": "green",
+        "initialGzip": 76583
+      },
+      "jogos-lista": {
+        "route": "/meus-jogos/",
+        "width": 390,
+        "height": 844,
+        "theme": "light",
+        "initialGzip": 79391
+      },
+      "jogos-vazio": {
+        "route": "/meus-jogos/",
+        "width": 320,
+        "height": 568,
+        "theme": "green",
+        "initialGzip": 79391
+      },
+      "quiz-resposta": {
+        "route": "/quiz/",
+        "width": 390,
+        "height": 844,
+        "theme": "green",
+        "initialGzip": 92916
+      },
+      "quiz-resultado": {
+        "route": "/quiz/",
+        "width": 430,
+        "height": 932,
+        "theme": "light",
+        "initialGzip": 92916
+      },
+      "quiz-cartao": {
+        "route": "/quiz/",
+        "width": 430,
+        "height": 932,
+        "theme": "light",
+        "initialGzip": 92916
+      },
+      "calculadora": {
+        "route": "/calculadora/",
+        "width": 414,
+        "height": 896,
+        "theme": "light",
+        "initialGzip": 75903
+      },
+      "gerador": {
+        "route": "/gerador/",
+        "width": 360,
+        "height": 640,
+        "theme": "green",
+        "initialGzip": 75462
+      },
+      "organizador": {
+        "route": "/bolao/",
+        "width": 1024,
+        "height": 768,
+        "theme": "green",
+        "initialGzip": 77937
+      },
+      "conferencia": {
+        "route": "/resultados/",
+        "width": 430,
+        "height": 932,
+        "theme": "green",
+        "initialGzip": 75977
+      },
+      "sobre": {
+        "route": "/sobre/",
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "initialGzip": 73421
+      },
+      "privacidade": {
+        "route": "/privacidade/",
+        "width": 768,
+        "height": 1024,
+        "theme": "green",
+        "initialGzip": 73421
+      },
+      "termos": {
+        "route": "/termos/",
+        "width": 320,
+        "height": 568,
+        "theme": "green",
+        "initialGzip": 73421
+      },
+      "jogo-responsavel": {
+        "route": "/jogo-responsavel/",
+        "width": 1280,
+        "height": 720,
+        "theme": "light",
+        "initialGzip": 73421
+      }
+    },
+    "cardsHome": {
+      "home-mobile": [
+        {
+          "x": 16,
+          "y": 200.9375,
+          "w": 288,
+          "h": 103.46875,
+          "font": "16px",
+          "align": "start"
+        },
+        {
+          "x": 16,
+          "y": 316.40625,
+          "w": 288,
+          "h": 104.078125,
+          "font": "16px",
+          "align": "start"
+        },
+        {
+          "x": 16,
+          "y": 432.484375,
+          "w": 288,
+          "h": 84.890625,
+          "font": "16px",
+          "align": "start"
+        }
+      ],
+      "home-ultrawide": [
+        {
+          "x": 1200,
+          "y": 264.265625,
+          "w": 336,
+          "h": 148.78125,
+          "font": "16px",
+          "align": "start"
+        },
+        {
+          "x": 1552,
+          "y": 264.265625,
+          "w": 336,
+          "h": 148.78125,
+          "font": "16px",
+          "align": "start"
+        },
+        {
+          "x": 1904,
+          "y": 264.265625,
+          "w": 336,
+          "h": 148.78125,
+          "font": "16px",
+          "align": "start"
+        }
+      ]
+    }
+  },
+  "janelasHome": [
+    {
+      "theme": "light",
+      "height": 568,
+      "width": 320,
+      "overflow": 0,
+      "main": 288,
+      "centerDelta": 0,
+      "actionBottom": 517.375,
+      "body": "rgb(246, 248, 246)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "light",
+      "height": 640,
+      "width": 360,
+      "overflow": 0,
+      "main": 327.59375,
+      "centerDelta": 0,
+      "actionBottom": 479.609375,
+      "body": "rgb(246, 248, 246)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "light",
+      "height": 844,
+      "width": 390,
+      "overflow": 0,
+      "main": 354.890625,
+      "centerDelta": 0.0078125,
+      "actionBottom": 479.609375,
+      "body": "rgb(246, 248, 246)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "light",
+      "height": 896,
+      "width": 414,
+      "overflow": 0,
+      "main": 376.734375,
+      "centerDelta": 0.0078125,
+      "actionBottom": 478.71875,
+      "body": "rgb(246, 248, 246)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "light",
+      "height": 932,
+      "width": 430,
+      "overflow": 0,
+      "main": 391.296875,
+      "centerDelta": 0.0078125,
+      "actionBottom": 479.21875,
+      "body": "rgb(246, 248, 246)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "light",
+      "height": 1024,
+      "width": 768,
+      "overflow": 0,
+      "main": 698.875,
+      "centerDelta": 0,
+      "actionBottom": 375.59375,
+      "body": "rgb(246, 248, 246)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "light",
+      "height": 768,
+      "width": 1024,
+      "overflow": 0,
+      "main": 931.828125,
+      "centerDelta": 0.0078125,
+      "actionBottom": 390.265625,
+      "body": "rgb(246, 248, 246)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "light",
+      "height": 720,
+      "width": 1280,
+      "overflow": 0,
+      "main": 1040,
+      "centerDelta": 0,
+      "actionBottom": 413.046875,
+      "body": "rgb(246, 248, 246)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "light",
+      "height": 900,
+      "width": 1440,
+      "overflow": 0,
+      "main": 1040,
+      "centerDelta": 0,
+      "actionBottom": 413.046875,
+      "body": "rgb(246, 248, 246)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "light",
+      "height": 1080,
+      "width": 1920,
+      "overflow": 0,
+      "main": 1040,
+      "centerDelta": 0,
+      "actionBottom": 413.046875,
+      "body": "rgb(246, 248, 246)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "light",
+      "height": 1080,
+      "width": 2560,
+      "overflow": 0,
+      "main": 1040,
+      "centerDelta": 0,
+      "actionBottom": 413.046875,
+      "body": "rgb(246, 248, 246)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "light",
+      "height": 1440,
+      "width": 3440,
+      "overflow": 0,
+      "main": 1040,
+      "centerDelta": 0,
+      "actionBottom": 413.046875,
+      "body": "rgb(246, 248, 246)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "green",
+      "height": 568,
+      "width": 320,
+      "overflow": 0,
+      "main": 288,
+      "centerDelta": 0,
+      "actionBottom": 517.375,
+      "body": "rgb(34, 197, 94)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "green",
+      "height": 640,
+      "width": 360,
+      "overflow": 0,
+      "main": 327.59375,
+      "centerDelta": 0,
+      "actionBottom": 479.609375,
+      "body": "rgb(34, 197, 94)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "green",
+      "height": 844,
+      "width": 390,
+      "overflow": 0,
+      "main": 354.890625,
+      "centerDelta": 0.0078125,
+      "actionBottom": 479.609375,
+      "body": "rgb(34, 197, 94)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "green",
+      "height": 896,
+      "width": 414,
+      "overflow": 0,
+      "main": 376.734375,
+      "centerDelta": 0.0078125,
+      "actionBottom": 478.71875,
+      "body": "rgb(34, 197, 94)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "green",
+      "height": 932,
+      "width": 430,
+      "overflow": 0,
+      "main": 391.296875,
+      "centerDelta": 0.0078125,
+      "actionBottom": 479.21875,
+      "body": "rgb(34, 197, 94)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "green",
+      "height": 1024,
+      "width": 768,
+      "overflow": 0,
+      "main": 698.875,
+      "centerDelta": 0,
+      "actionBottom": 375.59375,
+      "body": "rgb(34, 197, 94)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "green",
+      "height": 768,
+      "width": 1024,
+      "overflow": 0,
+      "main": 931.828125,
+      "centerDelta": 0.0078125,
+      "actionBottom": 390.265625,
+      "body": "rgb(34, 197, 94)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "green",
+      "height": 720,
+      "width": 1280,
+      "overflow": 0,
+      "main": 1040,
+      "centerDelta": 0,
+      "actionBottom": 413.046875,
+      "body": "rgb(34, 197, 94)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "green",
+      "height": 900,
+      "width": 1440,
+      "overflow": 0,
+      "main": 1040,
+      "centerDelta": 0,
+      "actionBottom": 413.046875,
+      "body": "rgb(34, 197, 94)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "green",
+      "height": 1080,
+      "width": 1920,
+      "overflow": 0,
+      "main": 1040,
+      "centerDelta": 0,
+      "actionBottom": 413.046875,
+      "body": "rgb(34, 197, 94)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "green",
+      "height": 1080,
+      "width": 2560,
+      "overflow": 0,
+      "main": 1040,
+      "centerDelta": 0,
+      "actionBottom": 413.046875,
+      "body": "rgb(34, 197, 94)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "theme": "green",
+      "height": 1440,
+      "width": 3440,
+      "overflow": 0,
+      "main": 1040,
+      "centerDelta": 0,
+      "actionBottom": 413.046875,
+      "body": "rgb(34, 197, 94)",
+      "header": "rgba(0, 0, 0, 0)",
+      "footer": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "grade430": [
+    {
+      "side": "antes",
+      "positions": [
+        {
+          "x": 33.234375,
+          "y": 375.984375
+        },
+        {
+          "x": 127.109375,
+          "y": 375.984375
+        },
+        {
+          "x": 220.984375,
+          "y": 375.984375
+        },
+        {
+          "x": 314.859375,
+          "y": 375.984375
+        },
+        {
+          "x": 33.234375,
+          "y": 462.375
+        },
+        {
+          "x": 127.109375,
+          "y": 462.375
+        }
+      ]
+    },
+    {
+      "side": "depois",
+      "positions": [
+        {
+          "x": 33.234375,
+          "y": 375.984375
+        },
+        {
+          "x": 158.40625,
+          "y": 375.984375
+        },
+        {
+          "x": 283.578125,
+          "y": 375.984375
+        },
+        {
+          "x": 33.234375,
+          "y": 462.375
+        },
+        {
+          "x": 158.40625,
+          "y": 462.375
+        },
+        {
+          "x": 283.578125,
+          "y": 462.375
+        }
+      ]
+    }
+  ],
+  "arquivos": {
+    "arquivo-4-registros.pdf": {
+      "bytes": 6077,
+      "sha256": "a9b033998d44037d81cdd714c7e5ae1ab6691e46d8cf9ff72ab58aa1e5cf60cd"
+    },
+    "arquivo-cartao-claro-quadrado.png": {
+      "bytes": 147250,
+      "sha256": "38d7e1843d2630d655ffbe49fcdbb377a4be8ecc2df9f48d45615652e40be5ff"
+    },
+    "arquivo-cartao-claro-vertical.png": {
+      "bytes": 187132,
+      "sha256": "edf4b286af5da7544665998fb8750389a09da52729506ba6d86c1a344dd4163b"
+    },
+    "arquivo-cartao-verde-quadrado.png": {
+      "bytes": 145873,
+      "sha256": "c7dde266175a112c9c67721b14722a936cd157622a013456645b46987be8041c"
+    },
+    "arquivo-cartao-verde-vertical.png": {
+      "bytes": 185546,
+      "sha256": "024e31968bb0408f1d4b15cc9671dbe5e952ad29e7e63930f18a3657e79e4116"
+    }
+  }
+}

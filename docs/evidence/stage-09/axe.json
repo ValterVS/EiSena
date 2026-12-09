@@ -1,0 +1,163 @@
+{
+  "home-mobile": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "home-ultrawide": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "montagem-maxima": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "jogos-lista": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "jogos-vazio": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "quiz-resposta": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "quiz-resultado": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "quiz-cartao": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "calculadora": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "gerador": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "organizador": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "conferencia": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "targets": [
+          [
+            ".matched-number:nth-child(2) > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".matched-number:nth-child(3) > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".game-entry.game-stack:nth-child(2) > ul[aria-label=\"Dezenas da combinação\"] > .matched-number > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".matched-number:nth-child(1) > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".matched-number:nth-child(5) > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".matched-number:nth-child(7) > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".matched-number:nth-child(12) > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".matched-number:nth-child(13) > span[aria-hidden=\"true\"]"
+          ],
+          [
+            ".matched-number:nth-child(20) > span[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ]
+  },
+  "sobre": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "privacidade": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "termos": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  },
+  "jogo-responsavel": {
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": []
+  }
+}
