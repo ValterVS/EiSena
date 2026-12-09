@@ -1,3 +1,4 @@
+import { addAuditStyles } from "./audit-styles";
 import { mkdir } from "node:fs/promises";
 import { join } from "node:path";
 import AxeBuilder from "@axe-core/playwright";
@@ -231,7 +232,7 @@ for (const theme of ["light", "green"] as const) {
       expect(audit.violations, `${theme} ${route}`).toEqual([]);
       await page.setViewportSize({ width: 320, height: 850 });
       await page.emulateMedia({ reducedMotion: "reduce" });
-      await page.addStyleTag({ content: "html { font-size: 200%; }" });
+      await addAuditStyles(page, "html { font-size: 200%; }");
       expect(
         await page.evaluate(() => document.documentElement.scrollWidth),
         `ampliação ${theme} ${route}`,

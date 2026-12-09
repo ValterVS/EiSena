@@ -25,6 +25,10 @@ Para um aparelho na mesma rede local de confiança, execute `npm run preview -- 
 
 Para testar APIs seguras, use um endereço HTTPS privado com certificado reconhecido pelo dispositivo ou uma prévia HTTPS privada e autenticada já autorizada. No Android conectado por USB, com depuração autorizada e ADB instalado, outra opção é `adb reverse tcp:4321 tcp:4321` e depois abrir `http://localhost:4321/` no aparelho. Confirme o contexto efetivo no console, quando disponível, com `window.isSecureContext`. Mantenha as proteções do navegador ativas.
 
+## Antes de usar uma prévia da hospedagem
+
+Confirme com o proprietário a versão, o acesso restrito, o HTTPS e os gatilhos de publicação. A integração do GitHub pode gerar previews automaticamente. A auditoria Cloud não confirmou os cabeçalhos ou a proteção de acesso na Vercel. Em um preview privado confirmado, verifique a rota inexistente com status 404, a troca de tema, a geração dos arquivos e o compartilhamento com dados sintéticos. [Matriz de prontidão](reports/stage-10-readiness.md)
+
 ## Windows e macOS
 
 - [ ] Chrome ou Edge no Windows. Abra as ferramentas pela home e confirme o tema nas outras rotas e após recarregar.

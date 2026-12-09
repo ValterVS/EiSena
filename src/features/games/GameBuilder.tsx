@@ -107,8 +107,7 @@ function SelectionEditor({ existing }: { existing?: Game }) {
     setMessage("");
     setNumbers(next);
     if (next.length === 0 && !previous) {
-      draft.clear();
-      setDraftFailed(false);
+      setDraftFailed(!draft.clear());
     } else {
       setDraftFailed(
         !draft.write({ numbers: next, previous: previous ?? null }),
@@ -143,8 +142,7 @@ function SelectionEditor({ existing }: { existing?: Game }) {
         setError(result.reason);
         return;
       }
-      draft.clear();
-      setDraftFailed(false);
+      setDraftFailed(!draft.clear());
       if (previous) {
         window.location.assign("/meus-jogos/?alteracao=edicao");
       } else {

@@ -42,3 +42,12 @@ Em ações assíncronas que precisam reter foco, usar `aria-disabled` junto de u
 ## Refinamento visual
 
 Consolidar aparência e hierarquia na interface existente. Avisos de estado e ações textuais usam estilos compartilhados. Estimativas preservam os contratos em centavos e exibem numerais tabulares. A revisão de exportações usa arquivos reais e compara o resultado com a mesma entrada. [Relatório de acabamento](reports/stage-09-visual-polish.md)
+
+## Integridade e fronteira operacional
+
+Manter envelopes existentes sem migração nesta auditoria. Preservar dados inválidos ou desconhecidos e avisar quando o navegador detectar conflito. Web Locks coordena abas cooperantes e as comparações em LocalStorage reduzem conflitos observáveis. A aprovação de um PR permanece independente de autorização de publicar. Confirmar a branch de produção e gatilhos do provedor antes de integrar o próximo PR. [Prontidão](reports/stage-10-readiness.md) · [Rollback](ROLLBACK.md)
+
+
+## Indexação, textos institucionais e prontidão comercial
+
+Usar manifesto explícito no Astro, com política fechada por padrão e origem canônica aprovada. Permitir rastreamento do HTML para que os robôs possam ler `noindex`. Tratar proteção de preview no provedor. A imagem institucional é local. Adiar dados estruturados até haver finalidade definida e origem pública aprovada. Manter Privacidade e Termos como minutas. A preparação comercial fica restrita à avaliação documental enquanto elegibilidade, privacidade e autorização estiverem pendentes. [SEO](SEO.md) · [Avaliação comercial](COMMERCIAL-READINESS.md) · [Checklist](LAUNCH-CHECKLIST.md)

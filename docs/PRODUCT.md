@@ -51,4 +51,6 @@ No resultado do quiz, **Criar cartão** abre uma prévia local das mesmas seis d
 
 ## Conteúdo público e decisões abertas
 
-A navegação deve oferecer ferramentas, Sobre o EiSena, Política de Privacidade, Termos de Uso, Contato e Transparência e Jogo Responsável. Textos institucionais e jurídicos terão revisão antes da publicação. Domínio, hospedagem, comerciais, direção visual definitiva e calendário de lançamento estão sujeitos às aprovações descritas em [Decisões](DECISIONS.md).
+O rodapé oferece Sobre, Privacidade, Termos e Transparência e jogo responsável. Sobre e Jogo responsável descrevem o produto e suas limitações. Privacidade e Termos são minutas que dependem de aprovação institucional e jurídica. O contato público e a identificação do responsável dependem de decisão do proprietário. Preços vigentes e resultados devem ser consultados na Caixa. A conferência do EiSena compara somente entradas manuais.
+
+A preparação comercial é documental. Lançamento e monetização têm aprovações distintas. [Avaliação comercial](COMMERCIAL-READINESS.md) · [Checklist](LAUNCH-CHECKLIST.md)

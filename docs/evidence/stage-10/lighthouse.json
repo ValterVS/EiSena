@@ -1,0 +1,1172 @@
+{
+  "base": {
+    "mobile": {
+      "home": {
+        "samples": [
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 98,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 2404.217,
+              "cumulative-layout-shift": 0.001,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 754.217
+            },
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "screen": {
+              "mobile": true,
+              "width": 412,
+              "height": 823,
+              "deviceScaleFactor": 1.75,
+              "disabled": false
+            },
+            "metaSEO": 0
+          },
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 97,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 2554.887,
+              "cumulative-layout-shift": 0.001,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 754.887
+            },
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "screen": {
+              "mobile": true,
+              "width": 412,
+              "height": 823,
+              "deviceScaleFactor": 1.75,
+              "disabled": false
+            },
+            "metaSEO": 0
+          }
+        ],
+        "median": {
+          "largest-contentful-paint": 2479.55,
+          "cumulative-layout-shift": 0.0,
+          "total-blocking-time": 0.0,
+          "first-contentful-paint": 754.55
+        },
+        "scores": {
+          "performance": [
+            98,
+            97
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "best-practices": [
+            100,
+            100
+          ],
+          "seo": [
+            63,
+            63
+          ],
+          "agentic-browsing": [
+            100,
+            100
+          ]
+        }
+      },
+      "quiz": {
+        "samples": [
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 92,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 3382.784,
+              "cumulative-layout-shift": 0.033,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 905.189
+            },
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "screen": {
+              "mobile": true,
+              "width": 412,
+              "height": 823,
+              "deviceScaleFactor": 1.75,
+              "disabled": false
+            },
+            "metaSEO": 0
+          },
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 92,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 3380.468,
+              "cumulative-layout-shift": 0.04,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 903.646
+            },
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "screen": {
+              "mobile": true,
+              "width": 412,
+              "height": 823,
+              "deviceScaleFactor": 1.75,
+              "disabled": false
+            },
+            "metaSEO": 0
+          }
+        ],
+        "median": {
+          "largest-contentful-paint": 3381.63,
+          "cumulative-layout-shift": 0.04,
+          "total-blocking-time": 0.0,
+          "first-contentful-paint": 904.42
+        },
+        "scores": {
+          "performance": [
+            92,
+            92
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "best-practices": [
+            100,
+            100
+          ],
+          "seo": [
+            63,
+            63
+          ],
+          "agentic-browsing": [
+            100,
+            100
+          ]
+        }
+      }
+    },
+    "desktop": {
+      "home": {
+        "samples": [
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 564.739,
+              "cumulative-layout-shift": 0.015,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 203.16
+            },
+            "throttling": {
+              "rttMs": 40,
+              "throughputKbps": 10240,
+              "requestLatencyMs": 0,
+              "downloadThroughputKbps": 0,
+              "uploadThroughputKbps": 0,
+              "cpuSlowdownMultiplier": 1
+            },
+            "screen": {
+              "mobile": false,
+              "width": 1350,
+              "height": 940,
+              "deviceScaleFactor": 1,
+              "disabled": false
+            },
+            "metaSEO": 0
+          },
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 567.166,
+              "cumulative-layout-shift": 0.0,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 204.778
+            },
+            "throttling": {
+              "rttMs": 40,
+              "throughputKbps": 10240,
+              "requestLatencyMs": 0,
+              "downloadThroughputKbps": 0,
+              "uploadThroughputKbps": 0,
+              "cpuSlowdownMultiplier": 1
+            },
+            "screen": {
+              "mobile": false,
+              "width": 1350,
+              "height": 940,
+              "deviceScaleFactor": 1,
+              "disabled": false
+            },
+            "metaSEO": 0
+          }
+        ],
+        "median": {
+          "largest-contentful-paint": 565.95,
+          "cumulative-layout-shift": 0.01,
+          "total-blocking-time": 0.0,
+          "first-contentful-paint": 203.97
+        },
+        "scores": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "best-practices": [
+            100,
+            100
+          ],
+          "seo": [
+            63,
+            63
+          ],
+          "agentic-browsing": [
+            100,
+            100
+          ]
+        }
+      },
+      "quiz": {
+        "samples": [
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 729.472,
+              "cumulative-layout-shift": 0.032,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 246.315
+            },
+            "throttling": {
+              "rttMs": 40,
+              "throughputKbps": 10240,
+              "requestLatencyMs": 0,
+              "downloadThroughputKbps": 0,
+              "uploadThroughputKbps": 0,
+              "cpuSlowdownMultiplier": 1
+            },
+            "screen": {
+              "mobile": false,
+              "width": 1350,
+              "height": 940,
+              "deviceScaleFactor": 1,
+              "disabled": false
+            },
+            "metaSEO": 0
+          },
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 724.608,
+              "cumulative-layout-shift": 0.032,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 243.072
+            },
+            "throttling": {
+              "rttMs": 40,
+              "throughputKbps": 10240,
+              "requestLatencyMs": 0,
+              "downloadThroughputKbps": 0,
+              "uploadThroughputKbps": 0,
+              "cpuSlowdownMultiplier": 1
+            },
+            "screen": {
+              "mobile": false,
+              "width": 1350,
+              "height": 940,
+              "deviceScaleFactor": 1,
+              "disabled": false
+            },
+            "metaSEO": 0
+          }
+        ],
+        "median": {
+          "largest-contentful-paint": 727.04,
+          "cumulative-layout-shift": 0.03,
+          "total-blocking-time": 0.0,
+          "first-contentful-paint": 244.69
+        },
+        "scores": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "best-practices": [
+            100,
+            100
+          ],
+          "seo": [
+            63,
+            63
+          ],
+          "agentic-browsing": [
+            100,
+            100
+          ]
+        }
+      }
+    }
+  },
+  "final-astro-preview": {
+    "mobile": {
+      "home": {
+        "samples": [
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 760.455,
+              "cumulative-layout-shift": 0.001,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 760.455
+            },
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "screen": {
+              "mobile": true,
+              "width": 412,
+              "height": 823,
+              "deviceScaleFactor": 1.75,
+              "disabled": false
+            },
+            "metaSEO": 0
+          },
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 754.26,
+              "cumulative-layout-shift": 0.001,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 754.26
+            },
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "screen": {
+              "mobile": true,
+              "width": 412,
+              "height": 823,
+              "deviceScaleFactor": 1.75,
+              "disabled": false
+            },
+            "metaSEO": 0
+          }
+        ],
+        "median": {
+          "largest-contentful-paint": 757.36,
+          "cumulative-layout-shift": 0.0,
+          "total-blocking-time": 0.0,
+          "first-contentful-paint": 757.36
+        },
+        "scores": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "best-practices": [
+            100,
+            100
+          ],
+          "seo": [
+            63,
+            63
+          ],
+          "agentic-browsing": [
+            100,
+            100
+          ]
+        }
+      },
+      "quiz": {
+        "samples": [
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 99,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 2105.053,
+              "cumulative-layout-shift": 0.03,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 903.369
+            },
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "screen": {
+              "mobile": true,
+              "width": 412,
+              "height": 823,
+              "deviceScaleFactor": 1.75,
+              "disabled": false
+            },
+            "metaSEO": 0
+          },
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 98,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 2262.944,
+              "cumulative-layout-shift": 0.044,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 906.472
+            },
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "screen": {
+              "mobile": true,
+              "width": 412,
+              "height": 823,
+              "deviceScaleFactor": 1.75,
+              "disabled": false
+            },
+            "metaSEO": 0
+          }
+        ],
+        "median": {
+          "largest-contentful-paint": 2184.0,
+          "cumulative-layout-shift": 0.04,
+          "total-blocking-time": 0.0,
+          "first-contentful-paint": 904.92
+        },
+        "scores": {
+          "performance": [
+            99,
+            98
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "best-practices": [
+            100,
+            100
+          ],
+          "seo": [
+            63,
+            63
+          ],
+          "agentic-browsing": [
+            100,
+            100
+          ]
+        }
+      }
+    },
+    "desktop": {
+      "home": {
+        "samples": [
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 204.13,
+              "cumulative-layout-shift": 0.015,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 204.13
+            },
+            "throttling": {
+              "rttMs": 40,
+              "throughputKbps": 10240,
+              "requestLatencyMs": 0,
+              "downloadThroughputKbps": 0,
+              "uploadThroughputKbps": 0,
+              "cpuSlowdownMultiplier": 1
+            },
+            "screen": {
+              "mobile": false,
+              "width": 1350,
+              "height": 940,
+              "deviceScaleFactor": 1,
+              "disabled": false
+            },
+            "metaSEO": 0
+          },
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 210.492,
+              "cumulative-layout-shift": 0.015,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 210.492
+            },
+            "throttling": {
+              "rttMs": 40,
+              "throughputKbps": 10240,
+              "requestLatencyMs": 0,
+              "downloadThroughputKbps": 0,
+              "uploadThroughputKbps": 0,
+              "cpuSlowdownMultiplier": 1
+            },
+            "screen": {
+              "mobile": false,
+              "width": 1350,
+              "height": 940,
+              "deviceScaleFactor": 1,
+              "disabled": false
+            },
+            "metaSEO": 0
+          }
+        ],
+        "median": {
+          "largest-contentful-paint": 207.31,
+          "cumulative-layout-shift": 0.01,
+          "total-blocking-time": 0.0,
+          "first-contentful-paint": 207.31
+        },
+        "scores": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "best-practices": [
+            100,
+            100
+          ],
+          "seo": [
+            63,
+            63
+          ],
+          "agentic-browsing": [
+            100,
+            100
+          ]
+        }
+      },
+      "quiz": {
+        "samples": [
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 527.869,
+              "cumulative-layout-shift": 0.032,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 245.246
+            },
+            "throttling": {
+              "rttMs": 40,
+              "throughputKbps": 10240,
+              "requestLatencyMs": 0,
+              "downloadThroughputKbps": 0,
+              "uploadThroughputKbps": 0,
+              "cpuSlowdownMultiplier": 1
+            },
+            "screen": {
+              "mobile": false,
+              "width": 1350,
+              "height": 940,
+              "deviceScaleFactor": 1,
+              "disabled": false
+            },
+            "metaSEO": 0
+          },
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 99,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 99
+            },
+            "observations": {
+              "largest-contentful-paint": 507.53,
+              "cumulative-layout-shift": 0.063,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 245.02
+            },
+            "throttling": {
+              "rttMs": 40,
+              "throughputKbps": 10240,
+              "requestLatencyMs": 0,
+              "downloadThroughputKbps": 0,
+              "uploadThroughputKbps": 0,
+              "cpuSlowdownMultiplier": 1
+            },
+            "screen": {
+              "mobile": false,
+              "width": 1350,
+              "height": 940,
+              "deviceScaleFactor": 1,
+              "disabled": false
+            },
+            "metaSEO": 0
+          }
+        ],
+        "median": {
+          "largest-contentful-paint": 517.7,
+          "cumulative-layout-shift": 0.05,
+          "total-blocking-time": 0.0,
+          "first-contentful-paint": 245.13
+        },
+        "scores": {
+          "performance": [
+            100,
+            99
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "best-practices": [
+            100,
+            100
+          ],
+          "seo": [
+            63,
+            63
+          ],
+          "agentic-browsing": [
+            100,
+            99
+          ]
+        }
+      }
+    }
+  },
+  "final": {
+    "mobile": {
+      "home": {
+        "samples": [
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 754.719,
+              "cumulative-layout-shift": 0.001,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 754.719
+            },
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "screen": {
+              "mobile": true,
+              "width": 412,
+              "height": 823,
+              "deviceScaleFactor": 1.75,
+              "disabled": false
+            },
+            "metaSEO": 0
+          },
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 753.82,
+              "cumulative-layout-shift": 0.001,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 753.82
+            },
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "screen": {
+              "mobile": true,
+              "width": 412,
+              "height": 823,
+              "deviceScaleFactor": 1.75,
+              "disabled": false
+            },
+            "metaSEO": 0
+          }
+        ],
+        "median": {
+          "largest-contentful-paint": 754.27,
+          "cumulative-layout-shift": 0.0,
+          "total-blocking-time": 0.0,
+          "first-contentful-paint": 754.27
+        },
+        "scores": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "best-practices": [
+            100,
+            100
+          ],
+          "seo": [
+            63,
+            63
+          ],
+          "agentic-browsing": [
+            100,
+            100
+          ]
+        }
+      },
+      "quiz": {
+        "samples": [
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 92,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 3380.936,
+              "cumulative-layout-shift": 0.03,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 903.957
+            },
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "screen": {
+              "mobile": true,
+              "width": 412,
+              "height": 823,
+              "deviceScaleFactor": 1.75,
+              "disabled": false
+            },
+            "metaSEO": 0
+          },
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 92,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 3382.333,
+              "cumulative-layout-shift": 0.038,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 904.889
+            },
+            "throttling": {
+              "rttMs": 150,
+              "throughputKbps": 1638.4,
+              "requestLatencyMs": 562.5,
+              "downloadThroughputKbps": 1474.5600000000002,
+              "uploadThroughputKbps": 675,
+              "cpuSlowdownMultiplier": 4
+            },
+            "screen": {
+              "mobile": true,
+              "width": 412,
+              "height": 823,
+              "deviceScaleFactor": 1.75,
+              "disabled": false
+            },
+            "metaSEO": 0
+          }
+        ],
+        "median": {
+          "largest-contentful-paint": 3381.63,
+          "cumulative-layout-shift": 0.03,
+          "total-blocking-time": 0.0,
+          "first-contentful-paint": 904.42
+        },
+        "scores": {
+          "performance": [
+            92,
+            92
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "best-practices": [
+            100,
+            100
+          ],
+          "seo": [
+            63,
+            63
+          ],
+          "agentic-browsing": [
+            100,
+            100
+          ]
+        }
+      }
+    },
+    "desktop": {
+      "home": {
+        "samples": [
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 203.411,
+              "cumulative-layout-shift": 0.015,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 203.411
+            },
+            "throttling": {
+              "rttMs": 40,
+              "throughputKbps": 10240,
+              "requestLatencyMs": 0,
+              "downloadThroughputKbps": 0,
+              "uploadThroughputKbps": 0,
+              "cpuSlowdownMultiplier": 1
+            },
+            "screen": {
+              "mobile": false,
+              "width": 1350,
+              "height": 940,
+              "deviceScaleFactor": 1,
+              "disabled": false
+            },
+            "metaSEO": 0
+          },
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 202.149,
+              "cumulative-layout-shift": 0.015,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 202.149
+            },
+            "throttling": {
+              "rttMs": 40,
+              "throughputKbps": 10240,
+              "requestLatencyMs": 0,
+              "downloadThroughputKbps": 0,
+              "uploadThroughputKbps": 0,
+              "cpuSlowdownMultiplier": 1
+            },
+            "screen": {
+              "mobile": false,
+              "width": 1350,
+              "height": 940,
+              "deviceScaleFactor": 1,
+              "disabled": false
+            },
+            "metaSEO": 0
+          }
+        ],
+        "median": {
+          "largest-contentful-paint": 202.78,
+          "cumulative-layout-shift": 0.01,
+          "total-blocking-time": 0.0,
+          "first-contentful-paint": 202.78
+        },
+        "scores": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "best-practices": [
+            100,
+            100
+          ],
+          "seo": [
+            63,
+            63
+          ],
+          "agentic-browsing": [
+            100,
+            100
+          ]
+        }
+      },
+      "quiz": {
+        "samples": [
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 725.585,
+              "cumulative-layout-shift": 0.032,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 243.723
+            },
+            "throttling": {
+              "rttMs": 40,
+              "throughputKbps": 10240,
+              "requestLatencyMs": 0,
+              "downloadThroughputKbps": 0,
+              "uploadThroughputKbps": 0,
+              "cpuSlowdownMultiplier": 1
+            },
+            "screen": {
+              "mobile": false,
+              "width": 1350,
+              "height": 940,
+              "deviceScaleFactor": 1,
+              "disabled": false
+            },
+            "metaSEO": 0
+          },
+          {
+            "version": "13.7.0",
+            "scores": {
+              "performance": 100,
+              "accessibility": 100,
+              "best-practices": 100,
+              "seo": 63,
+              "agentic-browsing": 100
+            },
+            "observations": {
+              "largest-contentful-paint": 683.799,
+              "cumulative-layout-shift": 0.032,
+              "total-blocking-time": 0,
+              "first-contentful-paint": 242.533
+            },
+            "throttling": {
+              "rttMs": 40,
+              "throughputKbps": 10240,
+              "requestLatencyMs": 0,
+              "downloadThroughputKbps": 0,
+              "uploadThroughputKbps": 0,
+              "cpuSlowdownMultiplier": 1
+            },
+            "screen": {
+              "mobile": false,
+              "width": 1350,
+              "height": 940,
+              "deviceScaleFactor": 1,
+              "disabled": false
+            },
+            "metaSEO": 0
+          }
+        ],
+        "median": {
+          "largest-contentful-paint": 704.69,
+          "cumulative-layout-shift": 0.03,
+          "total-blocking-time": 0.0,
+          "first-contentful-paint": 243.13
+        },
+        "scores": {
+          "performance": [
+            100,
+            100
+          ],
+          "accessibility": [
+            100,
+            100
+          ],
+          "best-practices": [
+            100,
+            100
+          ],
+          "seo": [
+            63,
+            63
+          ],
+          "agentic-browsing": [
+            100,
+            100
+          ]
+        }
+      }
+    }
+  }
+}

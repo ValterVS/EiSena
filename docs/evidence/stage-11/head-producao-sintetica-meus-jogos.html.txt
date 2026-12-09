@@ -1,0 +1,32 @@
+<html lang="pt-BR" data-appearance="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meus jogos · EiSena</title>
+<meta name="description" content="Organize as combinações salvas neste navegador.">
+<meta name="robots" content="index, follow">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="EiSena">
+<meta property="og:title" content="Meus jogos · EiSena">
+<meta property="og:description" content="Organize as combinações salvas neste navegador.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meus jogos · EiSena">
+<meta name="twitter:description" content="Organize as combinações salvas neste navegador.">
+<link rel="canonical" href="https://audit.example.org/meus-jogos/">
+<meta property="og:url" content="https://audit.example.org/meus-jogos/">
+<meta property="og:image" content="https://audit.example.org/brand/eisena-social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="EiSena. Combinações de dezenas para recreação e organização pessoal.">
+<meta name="twitter:image" content="https://audit.example.org/brand/eisena-social.png">
+<meta name="twitter:image:alt" content="EiSena. Combinações de dezenas para recreação e organização pessoal.">
+<link rel="icon" href="/brand/trevo.svg" type="image/svg+xml">
+<meta http-equiv="content-security-policy" content="default-src 'self';base-uri 'none';object-src 'none';form-action 'none';connect-src 'self';font-src 'self';img-src 'self' blob:; script-src 'self' 'sha256-xIb/Pa7FUshAu4ihwjchYcQpyCI8eS8kt40GpOAYCz8=' 'sha256-1BvDVWLr3QCC20uHhUDi27eDFVJpk1uMQJGIWKUks2I=' 'sha256-kmZE/W8I1iuTnl1b3yqzv9/DQZenPngd3NjSKMQl7y0=' 'sha256-Y8t0ntteBwH+PqGKUyjWW3CAk+BNJKSoQc0xZ68FjhM=' 'sha256-0O7iB6zr9x0r6X6eWYITC9V5q+yWCGAoFvcysBGbY9Q=' 'sha256-xKBggZ2csD5Lp4tQr9izOLUTCZc1Nf4gged/rUHQ2+Y=' 'sha256-2mkrkPfKG5HdF6qWOVbV6XM8cT+fSqsoBXayDHqg3hg=' 'sha256-uelRvzRMFyBMtpS5dGf/6o5ALs34Pj2uB9L5gYDTXQQ='; style-src 'self' 'sha256-/z9e4H9LQ9Z4zBOdQxbmzIUE8qLJQFIiDG5ybLOmUuY=' 'sha256-mEvVApDMj88iTAIzbNGhGQ+DFfKUOa1YrkyP1lK9ngY=' 'sha256-vv9IoKo7BSLbWcUHr3tNmfNVmm5L/9Cfn2H6LMk7/ow=';">
+<style>.game-layout.complementary-single{grid-template-columns:minmax(0,1fr)}.tool-fieldset{border:0;min-inline-size:0;margin-inline:0;padding:0}.tool-fieldset legend{margin-block-end:var(--space-xs);padding:0;font-weight:700}.result-fields{gap:var(--space-sm);grid-template-columns:repeat(3,minmax(0,1fr));display:grid}.group-choice+.number-list{margin-block-start:var(--space-xs)}.group-choice{min-block-size:var(--touch);align-items:center;gap:var(--space-xs);cursor:pointer;font-weight:700;display:flex}.group-choice input{block-size:1.15em;inline-size:1.15em;accent-color:var(--selected);flex:none;margin:0}.number-list li.matched-number{background:var(--selected);color:var(--on-primary);justify-content:center;align-items:center;gap:.2em;padding-inline:.45em;display:flex}
+</style>
+<link rel="stylesheet" href="/_astro/BaseLayout.CjRbKOHb.css">
+<link rel="stylesheet" href="/_astro/games.Cqmc-hie.css">
+</head>
