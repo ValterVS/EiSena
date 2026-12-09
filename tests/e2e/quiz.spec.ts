@@ -1,3 +1,4 @@
+import { addAuditStyles } from "./audit-styles";
 import { mkdir } from "node:fs/promises";
 import { join } from "node:path";
 import AxeBuilder from "@axe-core/playwright";
@@ -404,7 +405,7 @@ for (const theme of ["light", "green"] as const) {
     await expect(custom(page)).toBeInViewport();
     await expect(custom(page)).toBeFocused();
     await page.setViewportSize({ width: 320, height: 844 });
-    await page.addStyleTag({ content: "html { font-size: 200%; }" });
+    await addAuditStyles(page, "html { font-size: 200%; }");
     await expect(custom(page)).toBeVisible();
     expect(
       await page.evaluate(() => document.documentElement.scrollWidth),
@@ -433,7 +434,7 @@ for (const theme of ["light", "green"] as const) {
       .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"])
       .analyze();
     expect(resultScan.violations).toEqual([]);
-    await page.addStyleTag({ content: "html { font-size: 100%; }" });
+    await addAuditStyles(page, "html { font-size: 100%; }");
     for (const width of widths) {
       await page.setViewportSize({ width, height: width < 600 ? 844 : 1080 });
       const measure = await panel.evaluate((node) => {

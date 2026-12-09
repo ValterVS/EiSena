@@ -9,11 +9,7 @@ import "../styles/quiz.css";
 <BaseLayout title={quizRoute.title} description={quizRoute.description}>
   <h1 class="visually-hidden">{quizRoute.title}</h1>
   <noscript>
-    <style is:inline>
-      .quiz-loading {
-        display: none;
-      }
-    </style>
+    <link rel="stylesheet" href="/noscript.css" />
     <p class="inline-notice reading">
       Ative JavaScript para responder ao quiz neste navegador.
     </p>

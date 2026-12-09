@@ -18,7 +18,7 @@ export function groupRepository(
   return {
     read: data.inspect,
     replace(expected: LocalGroup | null, next: LocalGroup | null) {
-      const current = data.inspect();
+      const current = data.snapshot();
       if (!current.ok) return current;
       if (JSON.stringify(current.value) !== JSON.stringify(expected)) {
         return { ok: false, reason: "changed" } as const;
@@ -35,9 +35,8 @@ export function groupRepository(
           ruleVersion,
         })),
       };
-      return data.write(record)
-        ? ({ ok: true, value: record } as const)
-        : ({ ok: false, reason: "write" } as const);
+      const committed = data.writeIfCurrent(current.raw, record);
+      return committed.ok ? ({ ok: true, value: record } as const) : committed;
     },
   };
 }

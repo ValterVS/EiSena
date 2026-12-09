@@ -1,6 +1,8 @@
 ---
+import { createHash } from "node:crypto";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import themeBootstrap from "../features/theme/bootstrap.js?raw";
 import {
   defaultTheme,
   themes,
@@ -22,6 +24,9 @@ const pageTitle = title ? `${title} · EiSena` : "EiSena";
 const canonical = Astro.site
   ? new URL(Astro.url.pathname, Astro.site).href
   : undefined;
+Astro.csp?.insertScriptHash(
+  `sha256-${createHash("sha256").update(themeBootstrap).digest("base64")}`,
+);
 ---
 
 <!doctype html>
@@ -32,26 +37,23 @@ const canonical = Astro.site
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:site_name" content="EiSena" />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     {canonical && <link rel="canonical" href={canonical} />}
-    <script is:inline define:vars={{ themeKey, themeVersion, themes }}>
-      try {
-        const stored = localStorage.getItem(themeKey);
-        const record = stored === null ? null : JSON.parse(stored);
-        if (record?.version === themeVersion && themes.includes(record.value)) {
-          document.documentElement.dataset.appearance = record.value;
-        }
-      } catch {
-        // The light appearance declared in the HTML remains in effect.
-      }
-    </script>
     <link rel="icon" href="/brand/trevo.svg" type="image/svg+xml" />
   </head>
   <body>
+    <script
+      is:inline
+      set:html={themeBootstrap}
+      data-key={themeKey}
+      data-version={themeVersion}
+      data-themes={themes.join(" ")}
+    ></script>
     <a class="skip-link" href="#conteudo">
       Ir para o conteúdo
     </a>
