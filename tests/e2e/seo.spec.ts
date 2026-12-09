@@ -98,6 +98,18 @@ for (const appearance of ["light", "green"]) {
         await expect(
           main.getByRole("heading", { level: 1, name: entry.title }),
         ).toBeVisible();
+        if (entry.slug === "sobre") {
+          await expect(
+            main.getByText(/responda ao quiz personalizado\. Em Meus jogos/),
+          ).toBeVisible();
+        }
+        if (entry.slug === "termos") {
+          await expect(
+            main.getByText(
+              /licenças da fonte DM Sans, dos componentes do navegador e da exportação de PDF/,
+            ),
+          ).toBeVisible();
+        }
         const results = await new AxeBuilder({ page })
           .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
           .analyze();
