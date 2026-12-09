@@ -14,7 +14,7 @@ Geração, organização, exportação e compartilhamento são gratuitos, sem co
 | Montagem manual | Exibir as dezenas disponíveis, permitir selecionar e limpar, validar faixa e quantidades oficiais vigentes e impedir repetição dentro do jogo. Mostrar custo estimado. Adicionar, editar e excluir jogos, exibir combinações em ordem legível e sinalizar jogos idênticos pela combinação ordenada. A sinalização distingue duplicidade entre jogos da dezena inválida dentro de um jogo. |
 | Calculadora | Exibir custo por jogo e total em reais, simular quantidades de dezenas e explicar a composição sem incentivar gastos. Limite pessoal opcional com aviso neutro. Valores em centavos inteiros e preços rastreáveis à regra verificada. |
 | Gerenciamento | Identificar, ordenar, editar e excluir jogos. Restaurar após recarga, oferecer limpeza voluntária e informar quando o armazenamento estiver indisponível. Prever migração de versões. |
-| PDF | Exportação gratuita com marca, data de geração, identificação, dezenas e quantidade por jogo, custo individual e total estimados. Garantir impressão legível, paginação e o aviso “Este documento não constitui comprovante oficial de aposta”. |
+| PDF | Baixar em A4 um registro, uma seleção ou a lista de Meus jogos. Incluir data de geração, dezenas, origem, estimativas com a referência da regra e aviso de registro pessoal. |
 | Gerador aleatório | Gerar combinações válidas, com seleção uniforme sem reposição, em fluxo independente do quiz. Exibir o caráter aleatório e recreativo. |
 | Organizador de bolões | Ajudar adultos a dividir despesas estimadas. Explicitar arredondamento e sobra em centavos. Pagamentos, carteira, custódia, vendas de cotas e intermediação ficam fora do módulo. |
 | Conferência | Comparar jogos a resultados oficiais, identificando concurso, fonte e última atualização. Representar resultado indisponível, desatualizado ou inconsistente. Indicar coincidências de dezenas e só afirmar premiação quando houver dados suficientes e regra aplicável validada. |
@@ -43,7 +43,7 @@ A tela final mostra seis dezenas ordenadas e explica o caráter simbólico da co
 
 ## Compartilhamento voluntário
 
-Planejar cartões quadrados e para Stories com marca, combinação simbólica, mensagem e endereço público quando definido. Oferecer compartilhamento nativo quando disponível, WhatsApp acionado pelo usuário, download da imagem e cópia de um link público. Mostrar a prévia antes de compartilhar. Manter respostas pessoais fora do cartão, URL e metadados por padrão. Ver e usar o resultado independe do compartilhamento. Convites automáticos, spam e publicação sem consentimento ficam fora do escopo.
+No resultado do quiz, **Criar cartão** abre uma prévia local das mesmas seis dezenas. Escolha entre PNG quadrado ou vertical e aparência clara ou verde. A ferramenta oferece arquivo para download, resumo copiável e compartilhamento nativo quando disponível. As respostas do quiz e os dados financeiros ficam fora do cartão. A combinação é simbólica. [Fluxo de exportação](UX-FLOWS.md#exportação-e-compartilhamento)
 
 ## Conteúdo público e decisões abertas
 

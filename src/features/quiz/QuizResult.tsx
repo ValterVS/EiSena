@@ -11,6 +11,8 @@ import {
   type GameError,
 } from "../games/game-store";
 import NumberList from "../games/NumberList";
+import CardTools from "../export/CardTools";
+import "../../styles/export.css";
 
 export default function QuizResult({
   numbers,
@@ -23,6 +25,8 @@ export default function QuizResult({
   const [error, setError] = useState<GameError | null>(null);
   const [saved, setSaved] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [showCard, setShowCard] = useState(false);
+  const cardButton = useRef<HTMLButtonElement>(null);
   const saving = useRef(false);
 
   async function save() {
@@ -92,7 +96,25 @@ export default function QuizResult({
         <a className="game-button game-secondary" href="/meus-jogos/">
           Meus jogos
         </a>
+        <button
+          className="game-button game-secondary"
+          type="button"
+          aria-expanded={showCard}
+          ref={cardButton}
+          onClick={() => setShowCard(!showCard)}
+        >
+          Criar cartão
+        </button>
       </div>
+      {showCard && (
+        <CardTools
+          numbers={numbers}
+          onClose={() => {
+            setShowCard(false);
+            cardButton.current?.focus();
+          }}
+        />
+      )}
       <div className="game-actions">
         <a className="quiz-text-action" href="/">
           Voltar ao início

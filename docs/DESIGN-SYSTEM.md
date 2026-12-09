@@ -14,6 +14,10 @@ A grade usa botões de pelo menos 44 px, com número, marca de confirmação e `
 
 A ilha do quiz usa coluna central de até 37 rem, progresso nativo, alternativas em superfícies arredondadas de pelo menos 44 px e verde de seleção acompanhado do rádio marcado. O campo de texto aparece junto à opção livre. Erros usam a linguagem visual dos formulários da aplicação, com rótulos associados. O resultado reaproveita as dezenas tabulares, os estilos de ação e os avisos de Meus jogos. Os dois temas mantêm o mesmo layout e o resultado aparece sem animação. [Capturas do quiz](evidence/stage-05/README.md)
 
+## Arquivos de exportação
+
+O PDF A4 usa branco, trevo original, um traço verde curto, Helvetica e separadores discretos para economizar tinta. Os cartões usam DM Sans, fundo branco ou verde vibrante e dezenas em círculos. No formato quadrado, as dezenas ficam em uma linha. No vertical, ficam em duas linhas, com margens ampliadas nas extremidades. A interface reaproveita superfícies, foco, estados e botões dos temas existentes. [Arquivos reais](evidence/stage-06/README.md)
+
 ## Sistema principal
 
 A Etapa 01.1 propõe Minimalismo funcional contemporâneo. Os [tokens revisados](../design/previews/functional.css) complementam os componentes compartilhados do protótipo.

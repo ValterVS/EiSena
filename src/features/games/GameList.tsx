@@ -7,6 +7,9 @@ import {
   type Game,
 } from "../../domain/games";
 import { formatCents } from "../../domain/money";
+import { selectGames } from "../../domain/export/game-document";
+import { usePdfExport } from "../export/usePdfExport";
+import "../../styles/export.css";
 import { ActionFeedback, BookProblem } from "./GameFeedback";
 import { changeGameBook, useGameBook, type GameError } from "./game-store";
 import NumberList from "./NumberList";
@@ -20,6 +23,10 @@ export default function GameList() {
   const [error, setError] = useState<GameError | null>(null);
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
+  const [selection, setSelection] = useState<ReadonlySet<string>>(
+    () => new Set(),
+  );
+  const pdf = usePdfExport();
   const dialog = useRef<HTMLDialogElement>(null);
   const listTitle = useRef<HTMLHeadingElement>(null);
 
@@ -41,6 +48,7 @@ export default function GameList() {
 
   const book = snapshot.value;
   const total = gamesTotal(book.games);
+  const selectedGames = selectGames(book.games, selection);
 
   async function remove(game: Game) {
     setBusy(true);
@@ -81,6 +89,57 @@ export default function GameList() {
           Combinações locais
         </h2>
         <ActionFeedback error={error} message={message} />
+        <section className="pdf-tools game-stack" aria-labelledby="pdf-title">
+          <h3 id="pdf-title">Exportar em PDF</h3>
+          {book.games.length === 0 ? (
+            <p className="muted">Adicione uma combinação para exportar.</p>
+          ) : (
+            <>
+              <p>
+                Resumo A4 para organização pessoal, com dezenas e valores
+                estimados.
+              </p>
+              {selectedGames.length > 0 && (
+                <p>
+                  {selectedGames.length}{" "}
+                  {selectedGames.length === 1 ? "selecionada" : "selecionadas"}{" "}
+                  · {formatCents(gamesTotal(selectedGames))} estimados
+                </p>
+              )}
+              <div className="game-actions">
+                <button
+                  className="game-button"
+                  type="button"
+                  disabled={pdf.pending}
+                  onClick={() => void pdf.exportGames(book.games)}
+                >
+                  Baixar PDF de todas ({book.games.length})
+                </button>
+                {selectedGames.length > 0 && (
+                  <button
+                    className="game-button game-secondary"
+                    type="button"
+                    disabled={pdf.pending}
+                    onClick={() => void pdf.exportGames(selectedGames)}
+                  >
+                    Baixar seleção
+                  </button>
+                )}
+              </div>
+            </>
+          )}
+          {pdf.pending && <p role="status">Preparando o PDF…</p>}
+          {pdf.error && (
+            <p role="alert" className="inline-notice game-error">
+              {pdf.error}
+            </p>
+          )}
+          {pdf.message && (
+            <p role="status" className="inline-notice game-success">
+              {pdf.message}
+            </p>
+          )}
+        </section>
         {book.games.length === 0 ? (
           <>
             <p>Sua lista está vazia.</p>
@@ -99,6 +158,23 @@ export default function GameList() {
                     {game.numbers.length} dezenas ·{" "}
                     {formatCents(gameCost(game))} estimados
                   </p>
+                  <label className="pdf-selection">
+                    <input
+                      type="checkbox"
+                      aria-label={`Selecionar combinação ${index + 1} para PDF`}
+                      checked={selection.has(game.id)}
+                      onChange={(event) => {
+                        const checked = event.currentTarget.checked;
+                        setSelection((previous) => {
+                          const next = new Set(previous);
+                          if (checked) next.add(game.id);
+                          else next.delete(game.id);
+                          return next;
+                        });
+                      }}
+                    />
+                    Selecionar para PDF
+                  </label>
                   <div className="game-actions">
                     <a
                       className="game-button game-secondary"
@@ -107,6 +183,15 @@ export default function GameList() {
                     >
                       Editar
                     </a>
+                    <button
+                      type="button"
+                      className="game-button game-secondary"
+                      aria-label={`Baixar PDF da combinação ${index + 1}`}
+                      disabled={pdf.pending}
+                      onClick={() => void pdf.exportGames([game])}
+                    >
+                      Baixar PDF
+                    </button>
                     <button
                       type="button"
                       className="game-button game-secondary"
@@ -149,7 +234,6 @@ export default function GameList() {
           </div>
         </dl>
         <SpendingLimitForm book={book} total={total} />
-        <p className="muted">Exportação em PDF em preparação.</p>
         <a className="game-button game-secondary" href="/">
           Voltar ao início
         </a>
