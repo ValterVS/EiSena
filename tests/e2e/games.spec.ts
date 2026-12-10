@@ -48,6 +48,32 @@ function range(count: number) {
   return Array.from({ length: count }, (_, index) => index + 1);
 }
 
+test("habilita a quantidade só quando a calculadora pode aplicar a escolha", async ({
+  page,
+}) => {
+  const moduleReady = Promise.withResolvers<void>();
+  await page.route("**/CostCalculator.*.js", async (route) => {
+    await moduleReady.promise;
+    await route.continue();
+  });
+
+  const quantity = page.getByRole("combobox", {
+    name: "Quantidade de dezenas",
+  });
+  try {
+    await page.goto("/calculadora/");
+    await expect(quantity).toBeDisabled();
+    await expect(quantity).toHaveValue("6");
+  } finally {
+    moduleReady.resolve();
+  }
+  await expect(quantity).toBeEnabled();
+  await quantity.selectOption("10");
+  await expect(
+    page.getByText("210 combinações simples × R$ 6,00"),
+  ).toBeVisible();
+});
+
 for (const theme of ["light", "green"] as const) {
   test(`monta, edita e organiza combinações em ${theme}`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 850 });
