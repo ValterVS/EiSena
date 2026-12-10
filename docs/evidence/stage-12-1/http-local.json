@@ -1,0 +1,244 @@
+{
+  "server": "Astro Preview",
+  "scenarios": [
+    {
+      "route": "/",
+      "status": 200,
+      "requests": 12,
+      "external": 0,
+      "gzipJS": 73527,
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "etag": "W/\"39e0-HnC2a0wM2wxdKsvtOXqZnE+VavE\""
+      }
+    },
+    {
+      "route": "/quiz/",
+      "status": 200,
+      "requests": 19,
+      "external": 0,
+      "gzipJS": 93021,
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "etag": "W/\"2da4-aeV0cwT67lcLwdQRXafFAADfhYc\""
+      },
+      "assets": [
+        {
+          "path": "/_astro/Quiz.DH2ybTGJ.js",
+          "start_ms": 50.20000000298023,
+          "end_ms": 59.20000000298023,
+          "transfer_bytes": 7645,
+          "decoded_bytes": 21245
+        },
+        {
+          "path": "/fonts/dmsans.woff2",
+          "start_ms": 61.20000000298023,
+          "end_ms": 91.5,
+          "transfer_bytes": 37232,
+          "decoded_bytes": 36932
+        },
+        {
+          "path": "/_astro/catalog.D58ue87G.js",
+          "start_ms": 212.70000000298023,
+          "end_ms": 216.29999999701977,
+          "transfer_bytes": 10197,
+          "decoded_bytes": 29006
+        }
+      ]
+    },
+    {
+      "route": "/montar-jogos/",
+      "status": 200,
+      "requests": 16,
+      "external": 0,
+      "gzipJS": 76718,
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "etag": "W/\"2bdc-FeZ9hxKiffPsza9pz/ss3JLjrV4\""
+      }
+    },
+    {
+      "route": "/gerador/",
+      "status": 200,
+      "requests": 16,
+      "external": 0,
+      "gzipJS": 75566,
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "etag": "W/\"2d3a-ireDLCUYzKO0A3fT4K7p3GD5o8c\""
+      }
+    },
+    {
+      "route": "/calculadora/",
+      "status": 200,
+      "requests": 16,
+      "external": 0,
+      "gzipJS": 76111,
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "etag": "W/\"3226-caY/MOXGJC2cjAGL009AIM7xSdw\""
+      }
+    },
+    {
+      "route": "/bolao/",
+      "status": 200,
+      "requests": 16,
+      "external": 0,
+      "gzipJS": 78053,
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "etag": "W/\"2c36-XkUEIwBKmVmqKAKzcljlaZrJcMI\""
+      }
+    },
+    {
+      "route": "/resultados/",
+      "status": 200,
+      "requests": 16,
+      "external": 0,
+      "gzipJS": 76081,
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "etag": "W/\"33a3-BRAGSzKt/gVdI4cxGMxPHOQFfYg\""
+      }
+    },
+    {
+      "route": "/meus-jogos/",
+      "status": 200,
+      "requests": 19,
+      "external": 0,
+      "gzipJS": 79569,
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "etag": "W/\"2bcf-enSihhl5dQlyreXR40mpsIunkX4\""
+      }
+    },
+    {
+      "route": "/sobre/",
+      "status": 200,
+      "requests": 13,
+      "external": 0,
+      "gzipJS": 73527,
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "etag": "W/\"30a4-+W6k8rB+S2ZLNVnCVHb0ofH7GLE\""
+      }
+    },
+    {
+      "route": "/privacidade/",
+      "status": 200,
+      "requests": 13,
+      "external": 0,
+      "gzipJS": 73527,
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "etag": "W/\"3370-AOeTSLgOPRYywcgseoBgaIDq39A\""
+      }
+    },
+    {
+      "route": "/termos/",
+      "status": 200,
+      "requests": 13,
+      "external": 0,
+      "gzipJS": 73527,
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "etag": "W/\"31db-SBQA0iXyQVA7DXyfA53jM/k+2zk\""
+      }
+    },
+    {
+      "route": "/jogo-responsavel/",
+      "status": 200,
+      "requests": 13,
+      "external": 0,
+      "gzipJS": 73527,
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html",
+        "etag": "W/\"2ea3-aTjlhMZijS8zpiUy787BRHqyWw8\""
+      }
+    },
+    {
+      "route": "/rota-ausente-sintetica/",
+      "status": 404,
+      "requests": 12,
+      "external": 0,
+      "gzipJS": 73527,
+      "headers": {
+        "connection": "keep-alive",
+        "content-encoding": "gzip",
+        "content-type": "text/html"
+      }
+    },
+    {
+      "route": "/quiz",
+      "status": 404,
+      "headers": {
+        "connection": "keep-alive"
+      }
+    },
+    {
+      "route": "/robots.txt",
+      "status": 200,
+      "headers": {
+        "content-type": "text/plain",
+        "etag": "W/\"24-1796860594820\"",
+        "cache-control": "no-cache",
+        "connection": "keep-alive"
+      }
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": 404,
+      "headers": {
+        "content-type": "text/html",
+        "content-encoding": "gzip",
+        "connection": "keep-alive"
+      }
+    },
+    {
+      "route": "/brand/eisena-social.png",
+      "status": 200,
+      "headers": {
+        "content-type": "image/png",
+        "etag": "W/\"34513-1796855095197\"",
+        "cache-control": "no-cache",
+        "connection": "keep-alive"
+      }
+    }
+  ]
+}

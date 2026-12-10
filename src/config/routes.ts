@@ -10,13 +10,13 @@ export type IconName =
   | "list"
   | "arrow";
 
-type Route = {
+export type PageMetadata = {
   slug: string;
   title: string;
   description: string;
 };
 
-type Tool = Route & {
+type Tool = PageMetadata & {
   icon: IconName;
   primary?: true;
   workspace?:
@@ -30,6 +30,20 @@ export const quizRoute = {
   icon: "quiz",
   primary: true,
 } satisfies Tool;
+
+export const homePage = {
+  slug: "",
+  title: "Combinações de dezenas e organização pessoal",
+  description:
+    "Monte e organize combinações de dezenas, simule despesas e experimente um quiz recreativo gratuito no EiSena.",
+} satisfies PageMetadata;
+
+export const notFoundPage = {
+  slug: "404",
+  title: "Página não encontrada",
+  description:
+    "Volte à página inicial do EiSena para encontrar suas ferramentas.",
+} satisfies PageMetadata;
 
 export const tools: readonly Tool[] = [
   quizRoute,
@@ -80,29 +94,38 @@ export const savedGames: Tool = {
   workspace: "games",
 };
 
-export const institutionalPages: readonly Route[] = [
+export const institutionalPages = [
   {
     slug: "sobre",
     title: "Sobre",
     description:
-      "EiSena é uma ferramenta gratuita e independente para entretenimento e organização de combinações. O projeto é voltado a adultos e não tem vínculo com a Caixa Econômica Federal.",
+      "Conheça o EiSena, um projeto independente e gratuito para adultos que desejam montar e organizar combinações de dezenas por recreação.",
   },
   {
     slug: "privacidade",
     title: "Privacidade",
     description:
-      "O navegador guarda o tema, as combinações, a organização em grupo, o limite opcional de despesas e o rascunho da montagem na aba. As respostas do quiz e as dezenas informadas na conferência ficam em memória durante o uso. O EiSena não solicita cadastro nem envia esses dados a serviços externos.",
+      "Veja quais informações o EiSena guarda no navegador, como o quiz, os arquivos e o compartilhamento funcionam e como remover dados locais.",
   },
   {
     slug: "termos",
     title: "Termos",
     description:
-      "As ferramentas têm finalidade recreativa. O EiSena não registra apostas, não recebe pagamentos e não emite comprovantes.",
+      "Leia a minuta de termos do EiSena, incluindo o uso recreativo das ferramentas, as estimativas e os limites dos arquivos exportados.",
   },
   {
     slug: "jogo-responsavel",
     title: "Transparência e jogo responsável",
     description:
-      "Combinações não são previsões e não oferecem garantia de ganho. Defina seus próprios limites de tempo e gastos e consulte as fontes oficiais quando precisar de informações sobre concursos.",
+      "Entenda por que os resultados de loteria são incertos e como estabelecer limites de tempo e gastos sem comprometer despesas essenciais.",
   },
+] as const satisfies readonly PageMetadata[];
+
+export type InstitutionalSlug = (typeof institutionalPages)[number]["slug"];
+
+export const publicPages: readonly PageMetadata[] = [
+  homePage,
+  ...tools,
+  savedGames,
+  ...institutionalPages,
 ];

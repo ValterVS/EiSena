@@ -1,0 +1,72 @@
+{
+  "servidor-estatico-local": {
+    "perfil": "mobile",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "metodo": "simulate",
+    "lighthouse": "13.7.0",
+    "rodadas": [
+      {
+        "lcp_ms": 3153.96255,
+        "cls": 0.040207631150466855,
+        "tbt_ms": 0
+      },
+      {
+        "lcp_ms": 3377.20365,
+        "cls": 0.03475284108537293,
+        "tbt_ms": 0
+      },
+      {
+        "lcp_ms": 3305.1903,
+        "cls": 0.029792179427596578,
+        "tbt_ms": 0
+      }
+    ],
+    "mediana": {
+      "lcp_ms": 3305.1903,
+      "cls": 0.03475284108537293,
+      "tbt_ms": 0
+    }
+  },
+  "astro-preview-local": {
+    "perfil": "mobile",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "metodo": "simulate",
+    "lighthouse": "13.7.0",
+    "rodadas": [
+      {
+        "lcp_ms": 2110.1059499999997,
+        "cls": 0.039752304273423404,
+        "tbt_ms": 0
+      },
+      {
+        "lcp_ms": 2113.398,
+        "cls": 0.040207631150466855,
+        "tbt_ms": 0
+      },
+      {
+        "lcp_ms": 2110.6967999999997,
+        "cls": 0.040207631150466855,
+        "tbt_ms": 0
+      }
+    ],
+    "mediana": {
+      "lcp_ms": 2110.6967999999997,
+      "cls": 0.040207631150466855,
+      "tbt_ms": 0
+    }
+  }
+}

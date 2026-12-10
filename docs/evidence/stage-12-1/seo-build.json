@@ -1,0 +1,234 @@
+{
+  "candidato": {
+    "arquivos": 46,
+    "bytes": 1004137,
+    "robots": "User-agent: *\nDisallow:\n",
+    "sitemap": [],
+    "metadados": {
+      "/404.html": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/bolao/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/calculadora/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/gerador/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/jogo-responsavel/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/meus-jogos/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/montar-jogos/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/privacidade/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/quiz/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/resultados/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/sobre/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/termos/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      }
+    }
+  },
+  "preview_simulado": {
+    "arquivos": 46,
+    "bytes": 1004137,
+    "robots": "User-agent: *\nDisallow:\n",
+    "sitemap": [],
+    "metadados": {
+      "/404.html": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/bolao/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/calculadora/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/gerador/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/jogo-responsavel/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/meus-jogos/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/montar-jogos/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/privacidade/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/quiz/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/resultados/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/sobre/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/termos/": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      }
+    }
+  },
+  "producao_sintetica": {
+    "arquivos": 47,
+    "bytes": 1013318,
+    "robots": "User-agent: *\nDisallow:\nSitemap: https://audit.example.org/sitemap.xml\n",
+    "sitemap": [
+      "https://audit.example.org/",
+      "https://audit.example.org/quiz/",
+      "https://audit.example.org/montar-jogos/",
+      "https://audit.example.org/gerador/",
+      "https://audit.example.org/calculadora/",
+      "https://audit.example.org/bolao/",
+      "https://audit.example.org/resultados/",
+      "https://audit.example.org/meus-jogos/",
+      "https://audit.example.org/sobre/",
+      "https://audit.example.org/privacidade/",
+      "https://audit.example.org/termos/",
+      "https://audit.example.org/jogo-responsavel/"
+    ],
+    "metadados": {
+      "/404.html": {
+        "robots": "noindex, nofollow",
+        "canonical": null,
+        "og_image": null
+      },
+      "/bolao/": {
+        "robots": "index, follow",
+        "canonical": "https://audit.example.org/bolao/",
+        "og_image": "https://audit.example.org/brand/eisena-social.png"
+      },
+      "/calculadora/": {
+        "robots": "index, follow",
+        "canonical": "https://audit.example.org/calculadora/",
+        "og_image": "https://audit.example.org/brand/eisena-social.png"
+      },
+      "/gerador/": {
+        "robots": "index, follow",
+        "canonical": "https://audit.example.org/gerador/",
+        "og_image": "https://audit.example.org/brand/eisena-social.png"
+      },
+      "/": {
+        "robots": "index, follow",
+        "canonical": "https://audit.example.org/",
+        "og_image": "https://audit.example.org/brand/eisena-social.png"
+      },
+      "/jogo-responsavel/": {
+        "robots": "index, follow",
+        "canonical": "https://audit.example.org/jogo-responsavel/",
+        "og_image": "https://audit.example.org/brand/eisena-social.png"
+      },
+      "/meus-jogos/": {
+        "robots": "index, follow",
+        "canonical": "https://audit.example.org/meus-jogos/",
+        "og_image": "https://audit.example.org/brand/eisena-social.png"
+      },
+      "/montar-jogos/": {
+        "robots": "index, follow",
+        "canonical": "https://audit.example.org/montar-jogos/",
+        "og_image": "https://audit.example.org/brand/eisena-social.png"
+      },
+      "/privacidade/": {
+        "robots": "index, follow",
+        "canonical": "https://audit.example.org/privacidade/",
+        "og_image": "https://audit.example.org/brand/eisena-social.png"
+      },
+      "/quiz/": {
+        "robots": "index, follow",
+        "canonical": "https://audit.example.org/quiz/",
+        "og_image": "https://audit.example.org/brand/eisena-social.png"
+      },
+      "/resultados/": {
+        "robots": "index, follow",
+        "canonical": "https://audit.example.org/resultados/",
+        "og_image": "https://audit.example.org/brand/eisena-social.png"
+      },
+      "/sobre/": {
+        "robots": "index, follow",
+        "canonical": "https://audit.example.org/sobre/",
+        "og_image": "https://audit.example.org/brand/eisena-social.png"
+      },
+      "/termos/": {
+        "robots": "index, follow",
+        "canonical": "https://audit.example.org/termos/",
+        "og_image": "https://audit.example.org/brand/eisena-social.png"
+      }
+    }
+  }
+}

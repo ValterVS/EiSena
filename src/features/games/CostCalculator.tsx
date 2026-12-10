@@ -16,6 +16,7 @@ const quantities = Array.from(
 export default function CostCalculator() {
   const [quantity, setQuantity] = useState<number>(selection.min);
   const snapshot = useGameBook();
+  const loading = !snapshot.ok && snapshot.reason === "loading";
   const combinations = simpleCombinations(quantity);
   const cost = estimateForQuantity(quantity);
 
@@ -28,6 +29,7 @@ export default function CostCalculator() {
           <select
             id="quantity"
             value={quantity}
+            disabled={loading}
             onChange={(event) => setQuantity(Number(event.currentTarget.value))}
           >
             {quantities.map((value) => (

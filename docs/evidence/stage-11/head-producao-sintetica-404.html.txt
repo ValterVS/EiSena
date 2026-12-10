@@ -1,0 +1,20 @@
+<html lang="pt-BR" data-appearance="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página não encontrada · EiSena</title>
+<meta name="description" content="Volte à página inicial do EiSena para encontrar suas ferramentas.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="EiSena">
+<meta property="og:title" content="Página não encontrada · EiSena">
+<meta property="og:description" content="Volte à página inicial do EiSena para encontrar suas ferramentas.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Página não encontrada · EiSena">
+<meta name="twitter:description" content="Volte à página inicial do EiSena para encontrar suas ferramentas.">
+<link rel="icon" href="/brand/trevo.svg" type="image/svg+xml">
+<meta http-equiv="content-security-policy" content="default-src 'self';base-uri 'none';object-src 'none';form-action 'none';connect-src 'self';font-src 'self';img-src 'self' blob:; script-src 'self' 'sha256-xIb/Pa7FUshAu4ihwjchYcQpyCI8eS8kt40GpOAYCz8=' 'sha256-1BvDVWLr3QCC20uHhUDi27eDFVJpk1uMQJGIWKUks2I=' 'sha256-kmZE/W8I1iuTnl1b3yqzv9/DQZenPngd3NjSKMQl7y0=' 'sha256-Y8t0ntteBwH+PqGKUyjWW3CAk+BNJKSoQc0xZ68FjhM=' 'sha256-0O7iB6zr9x0r6X6eWYITC9V5q+yWCGAoFvcysBGbY9Q=' 'sha256-xKBggZ2csD5Lp4tQr9izOLUTCZc1Nf4gged/rUHQ2+Y=' 'sha256-2mkrkPfKG5HdF6qWOVbV6XM8cT+fSqsoBXayDHqg3hg=' 'sha256-uelRvzRMFyBMtpS5dGf/6o5ALs34Pj2uB9L5gYDTXQQ='; style-src 'self' 'sha256-/z9e4H9LQ9Z4zBOdQxbmzIUE8qLJQFIiDG5ybLOmUuY=' 'sha256-mEvVApDMj88iTAIzbNGhGQ+DFfKUOa1YrkyP1lK9ngY=' 'sha256-vv9IoKo7BSLbWcUHr3tNmfNVmm5L/9Cfn2H6LMk7/ow=';">
+<link rel="stylesheet" href="/_astro/BaseLayout.CjRbKOHb.css">
+</head>

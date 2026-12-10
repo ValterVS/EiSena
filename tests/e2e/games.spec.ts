@@ -1,3 +1,4 @@
+import { addAuditStyles } from "./audit-styles";
 import { mkdir } from "node:fs/promises";
 import { join } from "node:path";
 import AxeBuilder from "@axe-core/playwright";
@@ -46,6 +47,32 @@ async function save(page: Page, quantity: number) {
 function range(count: number) {
   return Array.from({ length: count }, (_, index) => index + 1);
 }
+
+test("habilita a quantidade só quando a calculadora pode aplicar a escolha", async ({
+  page,
+}) => {
+  const moduleReady = Promise.withResolvers<void>();
+  await page.route("**/CostCalculator.*.js", async (route) => {
+    await moduleReady.promise;
+    await route.continue();
+  });
+
+  const quantity = page.getByRole("combobox", {
+    name: "Quantidade de dezenas",
+  });
+  try {
+    await page.goto("/calculadora/");
+    await expect(quantity).toBeDisabled();
+    await expect(quantity).toHaveValue("6");
+  } finally {
+    moduleReady.resolve();
+  }
+  await expect(quantity).toBeEnabled();
+  await quantity.selectOption("10");
+  await expect(
+    page.getByText("210 combinações simples × R$ 6,00"),
+  ).toBeVisible();
+});
 
 for (const theme of ["light", "green"] as const) {
   test(`monta, edita e organiza combinações em ${theme}`, async ({ page }) => {
@@ -231,7 +258,7 @@ for (const theme of ["light", "green"] as const) {
       expect(audit.violations, `${theme} ${route}`).toEqual([]);
       await page.setViewportSize({ width: 320, height: 850 });
       await page.emulateMedia({ reducedMotion: "reduce" });
-      await page.addStyleTag({ content: "html { font-size: 200%; }" });
+      await addAuditStyles(page, "html { font-size: 200%; }");
       expect(
         await page.evaluate(() => document.documentElement.scrollWidth),
         `ampliação ${theme} ${route}`,

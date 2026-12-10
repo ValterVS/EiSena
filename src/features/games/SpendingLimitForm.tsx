@@ -17,10 +17,11 @@ export default function SpendingLimitForm({
   const [message, setMessage] = useState("");
   const [busy, setBusy] = useState(false);
   const updating = useRef(false);
+  const originalLimit = useRef<number | null | undefined>(undefined);
   const field = useRef<HTMLInputElement>(null);
   const removeButton = useRef<HTMLButtonElement>(null);
 
-  async function update(limit: number | null) {
+  async function update(limit: number | null, expected: number | null) {
     if (updating.current) return;
     updating.current = true;
     const previousFocus = document.activeElement;
@@ -30,14 +31,20 @@ export default function SpendingLimitForm({
     setError(null);
     setMessage("");
     const result = await changeGameBook((current) =>
-      setSpendingLimit(current, limit),
+      current.spendingLimit === expected
+        ? setSpendingLimit(current, limit)
+        : { ok: false, reason: "changed" },
     );
     updating.current = false;
     setBusy(false);
     if (!result.ok) {
+      if (result.reason === "changed") {
+        originalLimit.current = undefined;
+      }
       setError(result.reason);
       return;
     }
+    originalLimit.current = undefined;
     setValue("");
     setInvalid(false);
     setMessage(limit === null ? "Limite removido." : "Limite pessoal salvo.");
@@ -61,7 +68,12 @@ export default function SpendingLimitForm({
       field.current?.focus();
       return;
     }
-    void update(cents);
+    void update(
+      cents,
+      originalLimit.current === undefined
+        ? book.spendingLimit
+        : originalLimit.current,
+    );
   }
 
   return (
@@ -82,6 +94,7 @@ export default function SpendingLimitForm({
           aria-invalid={invalid || undefined}
           aria-describedby={invalid ? "limit-help limit-error" : "limit-help"}
           onChange={(event) => {
+            if (!value) originalLimit.current = book.spendingLimit;
             setValue(event.currentTarget.value);
             setInvalid(false);
           }}
@@ -107,7 +120,7 @@ export default function SpendingLimitForm({
             aria-disabled={busy || undefined}
             ref={removeButton}
             type="button"
-            onClick={() => void update(null)}
+            onClick={() => void update(null, book.spendingLimit)}
           >
             Remover limite
           </button>

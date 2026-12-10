@@ -1,0 +1,42 @@
+{
+  "anterior": "d5630c45a5933d5d1231b20a25aae849b488d087",
+  "origin": "loopback constante",
+  "scenario": [
+    {
+      "step": "anterior",
+      "origins": [
+        "manual",
+        "quiz",
+        "random"
+      ],
+      "spendingLimit": 3000,
+      "group": true,
+      "theme": "green",
+      "integrity": true
+    },
+    {
+      "step": "atualizacao",
+      "origins": [
+        "manual",
+        "quiz",
+        "random"
+      ],
+      "spendingLimit": 4000,
+      "group": true,
+      "theme": "green",
+      "integrity": true
+    },
+    {
+      "step": "retorno",
+      "origins": [
+        "manual",
+        "quiz",
+        "random"
+      ],
+      "spendingLimit": 4000,
+      "group": true,
+      "theme": "green",
+      "integrity": true
+    }
+  ]
+}

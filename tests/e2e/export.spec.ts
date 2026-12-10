@@ -1,3 +1,4 @@
+import { addAuditStyles } from "./audit-styles";
 import { mkdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 import AxeBuilder from "@axe-core/playwright";
@@ -522,7 +523,7 @@ async function checkLayout(page: Page, evidence: string) {
       await capture(page, evidence + "-390");
   }
   await page.setViewportSize({ width: 320, height: 844 });
-  await page.addStyleTag({ content: "html { font-size: 200%; }" });
+  await addAuditStyles(page, "html { font-size: 200%; }");
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(
     320,
   );

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://audit.example.org/</loc></url>
+  <url><loc>https://audit.example.org/quiz/</loc></url>
+  <url><loc>https://audit.example.org/montar-jogos/</loc></url>
+  <url><loc>https://audit.example.org/gerador/</loc></url>
+  <url><loc>https://audit.example.org/calculadora/</loc></url>
+  <url><loc>https://audit.example.org/bolao/</loc></url>
+  <url><loc>https://audit.example.org/resultados/</loc></url>
+  <url><loc>https://audit.example.org/meus-jogos/</loc></url>
+  <url><loc>https://audit.example.org/sobre/</loc></url>
+  <url><loc>https://audit.example.org/privacidade/</loc></url>
+  <url><loc>https://audit.example.org/termos/</loc></url>
+  <url><loc>https://audit.example.org/jogo-responsavel/</loc></url>
+</urlset>

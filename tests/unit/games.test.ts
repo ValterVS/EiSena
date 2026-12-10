@@ -187,4 +187,44 @@ describe("persistência de jogos", () => {
     ).toEqual({ ok: false, reason: "write" });
     expect(full.read()).toEqual({ ok: true, value: emptyGameBook });
   });
+
+  it("preserva atualização observada após ler e antes de gravar a lista", () => {
+    let raw: string | null = null;
+    const otherTab = JSON.stringify({
+      version: 1,
+      value: { ...emptyGameBook, spendingLimit: 2400 },
+    });
+    const repository = gameRepository(() => ({
+      getItem: () => raw,
+      setItem: (_key, next) => {
+        raw = next;
+      },
+    }));
+
+    expect(
+      repository.update((current) => {
+        raw = otherTab;
+        return saveGame(current, first, id(1), now);
+      }),
+    ).toEqual({ ok: false, reason: "changed" });
+    expect(raw).toBe(otherTab);
+  });
+
+  it("recusa confirmação quando outra atualização já tomou o lugar da escrita", () => {
+    let raw: string | null = null;
+    const otherTab = JSON.stringify({
+      version: 1,
+      value: { ...emptyGameBook, spendingLimit: 3100 },
+    });
+    const repository = gameRepository(() => ({
+      getItem: () => raw,
+      setItem: () => {
+        raw = otherTab;
+      },
+    }));
+    expect(
+      repository.update((current) => saveGame(current, first, id(1), now)),
+    ).toEqual({ ok: false, reason: "changed" });
+    expect(raw).toBe(otherTab);
+  });
 });

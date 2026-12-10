@@ -1,66 +1,49 @@
-# Roteiro de testes físicos
+# Homologação em dispositivos físicos
 
-Use registros sintéticos, um perfil descartável do navegador e a branch do PR da auditoria. Registre um resultado por combinação de aparelho, navegador e versão. Use `PASS`, `FAIL` ou `BLOCKED` e anote os passos de cada falha.
+Use a candidata da Etapa 12.1, dados sintéticos e um perfil separado. Anote data, SHA, aparelho, sistema, navegador e versão, origem usada e se a conexão é HTTPS. Marque cada caso como `PASS`, `FAIL` ou `BLOCKED` após executá-lo. Registre passos e evidência de falha. P0 é essencial e impede aprovação da capacidade afetada se falhar. P1 é complementar e pode ser avaliado separadamente.
 
-## Preparar a aplicação
+## Preparação
 
-No PowerShell, com Node.js 24.22.3 ou outra versão 24 compatível e npm 11, execute na raiz do clone.
+No Windows, instale Node 24.22.3 ou versão compatível da série 24 e npm 11. No PowerShell, abra o checkout da candidata.
 
 ```powershell
+$env:ASTRO_TELEMETRY_DISABLED = '1'
 npm ci
-npm run check
-npm run lint
-npm run format:check
-npm run test
-npm run quiz:review:check
 npm run build
-npx playwright install chromium
-npm run test:e2e
 npm run preview -- --host 127.0.0.1 --port 4321
 ```
 
-No computador, abra `http://localhost:4321/`. A origem de loopback é tratada como segura por navegadores modernos. Use o próprio navegador do computador para imprimir o PDF baixado e verificar as margens A4. As rotas e os comandos são os mesmos nas outras plataformas com Node compatível.
+Abra `http://localhost:4321/` no Windows. Para Android e iPhone, use uma origem HTTPS privada, autenticada e autorizada, ou uma rede local de confiança para os fluxos que aceitam HTTP. Em HTTP pelo IP do computador, Web Crypto, Clipboard e Web Share podem estar indisponíveis. Registre o fallback como tal. Teste o compartilhamento real somente em contexto seguro e com destino controlado.
 
-Para um aparelho na mesma rede local de confiança, execute `npm run preview -- --host 0.0.0.0 --port 4321` e abra `http://IP-DO-COMPUTADOR:4321/`. Restrinja o acesso à rede privada e feche o servidor ao terminar. Em HTTP pelo IP local, `isSecureContext` pode ser falso e o navegador pode restringir partes da Web Crypto, Clipboard e Web Share. Registre essas tentativas como testes da origem HTTP e dos fallbacks.
+## Essenciais
 
-Para testar APIs seguras, use um endereço HTTPS privado com certificado reconhecido pelo dispositivo ou uma prévia HTTPS privada e autenticada já autorizada. No Android conectado por USB, com depuração autorizada e ADB instalado, outra opção é `adb reverse tcp:4321 tcp:4321` e depois abrir `http://localhost:4321/` no aparelho. Confirme o contexto efetivo no console, quando disponível, com `window.isSecureContext`. Mantenha as proteções do navegador ativas.
+| Caso | Procedimento | Resultado esperado e critério de aprovação | Gravidade | Resultado observado |
+| --- | --- | --- | --- | --- |
+| WIN-01 · Windows Chrome ou Edge | Troque de tema na home, monte as dezenas 01–06, salve e recarregue Meus jogos. Abra a calculadora e escolha 10 dezenas. | Tema e combinação persistem. O simulador mostra 210 combinações simples e R$ 1.260,00 quando a referência simples confirmada for R$ 6,00. | P0 | |
+| WIN-02 · Teclado | Use Tab, Shift+Tab, Espaço e Enter na montagem. Abra o diálogo de exclusão e cancele com Escape. Repita com zoom a 200%. | Atalho para conteúdo, foco visível e ordem coerente. Cancelar preserva o registro, devolve o foco e mantém as ações acessíveis. | P0 | |
+| AND-01 · Android Chrome | Salve uma combinação, recarregue, conclua o quiz com uma resposta livre sintética e crie um cartão. Abra o PDF e o PNG baixados. Em HTTPS, acione Compartilhar e cancele. | Os registros persistem. Os dois arquivos abrem e omitem respostas. A folha nativa ou um fallback explícito aparece. Cancelar preserva a tela. | P0 | |
+| IOS-01 · iPhone Safari | Em HTTPS, altere o tema, salve e recarregue a montagem. Faça o quiz, baixe e reabra PDF e PNG. Experimente o compartilhamento com conteúdo sintético. | A interação por toque, teclado virtual e recarga preservam a seleção e os dados previstos. Arquivos legíveis e ação nativa ou fallback explícito. | P0 | |
+| AT-01 · Leitores de tela | Use NVDA no Windows, TalkBack no Android e VoiceOver no iPhone quando disponíveis. Leia título, contador, primeiro grupo de opções do quiz e erro do limite. Abra e cancele a exclusão. | Rótulos, estados selecionados, mensagem, título do diálogo e retorno de foco são anunciados na ordem do fluxo. Registre um resultado por leitor. | P0 | |
+| PDF-01 · Impressão | Exporte a lista com uma combinação de 20 dezenas. Abra em um leitor de PDF e imprima uma página A4 em escala normal. | Dezenas, moeda e aviso aparecem integralmente dentro das margens e continuam legíveis. | P0 | |
 
-## Windows e macOS
+## Complementares
 
-- [ ] Chrome ou Edge no Windows. Abra as ferramentas pela home e confirme o tema nas outras rotas e após recarregar.
-- [ ] Firefox no Windows, quando disponível. Repita montagem, quiz, PDF, PNG, cópia, atualização entre abas e mensagens de indisponibilidade.
-- [ ] Teclado. Use Tab e Shift+Tab, Enter, Espaço, setas nos rádios e Escape no diálogo. Confirme o atalho de conteúdo, a ordem e o contorno de foco. Verifique o retorno ao acionador após cancelar a exclusão ou fechar o cartão.
-- [ ] Foco durante operações. Inicie PDF ou cópia pelo teclado. Após o feedback, pressione Tab e confirme que segue para o controle seguinte. Remova o limite e confirme o foco no campo monetário.
-- [ ] Download e impressão. Exporte um registro de 20 dezenas e uma lista extensa. Selecione e copie o texto. Abra a impressão em A4 e confira que dezenas, moedas e aviso cabem nas margens. Abra os PNGs quadrado e vertical.
-- [ ] Zoom a 200% e 400%, espaçamento ampliado e tema claro e verde. Repita no ultrawide, se disponível. Confira o conteúdo centralizado e o menu do cabeçalho.
-- [ ] Safari no macOS, quando disponível. Repita quiz, PDF, PNG, cópia, troca de tema e recuperação de dados após recarregar.
+| Caso | Procedimento | Resultado esperado e critério de aprovação | Gravidade | Resultado observado |
+| --- | --- | --- | --- | --- |
+| WIN-03 · Firefox no Windows | Repita WIN-01, conclua o quiz, baixe o PDF e o cartão e tente copiar o texto. | Cálculo e exportações equivalentes. O app oferece texto selecionável se o clipboard estiver indisponível. | P1 | |
+| MOB-02 · Orientação e ampliação | Em Android e iPhone, aumente o texto e passe para paisagem durante um campo livre ou monetário. | Conteúdo legível e controle seguinte alcançável com teclado virtual aberto ou após fechá-lo. | P1 | |
+| PDF-02 · Várias páginas | Exporte uma lista multipágina e revise a última página na prévia de impressão e no leitor. | Numeração, totais e aviso legíveis, sem corte ou perda de página. | P1 | |
 
-## Android
+## Motores em automação no Windows
 
-- [ ] Em Chrome, abra a home, mude de tema, monte seis dezenas por toque e salve. Abra Meus jogos e recarregue.
-- [ ] Com teclado aberto, navegue pelo campo livre do quiz, limite monetário, nome de grupo, participantes e seis dezenas do resultado. Cole texto ou número onde apropriado. Feche o teclado e alcance as ações em retrato e paisagem.
-- [ ] Baixe PDF e os PNGs. Abra os arquivos e confirme legibilidade, formato e dimensões. Teste copiar, compartilhar e cancelar com dados sintéticos.
-- [ ] Feche e reabra a aba. Confira persistência de jogos, grupo e tema. Repita em uma sessão privada separada e registre os efeitos observados.
-- [ ] Se houver TalkBack, faça o roteiro de anúncios abaixo com navegação por gestos.
+Com o servidor manual fechado, instale os motores da versão Playwright do lockfile. Remova o caminho de executável Chromium caso tenha sido configurado.
 
-## iPhone
+```powershell
+Remove-Item Env:PLAYWRIGHT_CHROMIUM_EXECUTABLE -ErrorAction SilentlyContinue
+npx playwright install chromium firefox webkit
+npm run test:e2e
+npm run test:e2e -- --browser=firefox --workers=1 --grep 'renderiza a página inicial|preserva a aparência|monta, edita|abre pela home|exporta registros|os quatro PNGs|sem Web Share|CSP permite|rota ausente'
+npm run test:e2e -- --browser=webkit --workers=1 --grep 'renderiza a página inicial|preserva a aparência|monta, edita|abre pela home|exporta registros|os quatro PNGs|sem Web Share|CSP permite|rota ausente'
+```
 
-- [ ] Em Safari, faça os fluxos de montagem, quiz e conferência, inclusive teclado virtual, orientação e texto ampliado. Volte à home e valide ambos os temas.
-- [ ] Baixe PDF e PNG. Localize o PDF em Arquivos e salve um PNG seguindo os controles oferecidos pelo Safari. Abra e confira os arquivos.
-- [ ] Em contexto seguro, abra a folha de compartilhamento, teste envio voluntário de um cartão sintético a um destino de teste autorizado e cancele uma segunda tentativa. Registre se o Safari oferece arquivo, texto ou fallback.
-- [ ] Recarregue e reabra a aba para verificar a persistência. Registre o comportamento separadamente em Navegação Privada.
-- [ ] Se houver VoiceOver, faça o roteiro de anúncios abaixo com navegação por gestos.
-
-## Roteiro de anúncios com NVDA, VoiceOver ou TalkBack
-
-1. Ao abrir Meus jogos, localize os landmarks, o título, o contador de jogos e o aviso de independência. Insira um registro e confira se o contador atualizado é compreensível.
-2. Selecione e desmarque uma dezena. Confirme o anúncio do número e do estado. No quiz, confira o grupo de opções, o rádio selecionado, a etapa atual e a descrição do campo de resposta livre.
-3. Envie um limite inválido. Confira o campo, o retorno de foco, a mensagem de erro e o aviso ao remover o limite.
-4. No resultado do quiz, confira as dezenas do cartão por sua descrição. Na conferência, verifique a leitura da origem manual, da quantidade de coincidências e das dezenas correspondentes.
-5. Abra e feche o diálogo de exclusão. Confirme o título, o foco inicial e o retorno. Registre anúncios ausentes, repetidos, truncados ou fora de ordem.
-
-| Data · dispositivo · sistema | Navegador e versão | Tecnologia assistiva e versão | Contexto e roteiro executado | Resultado | Observações |
-| --- | --- | --- | --- | --- | --- |
-| | | | | | |
-| | | | | | |
-| | | | | | |
+O WebKit automatizado cobre o motor. Para avaliar Safari, compartilhamento real, leitores de tela e impressão, registre os resultados nos aparelhos. [Matriz de pendências](LAUNCH-CHECKLIST.md)
