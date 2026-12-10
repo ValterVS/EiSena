@@ -1,0 +1,490 @@
+{
+  "python-http10-sem-compressao": {
+    "lighthouse": "13.7.0",
+    "profile": "mobile",
+    "method": "simulate",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "runs": [
+      {
+        "lcp_ms": 3378.3441000000003,
+        "tbt_ms": 0,
+        "cls": 0.03475284108537293,
+        "lcp_element": [
+          "astro-island > div.reading > section.panel > h2#quiz-prompt"
+        ],
+        "resources": [
+          {
+            "file": "/quiz/",
+            "transfer": 11873,
+            "size": 11684,
+            "protocol": "http/1.0"
+          },
+          {
+            "file": "Quiz.DH2ybTGJ.js",
+            "transfer": 21440,
+            "size": 21245,
+            "protocol": "http/1.0"
+          },
+          {
+            "file": "dmsans.woff2",
+            "transfer": 37122,
+            "size": 36932,
+            "protocol": "http/1.0"
+          },
+          {
+            "file": "catalog.D58ue87G.js",
+            "transfer": 29201,
+            "size": 29006,
+            "protocol": "http/1.0"
+          }
+        ]
+      },
+      {
+        "lcp_ms": 3379.2297,
+        "tbt_ms": 0,
+        "cls": 0.04551141917029121,
+        "lcp_element": [
+          "astro-island > div.reading > section.panel > h2#quiz-prompt"
+        ],
+        "resources": [
+          {
+            "file": "/quiz/",
+            "transfer": 11873,
+            "size": 11684,
+            "protocol": "http/1.0"
+          },
+          {
+            "file": "Quiz.DH2ybTGJ.js",
+            "transfer": 21440,
+            "size": 21245,
+            "protocol": "http/1.0"
+          },
+          {
+            "file": "dmsans.woff2",
+            "transfer": 37122,
+            "size": 36932,
+            "protocol": "http/1.0"
+          },
+          {
+            "file": "catalog.D58ue87G.js",
+            "transfer": 29201,
+            "size": 29006,
+            "protocol": "http/1.0"
+          }
+        ]
+      },
+      {
+        "lcp_ms": 3377.61045,
+        "tbt_ms": 0,
+        "cls": 0.029792179427596578,
+        "lcp_element": [
+          "astro-island > div.reading > div.quiz-intro > p.muted"
+        ],
+        "resources": [
+          {
+            "file": "/quiz/",
+            "transfer": 11873,
+            "size": 11684,
+            "protocol": "http/1.0"
+          },
+          {
+            "file": "Quiz.DH2ybTGJ.js",
+            "transfer": 21440,
+            "size": 21245,
+            "protocol": "http/1.0"
+          },
+          {
+            "file": "dmsans.woff2",
+            "transfer": 37122,
+            "size": 36932,
+            "protocol": "http/1.0"
+          },
+          {
+            "file": "catalog.D58ue87G.js",
+            "transfer": 29201,
+            "size": 29006,
+            "protocol": "http/1.0"
+          }
+        ]
+      }
+    ],
+    "medians": {
+      "lcp_ms": 3378.3441000000003,
+      "tbt_ms": 0,
+      "cls": 0.03475284108537293
+    }
+  },
+  "python-http11-sem-compressao": {
+    "lighthouse": "13.7.0",
+    "profile": "mobile",
+    "method": "simulate",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "runs": [
+      {
+        "lcp_ms": 3301.7821500000005,
+        "tbt_ms": 0,
+        "cls": 0.029792179427596578,
+        "lcp_element": [
+          "astro-island > div.reading > section.panel > h2#quiz-prompt"
+        ],
+        "resources": [
+          {
+            "file": "/quiz/",
+            "transfer": 11873,
+            "size": 11684,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "Quiz.DH2ybTGJ.js",
+            "transfer": 21440,
+            "size": 21245,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "dmsans.woff2",
+            "transfer": 37122,
+            "size": 36932,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "catalog.D58ue87G.js",
+            "transfer": 29201,
+            "size": 29006,
+            "protocol": "http/1.1"
+          }
+        ]
+      },
+      {
+        "lcp_ms": 3151.7415,
+        "tbt_ms": 0,
+        "cls": 0.03475284108537293,
+        "lcp_element": [
+          "astro-island > div.reading > section.panel > h2#quiz-prompt"
+        ],
+        "resources": [
+          {
+            "file": "/quiz/",
+            "transfer": 11873,
+            "size": 11684,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "Quiz.DH2ybTGJ.js",
+            "transfer": 21440,
+            "size": 21245,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "dmsans.woff2",
+            "transfer": 37122,
+            "size": 36932,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "catalog.D58ue87G.js",
+            "transfer": 29201,
+            "size": 29006,
+            "protocol": "http/1.1"
+          }
+        ]
+      },
+      {
+        "lcp_ms": 3198.6829,
+        "tbt_ms": 0,
+        "cls": 0.029792179427596578,
+        "lcp_element": [
+          "astro-island > div.reading > section.panel > h2#quiz-prompt"
+        ],
+        "resources": [
+          {
+            "file": "/quiz/",
+            "transfer": 11873,
+            "size": 11684,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "dmsans.woff2",
+            "transfer": 37122,
+            "size": 36932,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "Quiz.DH2ybTGJ.js",
+            "transfer": 21440,
+            "size": 21245,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "catalog.D58ue87G.js",
+            "transfer": 29201,
+            "size": 29006,
+            "protocol": "http/1.1"
+          }
+        ]
+      }
+    ],
+    "medians": {
+      "lcp_ms": 3198.6829,
+      "tbt_ms": 0,
+      "cls": 0.029792179427596578
+    }
+  },
+  "python-http11-com-gzip": {
+    "lighthouse": "13.7.0",
+    "profile": "mobile",
+    "method": "simulate",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "runs": [
+      {
+        "lcp_ms": 2104.85445,
+        "tbt_ms": 0,
+        "cls": 0.040207631150466855,
+        "lcp_element": [
+          "astro-island > div.reading > div.quiz-intro > p.muted"
+        ],
+        "resources": [
+          {
+            "file": "/quiz/",
+            "transfer": 5004,
+            "size": 11684,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "Quiz.DH2ybTGJ.js",
+            "transfer": 7603,
+            "size": 21245,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "dmsans.woff2",
+            "transfer": 37122,
+            "size": 36932,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "catalog.D58ue87G.js",
+            "transfer": 10187,
+            "size": 29006,
+            "protocol": "http/1.1"
+          }
+        ]
+      },
+      {
+        "lcp_ms": 2104.3212,
+        "tbt_ms": 0,
+        "cls": 0.029792179427596578,
+        "lcp_element": [
+          "astro-island > div.reading > div.quiz-intro > p.muted"
+        ],
+        "resources": [
+          {
+            "file": "/quiz/",
+            "transfer": 5004,
+            "size": 11684,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "Quiz.DH2ybTGJ.js",
+            "transfer": 7603,
+            "size": 21245,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "dmsans.woff2",
+            "transfer": 37122,
+            "size": 36932,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "catalog.D58ue87G.js",
+            "transfer": 10187,
+            "size": 29006,
+            "protocol": "http/1.1"
+          }
+        ]
+      },
+      {
+        "lcp_ms": 2106.7259999999997,
+        "tbt_ms": 0,
+        "cls": 0.029792179427596578,
+        "lcp_element": [
+          "astro-island > div.reading > section.panel > h2#quiz-prompt"
+        ],
+        "resources": [
+          {
+            "file": "/quiz/",
+            "transfer": 5004,
+            "size": 11684,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "Quiz.DH2ybTGJ.js",
+            "transfer": 7603,
+            "size": 21245,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "dmsans.woff2",
+            "transfer": 37122,
+            "size": 36932,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "catalog.D58ue87G.js",
+            "transfer": 10187,
+            "size": 29006,
+            "protocol": "http/1.1"
+          }
+        ]
+      }
+    ],
+    "medians": {
+      "lcp_ms": 2104.85445,
+      "tbt_ms": 0,
+      "cls": 0.029792179427596578
+    }
+  },
+  "astro-preview-com-gzip": {
+    "lighthouse": "13.7.0",
+    "profile": "mobile",
+    "method": "simulate",
+    "settings": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "runs": [
+      {
+        "lcp_ms": 2113.4355,
+        "tbt_ms": 0,
+        "cls": 0.040207631150466855,
+        "lcp_element": [
+          "astro-island > div.reading > section.panel > h2#quiz-prompt"
+        ],
+        "resources": [
+          {
+            "file": "/quiz/",
+            "transfer": 5053,
+            "size": 11684,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "Quiz.DH2ybTGJ.js",
+            "transfer": 7717,
+            "size": 21245,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "dmsans.woff2",
+            "transfer": 37252,
+            "size": 36932,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "catalog.D58ue87G.js",
+            "transfer": 10269,
+            "size": 29006,
+            "protocol": "http/1.1"
+          }
+        ]
+      },
+      {
+        "lcp_ms": 2114.5053,
+        "tbt_ms": 0,
+        "cls": 0.029792179427596578,
+        "lcp_element": [
+          "astro-island > div.reading > section.panel > h2#quiz-prompt"
+        ],
+        "resources": [
+          {
+            "file": "/quiz/",
+            "transfer": 5053,
+            "size": 11684,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "Quiz.DH2ybTGJ.js",
+            "transfer": 7717,
+            "size": 21245,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "dmsans.woff2",
+            "transfer": 37252,
+            "size": 36932,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "catalog.D58ue87G.js",
+            "transfer": 10269,
+            "size": 29006,
+            "protocol": "http/1.1"
+          }
+        ]
+      },
+      {
+        "lcp_ms": 2107.7706,
+        "tbt_ms": 0,
+        "cls": 0.029792179427596578,
+        "lcp_element": [
+          "astro-island > div.reading > section.panel > h2#quiz-prompt"
+        ],
+        "resources": [
+          {
+            "file": "/quiz/",
+            "transfer": 5053,
+            "size": 11684,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "Quiz.DH2ybTGJ.js",
+            "transfer": 7717,
+            "size": 21245,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "dmsans.woff2",
+            "transfer": 37252,
+            "size": 36932,
+            "protocol": "http/1.1"
+          },
+          {
+            "file": "catalog.D58ue87G.js",
+            "transfer": 10269,
+            "size": 29006,
+            "protocol": "http/1.1"
+          }
+        ]
+      }
+    ],
+    "medians": {
+      "lcp_ms": 2113.4355,
+      "tbt_ms": 0,
+      "cls": 0.029792179427596578
+    }
+  }
+}

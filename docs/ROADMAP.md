@@ -16,5 +16,7 @@ Cada etapa depende da aprovação expressa do proprietário para começar. Depen
 | 09 · Refinamento visual | 01 e 08 | Capturas comparativas, revisão de hierarquia, espaçamento, estados e originalidade. Resolver discrepâncias e obter aceitação visual. |
 | 10 · Auditoria técnica | 08 e 09 | Regressões, build, segurança, privacidade, desempenho e revisão de dependências. Evidenciar medições e tratar falhas que bloqueiam distribuição. |
 | 11 · SEO e preparação comercial | 10, com revisão institucional e jurídica | Páginas institucionais, metadados, sitemaps, controles de indexação e preparação publicitária desativável. Verificar privacidade e layout sem anúncios reais. |
-| 12 · Publicação | 11 e autorização expressa de publicação e eventual despesa | Definir domínio e hospedagem, publicar e validar URLs públicas. Avaliar publicidade e indexação conforme aprovações. Documentar operação e rollback. |
+| 12.1 · Homologação | 11 e autorização para homologar | Validar a candidata, consolidar as pendências e preparar a revisão do proprietário. |
+| 12.2 · Domínio e operação | 12.1 e autorização da configuração | Confirmar plano, domínio e operação no provedor. Preparar validações privadas e recuperação. |
+| 12.3 · Publicação autorizada | 12.2, gates de prontidão e autorização de publicação | Publicar e validar as URLs. Habilitar indexação somente com autorização específica. |
 | 13 · Distribuição e evolução | 12 | Plano de distribuição voluntária, métricas aprovadas, feedback e evolução após o lançamento. Medir resultados reais e priorizar melhorias. |

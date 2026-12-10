@@ -43,3 +43,9 @@ npm run build
 ```
 
 Compare `index.html`, `meus-jogos/index.html`, `404.html` e `robots.txt` nos três diretórios. O XML deve existir só em `sintetico`, com 12 entradas e nenhuma data `lastmod` inventada. [Evidências](evidence/stage-11/README.md) · [Checklist operacional](LAUNCH-CHECKLIST.md)
+
+## Mudanças previstas para a Etapa 12.3
+
+Somente com autorização explícita de publicação e indexação, preencha `EISENA_DEPLOYMENT_ENV=production`, `EISENA_INDEXING=enabled` e `EISENA_PUBLIC_ORIGIN` com a origem final aprovada no ambiente Production do provedor. Em Vercel, confirme `VERCEL_ENV=production` no build e `VERCEL_TARGET_ENV=production` se presente. Mantenha as chaves de ativação fora de Preview, Development e ambientes personalizados. Preserve `EISENA_INDEXING` ausente ou desativada enquanto a aprovação de indexação estiver pendente.
+
+Reconstrua a aplicação após qualquer mudança de variável, pois o HTML é estático. Confira HTTPS, canonicals e URLs sociais na mesma origem, barras finais, 12 rotas no XML, robots com referência ao XML e a 404 com status HTTP 404 e `noindex`. Verifique a imagem social e faça o mesmo controle de desindexação em preview autenticado. A reversão de indexação requer reconstrução com a chave ausente/desativada e verificação de cache e respostas efetivas. [Checklist](LAUNCH-CHECKLIST.md)

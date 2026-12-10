@@ -17,3 +17,9 @@ Este procedimento depende de autorização do proprietário e de um ambiente de 
 5. Em Git, preservar o histórico. Se mudanças de código precisarem ser revertidas, preparar um commit de reversão e um novo PR para revisão. Confirmar antes se um merge acionará produção automaticamente.
 
 Mudanças futuras de esquema devem ter fixture de leitura nas versões adjacentes, cópia de segurança autorizada da origem, validação anterior à gravação e procedimento documentado de falha. Dados desconhecidos devem permanecer intactos até que um build compatível consiga reabri-los.
+
+## Ensaio da candidata na Etapa 12.1
+
+Do build da auditoria `d5630c4` para a candidata e de volta, mantivemos a mesma origem no servidor local e inspecionamos envelopes sintéticos v1. Registros manual, quiz e aleatório, tema, grupo e limite ficaram disponíveis. O limite gravado na candidata foi lido pelo build anterior. As regressões também cobriram envelope incompatível, falhas de gravação e concorrência, com e sem Web Locks. A janela de corrida sem Web Locks permanece. [Evidência local](evidence/stage-12-1/rollback-local.json)
+
+O ensaio do provedor continua pendente. Em ambiente privado autorizado, registre o SHA compatível, a forma de retorno suportada pelo plano, o comportamento dos aliases e quais variáveis são vinculadas ao artefato. Se a recuperação exigir desindexação, restaure um build com `noindex` ou gere um build com a chave desativada. Confirme o HTML e o cache depois de restaurar, além do acesso aos dados locais pelo mesmo endereço. [Checklist](LAUNCH-CHECKLIST.md)

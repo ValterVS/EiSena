@@ -1,45 +1,53 @@
 # Prontidão para publicação
 
-A matriz atualiza a [avaliação da Etapa 10](reports/stage-10-readiness.md). O estado cobre o cenário que gerou a evidência. `PASS` indica verificação concluída nesse cenário, `PARTIAL` uma verificação complementar, `FAIL` uma falha observada, `BLOCKED` uma verificação impedida, `NOT_TESTED` ausência de execução e `NOT_APPLICABLE` item fora da arquitetura.
+**Etapa 12.1 · candidata funcional em validação local. Prontidão para lançamento `BLOCKED`.** Estados se aplicam só ao cenário registrado. `PASS` indica confirmação, `PARTIAL` cobertura incompleta, `FAIL` falha observada, `BLOCKED` verificação impedida e `NOT_TESTED` execução pendente. Aprovação da entrega, autorização de configuração e decisão de lançamento são independentes. [Relatório](reports/stage-12-1-prelaunch-validation.md)
 
-| Dimensão | Estado | Evidência ou critério de saída |
-| --- | --- | --- |
-| Segurança e integridade | PARTIAL | Regressão em Chromium aprovada. Confirmar operação no host e aceitar expressamente a concorrência residual sem Web Locks e as limitações de builds anteriores. |
-| Hospedagem e gatilhos | BLOCKED | O GitHub registra preview automatizado para o PR #10. Painel e URL inacessíveis pelo Cloud. Confirmar branch de produção, promoção automática, build e responsáveis com o proprietário antes de integrar. |
-| HTTPS e redirecionamentos | NOT_TESTED | Confirmar certificação, redirecionamento de HTTP e de aliases aprovados para a origem canônica e padronização de barra final. |
-| Cabeçalhos HTTP e 404 | PARTIAL | `vercel.json` prepara cabeçalhos. Resposta 404 e metadados verificados no Astro Preview. Confirmar HTTPS e cabeçalhos entregues pelo provedor em rotas, 404 e redirecionamentos aplicáveis. |
-| CSP | PARTIAL | Política incorporada e regressões de tema, fluxos locais e rede verificadas. Confirmar CSP efetiva e proteção contra incorporação no provedor. |
-| Proteção de previews | BLOCKED | A proteção efetiva exige confirmação com acesso autorizado ao projeto. O `noindex` verificado no build é uma medida de indexação. |
-| Indexação e sitemap | PASS | Padrão, preview simulado e origem sintética conferidos. Antes de ativar, validar escopo de variáveis, canonicals, 404, XML e origem efetiva no host. |
-| Domínio | NOT_TESTED | O proprietário precisa escolher e autorizar o domínio. Vincular ao host, validar propriedade, emitir HTTPS e confirmar a origem. |
-| Fontes oficiais | BLOCKED | O Cloud não alcançou a Caixa. Preservada a evidência externa de 08/12/2026 para limites e estimativas. Revalidar antes da publicação. |
-| Textos institucionais e catálogo | PARTIAL | Sobre e Jogo responsável revisados tecnicamente. O proprietário precisa aprovar os quatro textos e a redação final do catálogo. |
-| Revisão jurídica | NOT_TESTED | Aprovar minutas, escopo de responsabilização, identificação e contato do responsável, práticas efetivas do provedor e tratamento de dados. |
-| Privacidade | PARTIAL | Build e tráfego local inspecionados. Confirmar registros técnicos e retenção da hospedagem e texto aprovado. |
-| Chromium e reflow | PASS | Regressões anteriores, quatro páginas nos dois temas, teclado e 320 CSS px com texto a 200% exercitados. |
-| Dispositivos físicos e Windows nativo | NOT_TESTED | Executar prioridades do [roteiro físico](DEVICE-TEST-CHECKLIST.md) em Windows, Android e iPhone. |
-| Firefox e WebKit | BLOCKED | Instalação ou execução indisponível na auditoria anterior. Repetir em ambiente autorizado com esses navegadores. |
-| Safari | NOT_TESTED | Validar Safari real em iOS, incluindo downloads, seleção de arquivos quando aplicável e armazenamento. |
-| Leitores de tela | NOT_TESTED | Executar NVDA, VoiceOver e TalkBack com navegação e anúncios dinâmicos do roteiro. |
-| Compartilhamento nativo | NOT_TESTED | Automação anterior simula a API. Executar em Safari iOS e Android físicos em HTTPS privado. |
-| Impressão física | NOT_TESTED | PDF inspecionado visualmente em etapas anteriores. Confirmar impressão A4 nos fluxos prioritários do roteiro. |
-| Desempenho | PARTIAL | Build, carregamento e LCP em laboratório local medidos. Testar a hipótese no destino autorizado e documentar resultados de campo quando houver amostra aprovada. |
-| Rollback | PARTIAL | [Procedimento](ROLLBACK.md) e evidência local disponíveis. Ensaiar retorno a build compatível em preview privado e conferir restaurabilidade da configuração de indexação. |
-| Elegibilidade comercial | BLOCKED | Não há confirmação das políticas aplicáveis e não existe integração ativa. [Avaliação comercial](COMMERCIAL-READINESS.md) |
-| Apostas, pagamentos e backend | NOT_APPLICABLE | Fora da proposta do produto. |
+## Verificações encerradas na candidata
 
-## Impedimentos de publicação
+| ID | Verificação e impacto | Evidência | Estado |
+| --- | --- | --- | --- |
+| QA-01 | Build e regressões no Chromium, incluindo montagem, quiz, cálculo, falhas locais, exportações, CSP e 404. | A seleção da calculadora antes da hidratação foi corrigida. 151 testes unitários, 69 de navegador e auditoria npm sem alertas. | PASS |
+| SEO-01 | Desindexação e ausência de origem canônica fictícia no padrão. Preview simulado desindexado mesmo com variáveis de produção. | 39 documentos verificados, sitemap de 12 URLs somente na simulação de produção, e 404 sempre sem canonical. | PASS |
+| DAD-01 | Upgrade e retorno local pelo mesmo endereço, sem mudança de esquema. | Três origens de jogos, tema, grupo e limite preservados entre auditoria e candidata. | PASS |
 
-1. Obter aprovações distintas para o conteúdo, a integração dos PRs e a publicação. Antes do merge, verificar no provedor qual branch aciona produção, quais são os gatilhos de build e como impedir uma promoção involuntária.
-2. Confirmar autoria e canal de contato aprovados pelo proprietário, práticas da hospedagem, textos jurídicos finais e preço, universo e limites vigentes no portal da Caixa. Registrar a aprovação editorial e as fontes com data.
-3. Com autorização de operação, escolher a origem definitiva, configurar DNS e HTTPS no host e conferir redirecionamentos, 404 e cabeçalhos efetivos. Verificar acesso privado dos previews e escopo das variáveis antes de ativar indexação. Nunca usar dados pessoais em uma fixture de preview.
-4. Executar a matriz física prioritária, incluindo leitor de tela, impressão e compartilhamento nativo, e ensaiar [rollback](ROLLBACK.md) com a mesma origem e um build compatível. Registrar as exceções aceitas pelo proprietário e a decisão de lançamento.
-5. Se o lançamento e a indexação forem autorizados, ativar os controles em produção conforme [SEO](SEO.md). Verificar origem, HTML, imagem social, XML e 404 efetivos antes de divulgar a URL. Verificar propriedade no buscador e enviar sitemap somente mediante autorização específica.
+[Evidências da homologação](evidence/stage-12-1/README.md)
 
-## Impedimentos apenas para monetização
+## Bloqueadores de publicação
 
-Classificação e elegibilidade, revisão de políticas e da privacidade e autorização comercial são condições separadas da publicação. O EiSena pode operar sem anúncios após atender às condições de lançamento.
+| ID | Pendência e impacto | Evidência e estado | Responsável | Resolução e critério de encerramento |
+| --- | --- | --- | --- | --- |
+| PUB-01 | Branch, gatilhos, build, plano e proteção do provedor desconhecidos. Um merge pode acionar produção. | Vercel SUCCESS no GitHub e CONNECT 403 direto. `BLOCKED`. | Proprietário e responsável da hospedagem | Conferir painel, plano e franquias, escopo privado, SHA, branch e efeito de merge. Fechar com registro de ambiente, limites aplicáveis e autorização explícita. |
+| PUB-02 | Domínio, HTTPS, aliases, redirecionamentos, cabeçalhos e 404 reais. A URL e as proteções efetivas dependem do host. | Build estático e Astro Preview homologados localmente. Acesso remoto impedido. `BLOCKED`. | Proprietário escolhe, operador valida | Após autorização da Etapa 12.2, estabelecer origem e destino. Fechar com HTTPS válido, redirecionamentos previstos, 404 correta, cabeçalhos e controle de preview capturados no destino autorizado. |
+| PUB-03 | Vigência do universo, limites e preço da Caixa. Estimativas dependem desses dados. | CONNECT 403, evidência externa de 08/12/2026 preservada. `BLOCKED`. | Proprietário ou revisor com acesso oficial | Confirmar 01–60, seleção 6–20, R$ 6,00 da combinação simples, data e vigência. Fechar com fonte oficial registrada e ajustes testados em caso de divergência. |
+| PUB-04 | Textos institucionais, responsável, canal público, retenção e catálogo precisam de aprovação. | Minutas transcritas da candidata e catálogo validado estruturalmente. `PARTIAL`. | Proprietário e revisão jurídica | Registrar identificação, contato, dados e retenção da hospedagem, aprovar os quatro textos, fixar versão/data e aprovar o catálogo. Fechar com decisões registradas. |
+| PUB-05 | Cobertura física e assistiva essencial. Falhas de navegação, exportação ou armazenamento no ambiente de usuários podem bloquear o lançamento. | Chromium automatizado aprovado. Windows, Android, Safari no iPhone, leitores de tela e impressão aguardam execução. `NOT_TESTED`. | Proprietário ou testadores designados | Preencher o roteiro P0 com versão e evidência. Fechar com execução satisfatória para os alvos essenciais e correção/reteste de falhas críticas. |
 
-## Acompanhamento após aprovação
+## Bloqueadores de monetização
 
-Reavaliar métricas de campo quando houver amostra suficiente e coleta aprovada. Acompanhar limitações de concorrência sem Web Locks e ampliar a cobertura de combinações de versões suportadas. Preparar métricas ou dados estruturados somente quando houver finalidade definida e autorização.
+| ID | Pendência e impacto | Evidência e estado | Responsável | Resolução e critério de encerramento |
+| --- | --- | --- | --- | --- |
+| MON-01 | Elegibilidade publicitária e condições para uso comercial no plano. Abrange custos, inventário, privacidade e consentimento quando aplicável. | Políticas comerciais e páginas de plano inacessíveis pelo Cloud. Ads e analytics desativados. `BLOCKED`. | Proprietário e revisão jurídica/comercial | Confirmar plano, políticas vigentes e condições de tratamento de dados, aprovar eventual integração própria. O lançamento sem anúncios segue os bloqueios PUB. |
+
+## Pendências operacionais, riscos residuais e melhorias
+
+| ID | Categoria e impacto | Evidência e estado | Responsável | Resolução e critério de encerramento |
+| --- | --- | --- | --- | --- |
+| OPE-01 | Operacional. Ensaiar rollback do host, cache e retorno às variáveis conhecidas. | Trânsito predecessor → candidata → predecessor aprovado na mesma origem local. `PARTIAL`. | Operador com autorização | Escolher um artefato compatível e ensaiar em preview privado; registrar dados, aliases, cabeçalhos e recuperação confirmados. |
+| OPE-02 | Operacional. Ativação futura de indexação e verificação pós-lançamento. | Padrão e simulações locais aprovados. `PARTIAL`. | Proprietário autoriza, operador verifica | Na Etapa 12.3, só com autorização própria, aplicar origens e escopos, reconstruir, testar a 404, robots, sitemap e canonicals no host. Verificação da propriedade e solicitação ao buscador dependem de autorização. |
+| RIS-01 | Residual. Abas sem Web Locks têm uma janela sem transação atômica. Builds históricas podem rejeitar algumas origens de registros. | Ensaios de conflito e preservação, compatibilidade verificada com o predecessor. `PARTIAL`. | Proprietário e engenharia | Aceitar expressamente o limite, manter build de recuperação comprovado e evitar edição concorrente ao trocar o build. |
+| RIS-02 | Residual. Firefox e WebKit complementam cobertura fora do Chromium. | Downloads oficiais bloqueados e execução nativa Linux inconclusiva. `BLOCKED`. | Testadores designados | Rodar os comandos e registrar a compatibilidade ou aceitar explicitamente a lacuna após executar os P0. |
+| RIS-03 | Residual. LCP do quiz varia por servidor local e precisa ser observado no destino. | Lighthouse e diagnóstico local. `PARTIAL`. | Operador e engenharia | Repetir no host privado confirmado, avaliar meta de 2,5 s e registrar divergências em condições comparáveis. |
+| MEL-01 | Melhoria futura. Dados de campo e concorrência de múltiplas abas sob uso real. | Medições atuais são de laboratório. `NOT_TESTED`. | Proprietário e engenharia | Avaliar demanda real, coleta proporcional e persistência transacional somente mediante evidência e autorização. |
+
+## Decisões do proprietário
+
+- [ ] Escolher domínio, hospedagem, plano e limite de custos.
+- [ ] Aprovar identificação pública do responsável e canal de contato. Confirmar retenção e práticas do provedor.
+- [ ] Aprovar as páginas institucionais após revisão e aprovar o catálogo editorial.
+- [ ] Registrar os resultados dos testes físicos essenciais e confirmar a fonte da Caixa.
+- [ ] Registrar os riscos residuais aceitos e o responsável pelo rollback.
+- [ ] Autorizar separadamente a integração dos PRs, depois de verificar os gatilhos do provedor.
+- [ ] Autorizar a Etapa 12.2 para configurar o domínio e a operação quando as decisões respectivas estiverem registradas.
+- [ ] Autorizar separadamente publicação e indexação na Etapa 12.3.
+
+[Roteiro do proprietário](OWNER-PRELAUNCH.md) · [Rollback](ROLLBACK.md) · [SEO](SEO.md) · [Comercial](COMMERCIAL-READINESS.md)

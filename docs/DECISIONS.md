@@ -51,3 +51,8 @@ Manter envelopes existentes sem migração nesta auditoria. Preservar dados inv�
 ## Indexação, textos institucionais e prontidão comercial
 
 Usar manifesto explícito no Astro, com política fechada por padrão e origem canônica aprovada. Permitir rastreamento do HTML para que os robôs possam ler `noindex`. Tratar proteção de preview no provedor. A imagem institucional é local. Adiar dados estruturados até haver finalidade definida e origem pública aprovada. Manter Privacidade e Termos como minutas. A preparação comercial fica restrita à avaliação documental enquanto elegibilidade, privacidade e autorização estiverem pendentes. [SEO](SEO.md) · [Avaliação comercial](COMMERCIAL-READINESS.md) · [Checklist](LAUNCH-CHECKLIST.md)
+
+
+## Homologação, configuração e publicação
+
+A Etapa 12.1 valida a candidata com indexação desativada. A Etapa 12.2 depende de autorização explícita para configurar domínio e operação. A Etapa 12.3 depende de autorização de publicação. Aprovação de integração, ativação de indexação e monetização são decisões próprias. O plano da hospedagem, seus gatilhos e a proteção de preview só são confirmados com evidência do ambiente efetivo. [Matriz](LAUNCH-CHECKLIST.md) · [Decisões do proprietário](OWNER-PRELAUNCH.md)
